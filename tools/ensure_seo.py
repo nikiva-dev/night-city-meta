@@ -28,6 +28,12 @@ SEO_END = "<!-- night-city-meta:seo-end -->"
 ANALYTICS_START = "<!-- night-city-meta:analytics-start -->"
 ANALYTICS_END = "<!-- night-city-meta:analytics-end -->"
 BEACON_HOST = "static.cloudflareinsights.com/beacon.min.js"
+EOR_CSS_START = "<!-- night-city-meta:eor-announce-css-start -->"
+EOR_CSS_END = "<!-- night-city-meta:eor-announce-css-end -->"
+EOR_START = "<!-- night-city-meta:eor-announce-start -->"
+EOR_END = "<!-- night-city-meta:eor-announce-end -->"
+EOR_HREF = "https://nikiva-dev.github.io/night-city-meta/eor/"
+EOR_LABEL = "EOR Warsaw SIMULATION is up"
 
 # Titles the generator commonly emits for the overall view / document title.
 WIPE_TITLES = (
@@ -171,6 +177,63 @@ def inject_analytics(html: str, fragment: str) -> str:
     return cleaned[: body_close.start()] + insert + cleaned[body_close.start() :]
 
 
+def _eor_css_block() -> str:
+    return (
+        f"{EOR_CSS_START}\n"
+        '<style id="eor-announce-css">\n'
+        ".eor-chip{display:inline-flex;align-items:center;min-height:44px;"
+        "margin-top:8px;padding:8px 14px;border:1px solid var(--rule);"
+        "border-radius:999px;background:var(--accent-soft);color:var(--accent);"
+        "font-size:14px;font-weight:600;line-height:1.3;text-decoration:none}\n"
+        ".eor-chip:hover{color:var(--accent)}\n"
+        "</style>\n"
+        f"{EOR_CSS_END}\n"
+    )
+
+
+def _eor_link_block() -> str:
+    return (
+        f"{EOR_START}"
+        f'<a class="eor-chip" href="{EOR_HREF}">{EOR_LABEL}</a>'
+        f"{EOR_END}\n"
+    )
+
+
+def inject_eor_announce(html: str) -> str:
+    """Chip under the title. Republish keeps it because this runs after the copy."""
+    css = _eor_css_block()
+    if EOR_CSS_START in html and EOR_CSS_END in html:
+        html = re.sub(
+            re.escape(EOR_CSS_START) + r"[\s\S]*?" + re.escape(EOR_CSS_END) + r"\n?",
+            css,
+            html,
+            count=1,
+        )
+    else:
+        head_close = re.search(r"</head\s*>", html, flags=re.I)
+        if not head_close:
+            raise SystemExit("index.html has no </head>")
+        html = html[: head_close.start()] + css + html[head_close.start() :]
+
+    link = _eor_link_block()
+    if EOR_START in html and EOR_END in html:
+        return re.sub(
+            re.escape(EOR_START) + r"[\s\S]*?" + re.escape(EOR_END) + r"\n?",
+            link,
+            html,
+            count=1,
+        )
+
+    h1 = re.search(
+        r'<h1\b[^>]*\bid=["\']page-title["\'][^>]*>.*?</h1>',
+        html,
+        flags=re.I | re.S,
+    )
+    if not h1:
+        raise SystemExit("index.html has no page-title h1 for the EOR chip")
+    return html[: h1.end()] + "\n" + link + html[h1.end() :]
+
+
 def fix_page_title_h1(html: str) -> str:
     updated, n = re.subn(
         r'(<h1\b[^>]*\bid=["\']page-title["\'][^>]*>)(.*?)(</h1>)',
@@ -237,6 +300,7 @@ def apply_html_guards(html: str) -> str:
     html = inject_head(html, _load_fragment())
     html = fix_page_title_h1(html)
     html = fix_overall_view_title(html)
+    html = inject_eor_announce(html)
     html = inject_analytics(html, _load_analytics_fragment())
     return html
 
@@ -283,6 +347,7 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
     out = inject_head(wiped, fragment)
     out = fix_page_title_h1(out)
     out = fix_overall_view_title(out)
+    out = inject_eor_announce(out)
     out = inject_analytics(out, analytics)
     assert DOC_TITLE.replace("—", "—") in out.replace("&amp;", "&") or "Tier List" in out
     assert SEO_START in out and SEO_END in out
@@ -301,6 +366,13 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
     assert out2.count(ANALYTICS_START) == 1
     assert out2.count(BEACON_HOST) == 1
     assert out2.count(f'<h1 id="page-title">{PAGE_TITLE}</h1>') == 1
+    assert out.count(EOR_LABEL) == 1
+    assert out.count('class="eor-chip"') == 1
+    assert EOR_HREF in out
+    assert out.index("</h1>") < out.index(EOR_START) < out.lower().index("</body>")
+    assert out2.count(EOR_LABEL) == 1
+    assert out2.count('class="eor-chip"') == 1
+    assert out2.count(EOR_CSS_START) == 1
 
     missing = """<!DOCTYPE html>
 <html><head><meta charset="utf-8"><title>World meta</title></head>
@@ -309,6 +381,8 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
     restored = apply_html_guards(missing)
     assert ANALYTICS_START in restored and BEACON_HOST in restored
     assert restored.count(BEACON_HOST) == 1
+    assert restored.count(EOR_LABEL) == 1
+    assert restored.count('class="eor-chip"') == 1
     print("self-test ok")
 
 
