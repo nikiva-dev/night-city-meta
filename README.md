@@ -8,7 +8,7 @@ Local clone (canonical): `C:\Users\Nikola\Desktop\night-city-meta`
 
 ## Weekly refresh (SEO-safe)
 
-The generator writes a fresh multi-file `dashboard.html` (plus `assets/`, `data/`, `panels/`) without the published SEO head. **Always publish through `tools/publish.ps1` / `tools/publish.py`**, which copies the site and re-applies SEO before commit/push.
+The generator writes a fresh multi-file `dashboard.html` (plus `assets/`, `data/`, `panels/`) without the published SEO head or Cloudflare analytics markers. **Always publish through `tools/publish.ps1` / `tools/publish.py`**, which copies the site and re-applies SEO + the Cloudflare Web Analytics beacon before commit/push.
 
 From this folder (preferred — short week id, no dated paths in the shell):
 
@@ -42,14 +42,15 @@ Set `CYBERPUNKTCG_ROOT` if the CyberpunkTCG checkout is not at `Desktop\Cyberpun
 python tools\ensure_seo.py --self-test
 ```
 
-### What protects the SEO
+### What protects SEO and Cloudflare analytics
 
 1. **`seo/head.fragment.html`** — canonical title, description, canonical URL, Open Graph, Twitter, JSON-LD.
-2. **`tools/ensure_seo.py`** — injects that fragment into `index.html`, sets `#page-title` / overall view title to `Cyberpunk TCG Meta`, and keeps `robots.txt` / `sitemap.xml`.
-3. **`tools/publish.py`** (via `publish.ps1`) — resolve week → copy shell + `assets/` `data/` `panels/` → ensure_seo → commit/push.
-4. **GitHub Action** `.github/workflows/ensure-seo.yml` — if someone copies `dashboard.html` over `index.html` and pushes without the script, CI restores SEO on `main` automatically.
+2. **`seo/analytics.fragment.html`** — Cloudflare Web Analytics beacon (`beacon.min.js` + site token), marked so publishes can restore it.
+3. **`tools/ensure_seo.py`** — injects the SEO fragment into `index.html`, sets `#page-title` / overall view title to `Cyberpunk TCG Meta`, places exactly one analytics beacon before `</body>`, and keeps `robots.txt` / `sitemap.xml`.
+4. **`tools/publish.py`** (via `publish.ps1`) — resolve week → copy shell + `assets/` `data/` `panels/` → ensure_seo → commit/push.
+5. **GitHub Action** `.github/workflows/ensure-seo.yml` — if someone copies `dashboard.html` over `index.html` and pushes without the script, CI restores SEO + analytics on `main` automatically.
 
-Do **not** use a bare `Copy-Item … dashboard.html .\index.html` + push; that wiped the head before.
+Do **not** use a bare `Copy-Item … dashboard.html .\index.html` + push; that wiped the head (and can drop analytics) before.
 
 ### PS 5.1 note
 

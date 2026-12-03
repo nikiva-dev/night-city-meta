@@ -3,7 +3,7 @@
 
 PowerShell 5.1 chokes on dated week folders (WTNC_w2_2026-11-21) when scripts
 use Split-Path -LiteralPath / advanced param binding. This Python entry point
-owns path resolution, copy, SEO, and optional git commit/push.
+owns path resolution, copy, SEO/analytics guards, and optional git commit/push.
 
 Usage (from night-city-meta root):
   python tools\\publish.py --week w2
@@ -129,22 +129,18 @@ def run_ensure_seo() -> None:
 
 
 def apply_seo_html_only(index_path: Path) -> None:
-    """Inject SEO into one HTML file without touching robots/sitemap."""
+    """Inject SEO + Cloudflare analytics into one HTML file (no robots/sitemap)."""
     # Import alongside this file (tools/).
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import ensure_seo as seo  # noqa: WPS433
 
-    fragment = seo._load_fragment()
     html = index_path.read_text(encoding="utf-8")
-    html = seo.inject_head(html, fragment)
-    html = seo.fix_page_title_h1(html)
-    html = seo.fix_overall_view_title(html)
-    index_path.write_text(html, encoding="utf-8")
+    index_path.write_text(seo.apply_html_guards(html), encoding="utf-8")
 
 
 def git_publish(*, skip_commit: bool, skip_push: bool) -> None:
     if skip_commit:
-        print("Done (copy + SEO). Skipped commit.")
+        print("Done (copy + SEO/analytics). Skipped commit.")
         return
 
     paths = ["index.html", "robots.txt", "sitemap.xml", *SIBLING_NAMES]
@@ -161,7 +157,7 @@ def git_publish(*, skip_commit: bool, skip_push: bool) -> None:
         return
 
     subprocess.run(
-        ["git", "commit", "-m", "Update world dashboard (SEO preserved)"],
+        ["git", "commit", "-m", "Update world dashboard (SEO/analytics preserved)"],
         cwd=str(REPO_ROOT),
         check=True,
     )
@@ -191,15 +187,19 @@ def dry_run(dashboard: Path, cum_dir: Path) -> int:
             raise SystemExit("dry-run: SEO title missing from staged index.html")
         if "night-city-meta:seo-start" not in index_text:
             raise SystemExit("dry-run: SEO fragment markers missing")
+        if "night-city-meta:analytics-start" not in index_text:
+            raise SystemExit("dry-run: analytics fragment markers missing")
+        if "static.cloudflareinsights.com/beacon.min.js" not in index_text:
+            raise SystemExit("dry-run: Cloudflare analytics beacon missing")
         for name in SIBLING_NAMES:
             if (cum_dir / name).is_dir() and not (dest / name).is_dir():
                 raise SystemExit(f"dry-run: failed to stage {name}/")
-    print("dry-run ok (temp stage + SEO)")
+    print("dry-run ok (temp stage + SEO/analytics)")
     return 0
 
 
 def self_test() -> int:
-    """Prove dated week folder names do not break resolve/copy/SEO."""
+    """Prove dated week folder names do not break resolve/copy/SEO/analytics."""
     with tempfile.TemporaryDirectory(prefix="ncm-publish-self-") as tmp:
         root = Path(tmp)
         # Deliberate ISO date segment — the PS 5.1 Split-Path -LiteralPath trap.
@@ -248,6 +248,9 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
         text = (dest / "index.html").read_text(encoding="utf-8")
         assert "Cyberpunk TCG Meta" in text
         assert "night-city-meta:seo-start" in text
+        assert "night-city-meta:analytics-start" in text
+        assert "static.cloudflareinsights.com/beacon.min.js" in text
+        assert text.count("static.cloudflareinsights.com/beacon.min.js") == 1
 
         # Pathlib parent of a dated path must work (the old PS failure mode).
         assert Path(
@@ -272,7 +275,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--week", help="Short week id: w2, 2, or WTNC_w2_YYYY-MM-DD")
     p.add_argument("--week-dir", type=Path, help="Full path to WTNC week folder")
     p.add_argument("--dashboard", type=Path, help="Path to cumulative/dashboard.html")
-    p.add_argument("--dry-run", action="store_true", help="Stage to temp + SEO; no writes to repo")
+    p.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Stage to temp + SEO/analytics; no writes to repo",
+    )
     p.add_argument("--skip-commit", action="store_true")
     p.add_argument("--skip-push", action="store_true")
     p.add_argument("--self-test", action="store_true")
@@ -293,7 +300,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Publishing from {dashboard}")
     for line in mirror_site(dashboard, cum_dir, REPO_ROOT):
         print(line)
-    print("Ensuring SEO head / H1 / overall title")
+    print("Ensuring SEO head / H1 / overall title / Cloudflare analytics")
     run_ensure_seo()
     git_publish(skip_commit=args.skip_commit, skip_push=args.skip_push)
     return 0
