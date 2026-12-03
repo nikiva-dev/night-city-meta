@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Re-apply Cyberpunk TCG meta SEO into index.html after a dashboard publish.
+"""Re-apply Cyberpunk TCG meta SEO + Cloudflare Web Analytics after a dashboard publish.
 
 Idempotent: safe to run on an already-SEO'd file or a fresh dashboard.html copy.
+Analytics is injected before </body> so a generator republish cannot drop the beacon.
 """
 
 from __future__ import annotations
@@ -13,6 +14,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 FRAGMENT_PATH = REPO_ROOT / "seo" / "head.fragment.html"
+ANALYTICS_FRAGMENT_PATH = REPO_ROOT / "seo" / "analytics.fragment.html"
 INDEX_PATH = REPO_ROOT / "index.html"
 ROBOTS_PATH = REPO_ROOT / "robots.txt"
 SITEMAP_PATH = REPO_ROOT / "sitemap.xml"
@@ -23,6 +25,9 @@ CANONICAL = "https://nikiva-dev.github.io/night-city-meta/"
 
 SEO_START = "<!-- night-city-meta:seo-start -->"
 SEO_END = "<!-- night-city-meta:seo-end -->"
+ANALYTICS_START = "<!-- night-city-meta:analytics-start -->"
+ANALYTICS_END = "<!-- night-city-meta:analytics-end -->"
+BEACON_HOST = "static.cloudflareinsights.com/beacon.min.js"
 
 # Titles the generator commonly emits for the overall view / document title.
 WIPE_TITLES = (
@@ -52,6 +57,15 @@ def _load_fragment() -> str:
     text = FRAGMENT_PATH.read_text(encoding="utf-8").strip() + "\n"
     if SEO_START not in text or SEO_END not in text:
         raise SystemExit(f"SEO fragment missing markers: {FRAGMENT_PATH}")
+    return text
+
+
+def _load_analytics_fragment() -> str:
+    text = ANALYTICS_FRAGMENT_PATH.read_text(encoding="utf-8").strip() + "\n"
+    if ANALYTICS_START not in text or ANALYTICS_END not in text:
+        raise SystemExit(f"Analytics fragment missing markers: {ANALYTICS_FRAGMENT_PATH}")
+    if BEACON_HOST not in text:
+        raise SystemExit(f"Analytics fragment missing Cloudflare beacon: {ANALYTICS_FRAGMENT_PATH}")
     return text
 
 
@@ -115,6 +129,43 @@ def inject_head(html: str, fragment: str) -> str:
     return html[:head_inner_start] + new_inner + html[head_inner_end:]
 
 
+def _strip_existing_analytics(html: str) -> str:
+    """Remove marked analytics blocks and any stray Cloudflare beacon scripts."""
+    html = re.sub(
+        re.escape(ANALYTICS_START) + r"[\s\S]*?" + re.escape(ANALYTICS_END) + r"\s*",
+        "",
+        html,
+    )
+    # Generator copies may leave the stock Cloudflare comment wrapper mid-body.
+    html = re.sub(
+        r"(?:<!--\s*Cloudflare Web Analytics\s*-->\s*)?"
+        r"<script\b[^>]*\bsrc=['\"]https?://static\.cloudflareinsights\.com/beacon\.min\.js[^'\"]*['\"][^>]*>\s*</script>"
+        r"(?:\s*<!--\s*End Cloudflare Web Analytics\s*-->)?\s*",
+        "",
+        html,
+        flags=re.I,
+    )
+    return html
+
+
+def inject_analytics(html: str, fragment: str) -> str:
+    """Ensure exactly one Cloudflare Web Analytics beacon, just before </body>."""
+    if ANALYTICS_START in html and ANALYTICS_END in html:
+        return re.sub(
+            re.escape(ANALYTICS_START) + r"[\s\S]*?" + re.escape(ANALYTICS_END) + r"\n?",
+            fragment,
+            html,
+            count=1,
+        )
+
+    cleaned = _strip_existing_analytics(html)
+    body_close = re.search(r"</body\s*>", cleaned, flags=re.I)
+    if not body_close:
+        raise SystemExit("index.html has no </body>")
+    insert = fragment if fragment.endswith("\n") else fragment + "\n"
+    return cleaned[: body_close.start()] + insert + cleaned[body_close.start() :]
+
+
 def fix_page_title_h1(html: str) -> str:
     updated, n = re.subn(
         r'(<h1\b[^>]*\bid=["\']page-title["\'][^>]*>)(.*?)(</h1>)',
@@ -176,16 +227,21 @@ def ensure_robots_and_sitemap() -> list[str]:
     return changed
 
 
+def apply_html_guards(html: str) -> str:
+    """Inject SEO head + analytics beacon and normalize H1 / overall title."""
+    html = inject_head(html, _load_fragment())
+    html = fix_page_title_h1(html)
+    html = fix_overall_view_title(html)
+    html = inject_analytics(html, _load_analytics_fragment())
+    return html
+
+
 def ensure_seo(index_path: Path = INDEX_PATH, *, dry_run: bool = False) -> bool:
     if not index_path.exists():
         raise SystemExit(f"missing {index_path}")
 
-    fragment = _load_fragment()
     original = index_path.read_text(encoding="utf-8")
-    html = original
-    html = inject_head(html, fragment)
-    html = fix_page_title_h1(html)
-    html = fix_overall_view_title(html)
+    html = apply_html_guards(original)
 
     changed = html != original
     if changed and not dry_run:
@@ -197,6 +253,7 @@ def ensure_seo(index_path: Path = INDEX_PATH, *, dry_run: bool = False) -> bool:
 
 def _self_test() -> None:
     fragment = _load_fragment()
+    analytics = _load_analytics_fragment()
     wiped = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -213,23 +270,40 @@ def _self_test() -> None:
 <script>
 const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}, "w1": {"title": "Welcome to Night City, week 1"}};
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "stale-token"}'></script><!-- End Cloudflare Web Analytics -->
+<script id="late">/* after beacon */</script>
 </body>
 </html>
 """
     out = inject_head(wiped, fragment)
     out = fix_page_title_h1(out)
     out = fix_overall_view_title(out)
+    out = inject_analytics(out, analytics)
     assert DOC_TITLE.replace("—", "—") in out.replace("&amp;", "&") or "Tier List" in out
     assert SEO_START in out and SEO_END in out
+    assert ANALYTICS_START in out and ANALYTICS_END in out
+    assert BEACON_HOST in out
+    assert "stale-token" not in out
+    assert out.count(BEACON_HOST) == 1
+    assert out.index(ANALYTICS_START) < out.lower().index("</body>")
+    assert out.index("id=\"late\"") < out.index(ANALYTICS_START)
     assert f'<h1 id="page-title">{PAGE_TITLE}</h1>' in out
     assert f'"overall": {{"title": "{PAGE_TITLE}"' in out
     assert "Welcome to Night City, week 1" in out  # week titles preserved
-    # second pass idempotent for head markers / h1 / overall
-    out2 = inject_head(out, fragment)
-    out2 = fix_page_title_h1(out2)
-    out2 = fix_overall_view_title(out2)
+    # second pass idempotent for head markers / h1 / overall / analytics
+    out2 = apply_html_guards(out)
     assert out2.count(SEO_START) == 1
+    assert out2.count(ANALYTICS_START) == 1
+    assert out2.count(BEACON_HOST) == 1
     assert out2.count(f'<h1 id="page-title">{PAGE_TITLE}</h1>') == 1
+
+    missing = """<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>World meta</title></head>
+<body><h1 id="page-title">World meta</h1></body></html>
+"""
+    restored = apply_html_guards(missing)
+    assert ANALYTICS_START in restored and BEACON_HOST in restored
+    assert restored.count(BEACON_HOST) == 1
     print("self-test ok")
 
 
@@ -246,9 +320,9 @@ def main(argv: list[str] | None = None) -> int:
 
     changed = ensure_seo(args.index, dry_run=args.dry_run)
     if args.dry_run:
-        print("SEO would change" if changed else "SEO already applied")
+        print("SEO/analytics would change" if changed else "SEO/analytics already applied")
         return 0 if not changed else 2
-    print("SEO updated" if changed else "SEO already applied")
+    print("SEO/analytics updated" if changed else "SEO/analytics already applied")
     return 0
 
 

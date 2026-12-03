@@ -1,4 +1,4 @@
-name: Ensure SEO after publish
+name: Ensure SEO and analytics after publish
 
 on:
   push:
@@ -32,17 +32,17 @@ jobs:
       - name: Self-test injector
         run: python tools/ensure_seo.py --self-test
 
-      - name: Apply SEO
+      - name: Apply SEO and Cloudflare analytics
         run: python tools/ensure_seo.py
 
-      - name: Commit if SEO was missing
+      - name: Commit if SEO/analytics was missing
         run: |
           if git diff --quiet -- index.html robots.txt sitemap.xml; then
-            echo "SEO already present"
+            echo "SEO/analytics already present"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- index.html robots.txt sitemap.xml
-          git commit -m "chore: restore Cyberpunk TCG meta SEO after dashboard publish [seo-ensure]"
+          git commit -m "chore: restore Cyberpunk TCG meta SEO/analytics after dashboard publish [seo-ensure]"
           git push
