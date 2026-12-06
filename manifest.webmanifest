@@ -1,0 +1,20 @@
+{
+  "id": "/night-city-meta/",
+  "name": "Night City Meta",
+  "short_name": "Night City Meta",
+  "description": "Cyberpunk TCG meta for Night City Showdowns: tier list, matchups, conversion and decklists.",
+  "lang": "en",
+  "start_url": "/night-city-meta/?source=pwa",
+  "scope": "/night-city-meta/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#171B23",
+  "theme_color": "#101216",
+  "categories": ["games", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
