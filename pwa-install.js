@@ -50,6 +50,8 @@
     '.ncm-install.is-visible{display:flex;animation:ncm-in .22s ease-out}' +
     '@keyframes ncm-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}' +
     '@media (prefers-reduced-motion:reduce){.ncm-install.is-visible{animation:none}}' +
+    // Phones: the Color/Legends switch floats in the same corner, so sit above it.
+    '@media (max-width:900px){.ncm-install{right:max(12px,env(safe-area-inset-right,0px));bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 64px)}}' +
     '.ncm-install button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-sizing:border-box}' +
     '.ncm-install .ncm-go{padding:12px 6px 12px 16px;min-height:44px}' +
     '.ncm-install .ncm-x{padding:0 14px 0 8px;min-width:44px;justify-content:center;color:var(--ink-3,#5C6570);font-size:18px}' +
