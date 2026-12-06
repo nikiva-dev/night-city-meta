@@ -3,7 +3,7 @@
      when offline or when the network takes longer than 3 seconds.
    - Everything else: serve from cache instantly, refresh in the background.
    Bump VERSION to force every device to drop its old cache. */
-const VERSION = 'ncm-v1';
+const VERSION = 'ncm-v2';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const ROOT = new URL('./', self.registration.scope).href;

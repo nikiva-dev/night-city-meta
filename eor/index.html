@@ -3,17 +3,25 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EOR Warsaw</title>
+<link rel="manifest" href="../manifest.webmanifest"/>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png"/>
+<meta name="theme-color" content="#101216"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="Night City Meta"/>
 <style>
 :root {
   /* Default = dark Graphite */
   --paper:#101216; --ink:#F2F4F7; --muted:#9AA3B2; --rule:#2A303A;
   --surface:#171A21; --bar:#8FB4F0; --bar-soft:#1F4B99; --depth:#8B95A5;
   --fair:#F0A3A0; --elev:#1C212B; --icon-frame:#F2F4F7;
+  --nav-ink:#8B95A5; --nav-sunk:#181B21;
 }
 html[data-theme="light"] {
   --paper:#F6F7F9; --ink:#121417; --muted:#5C6570; --rule:#D0D5DD;
   --surface:#FFFFFF; --bar:#1F4B99; --bar-soft:#8FB4F0; --depth:#5C6570;
   --fair:#B42318; --elev:#EEF1F5; --icon-frame:#fff;
+  --nav-ink:#5C6570; --nav-sunk:#EEF0F3;
 }
 * { box-sizing:border-box; }
 html { scroll-padding-top: 4rem; }
@@ -26,9 +34,21 @@ a { color:var(--bar); }
   border-bottom:1px solid var(--rule); margin:0 -1.1rem 1rem; padding:.55rem 1.1rem;
   display:flex; flex-wrap:wrap; gap:.5rem .75rem; align-items:center;
 }
-.tools nav { display:flex; flex-wrap:wrap; gap:.55rem; overflow:auto; flex:1; }
-.tools a { text-decoration:none; color:var(--muted); font-size:.9rem; white-space:nowrap; }
-.tools a:hover { color:var(--ink); }
+.tools nav {
+  display:flex; flex-wrap:wrap; gap:2px; flex:1 1 auto; min-width:0;
+  font-size:15px; font-weight:650;
+}
+.tools a.back {
+  display:inline-flex; align-items:center; min-height:36px; padding:.3rem .7rem;
+  border:1px solid var(--rule); border-radius:999px; color:var(--ink);
+  font-weight:600; font-size:.9rem; text-decoration:none; flex:0 0 auto;
+}
+@media (max-width:900px) { .tools a.back { min-height:44px; } }
+.tools nav a {
+  color:var(--nav-ink); text-decoration:none; padding:6px 10px; border-radius:6px;
+  white-space:nowrap;
+}
+.tools nav a:hover { color:var(--ink); background:var(--nav-sunk); }
 .seg {
   display:inline-flex; background:var(--elev); border:1px solid var(--rule);
   border-radius:8px; padding:2px; margin-left:auto;
@@ -44,6 +64,12 @@ button.theme {
   border-radius:6px; padding:.35rem .7rem; cursor:pointer; font:inherit;
 }
 h1 { font-size:1.55rem; margin:.2rem 0 .35rem; letter-spacing:-.02em; }
+.title-row { display:flex; align-items:center; gap:10px; min-width:0; }
+.title-row h1 { margin:.2rem 0 .35rem; line-height:1.15; }
+.title-row img { display:block; flex:0 0 auto; border-radius:5px;
+  width:calc(1.55rem * 1.15); height:calc(1.55rem * 1.15); }
+html[data-theme="dark"] .title-row h1 { color:#F2F4F7; }
+html[data-theme="light"] .title-row h1 { color:#101216; }
 .lede { color:var(--muted); margin:0 0 1rem; max-width:none; }
 .hero {
   display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.65rem; margin:1rem 0 1.25rem;
@@ -233,6 +259,29 @@ a.inline { font-size:.85rem; }
     box-shadow:0 2px 14px color-mix(in srgb, var(--ink) 22%, transparent);
   }
   .seg button { min-height:44px; padding:8px 12px; font-size:16px; }
+  .tools nav {
+    flex-wrap:nowrap; gap:6px; max-width:100%;
+    overflow-x:auto; scrollbar-width:none;
+    -webkit-overflow-scrolling:touch; overscroll-behavior-x:contain;
+    touch-action:pan-x pan-y;
+  }
+  .tools nav::-webkit-scrollbar { display:none; }
+  .tools nav.nav--fade-end:not(.nav--fade-start) {
+    -webkit-mask-image:linear-gradient(to right,#000 0%,#000 calc(100% - 32px),transparent 100%);
+    mask-image:linear-gradient(to right,#000 0%,#000 calc(100% - 32px),transparent 100%);
+  }
+  .tools nav.nav--fade-start:not(.nav--fade-end) {
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32px,#000 100%);
+    mask-image:linear-gradient(to right,transparent 0%,#000 32px,#000 100%);
+  }
+  .tools nav.nav--fade-start.nav--fade-end {
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32px,#000 calc(100% - 32px),transparent 100%);
+    mask-image:linear-gradient(to right,transparent 0%,#000 32px,#000 calc(100% - 32px),transparent 100%);
+  }
+  .tools nav a {
+    flex:0 0 auto; min-height:44px; display:inline-flex; align-items:center;
+    padding:8px 10px;
+  }
   .foot { padding-bottom:calc(56px + max(12px, env(safe-area-inset-bottom, 0px))); }
   .mh-cell { width:2.2rem; height:2.2rem; min-width:2.2rem; font-size:.68rem; }
   .mh-corner, .mh-row { width:5.1rem; min-width:5.1rem; }
@@ -244,7 +293,8 @@ a.inline { font-size:.85rem; }
 <body>
 <div class="wrap">
   <div class="tools">
-    <nav>
+    <a class="back" href="../">← Dashboard</a>
+    <nav id="eor-nav" aria-label="Sections">
       <a href="#field">Field</a>
       <a href="#day2">Day 2</a>
       <a href="#top16">Top 16</a>
@@ -263,7 +313,7 @@ a.inline { font-size:.85rem; }
     <button type="button" class="theme" id="themeBtn" aria-label="Toggle theme">Theme</button>
   </div>
 
-  <h1>EOR Warsaw</h1>
+  <div class="title-row"><img src="../assets/brand/logo-192.png" alt="" width="29" height="29"><h1>EOR Warsaw</h1></div>
   <p class="lede">
     1,536 players. 8 Swiss, cut at 18, then 2 more and a Top 16.
     2,000 events. Color is the share of that result. Legends is how often one copy of that trio does it.
@@ -646,7 +696,26 @@ a.inline { font-size:.85rem; }
       applyFieldView(view);
     });
   });
+  const nav = document.getElementById("eor-nav");
+  if (nav) {
+    const EPS = 2;
+    function updateNavFade() {
+      const max = nav.scrollWidth - nav.clientWidth;
+      const left = nav.scrollLeft;
+      nav.classList.toggle("nav--fade-start", left > EPS);
+      nav.classList.toggle("nav--fade-end", max > EPS && left < max - EPS);
+    }
+    nav.addEventListener("scroll", updateNavFade, { passive: true });
+    window.addEventListener("resize", updateNavFade);
+    updateNavFade();
+  }
 })();
+</script>
+<script src="../pwa-install.js" defer></script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(function() {});
+}
 </script>
 <!-- night-city-meta:analytics-start -->
 <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "fabf804434a448e09dd5b9895880118b"}'></script><!-- End Cloudflare Web Analytics -->
