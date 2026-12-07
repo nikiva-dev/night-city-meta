@@ -1,9 +1,10 @@
 /* Night City Meta service worker
    - Pages: network first (fresh data when online), falls back to the last saved copy
      when offline or when the network takes longer than 3 seconds.
-   - Everything else: serve from cache instantly, refresh in the background.
-   Bump VERSION to force every device to drop its old cache. */
-const VERSION = 'ncm-v3';
+   - Scripts/styles: network first so layout/CSS updates win when online; cache offline.
+   - Images and other assets: serve from cache instantly, refresh in the background.
+   publish.py stamps VERSION on every publish so devices drop the old cache. */
+const VERSION = 'ncm-20261207-005931';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const ROOT = new URL('./', self.registration.scope).href;
@@ -23,7 +24,21 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => !k.startsWith(VERSION)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
+      // Old pages may still run a prior pwa-install.js with no update pill.
+      // Force open clients onto the new shell so layout/CSS updates land.
+      .then(() => self.clients.matchAll({ type: 'window', includeUncontrolled: true }))
+      .then((clients) => {
+        clients.forEach((client) => {
+          if (client.url && typeof client.navigate === 'function') {
+            client.navigate(client.url);
+          }
+        });
+      })
   );
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('fetch', (event) => {
@@ -35,9 +50,18 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(handlePage(event));
     return;
   }
-  if (url.origin === location.origin || req.destination === 'image') {
-    event.respondWith(staleWhileRevalidate(event));
+  if (url.origin !== location.origin) return;
+
+  if (
+    req.destination === 'style' ||
+    req.destination === 'script' ||
+    url.pathname.endsWith('.css') ||
+    url.pathname.endsWith('.js')
+  ) {
+    event.respondWith(networkFirstAsset(event));
+    return;
   }
+  event.respondWith(staleWhileRevalidate(event));
 });
 
 function handlePage(event) {
@@ -57,6 +81,22 @@ function handlePage(event) {
       new Promise((resolve) => setTimeout(() => resolve(cached), SLOW_MS)),
     ]);
   });
+}
+
+function networkFirstAsset(event) {
+  return caches.open(RUNTIME).then((cache) =>
+    fetch(event.request)
+      .then((res) => {
+        if (res && (res.ok || res.type === 'opaque')) cache.put(event.request, res.clone());
+        return res;
+      })
+      .catch(() =>
+        cache.match(event.request).then((cached) => {
+          if (cached) return cached;
+          return new Response('', { status: 503, statusText: 'Offline' });
+        })
+      )
+  );
 }
 
 function staleWhileRevalidate(event) {
