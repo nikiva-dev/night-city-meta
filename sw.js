@@ -4,7 +4,7 @@
    - Scripts/styles: network first so layout/CSS updates win when online; cache offline.
    - Images and other assets: serve from cache instantly, refresh in the background.
    publish.py stamps VERSION on every publish so devices drop the old cache. */
-const VERSION = 'ncm-20261207-005931';
+const VERSION = 'ncm-20261207-022816';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const ROOT = new URL('./', self.registration.scope).href;
