@@ -16,16 +16,33 @@ Usage (from night-city-meta root):
 from __future__ import annotations
 
 import argparse
+import functools
+import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import threading
+import urllib.request
+from datetime import datetime, timezone
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 ENSURE_SEO = Path(__file__).resolve().parent / "ensure_seo.py"
 SIBLING_NAMES = ("assets", "data", "panels")
+# Home Screen app (#12/#13): the publishable package sits beside this repo's
+# index.html source. Only these entries go live; concepts/, docs/, tools/,
+# INSTALL.md, and the preview PNG sheets stay local.
+PWA_DIR_NAME = "night-city-meta-pwa"
+PWA_FILES = ("manifest.webmanifest", "sw.js", "pwa-install.js", "favicon.svg")
+PWA_TREES = ("icons",)
+PWA_PATHS = (*PWA_FILES, *PWA_TREES)
+PWA_ID = "/night-city-meta/"
+PWA_START_URL = "/night-city-meta/?source=pwa"
+PWA_VERSION_RE = re.compile(r"const VERSION = '[^']+';")
 LIVE_URL = "https://nikiva-dev.github.io/night-city-meta/"
 DEFAULT_TCG_ROOT = Path.home() / "Desktop" / "CyberpunkTCG"
 
@@ -97,8 +114,51 @@ def resolve_dashboard(
     return dash, dash.parent
 
 
-def mirror_site(dashboard: Path, cum_dir: Path, dest_root: Path) -> list[str]:
-    """Copy shell + sibling folders into dest_root. Returns log lines."""
+def stamp_sw_version(sw_path: Path) -> str:
+    """Rewrite ``VERSION`` so every publish drops stale shell/runtime caches."""
+    stamp = datetime.now(timezone.utc).strftime("ncm-%Y%m%d-%H%M%S")
+    text = sw_path.read_text(encoding="utf-8")
+    new_text, count = PWA_VERSION_RE.subn(f"const VERSION = '{stamp}';", text, count=1)
+    if count != 1:
+        raise SystemExit(f"Could not stamp VERSION in {sw_path}")
+    sw_path.write_text(new_text, encoding="utf-8")
+    return stamp
+
+
+def mirror_web_app(dest_root: Path, package_dir: Path | None = None) -> list[str]:
+    """Copy the Home Screen app beside index.html, keeping ``icons/``."""
+    package = (package_dir or (REPO_ROOT / PWA_DIR_NAME)).resolve()
+    if not package.is_dir():
+        raise SystemExit(f"Home Screen package not found: {package}")
+    notes: list[str] = []
+    for name in PWA_FILES:
+        src = package / name
+        if not src.is_file():
+            raise SystemExit(f"Home Screen package is missing {name}: {src}")
+        shutil.copy2(src, dest_root / name)
+        notes.append(f"copied {name}")
+    for name in PWA_TREES:
+        src = package / name
+        dst = dest_root / name
+        if not src.is_dir():
+            raise SystemExit(f"Home Screen package is missing {name}/: {src}")
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(src, dst)
+        notes.append(f"copied {name}/")
+    version = stamp_sw_version(dest_root / "sw.js")
+    notes.append(f"stamped sw.js VERSION={version}")
+    return notes
+
+
+def mirror_site(
+    dashboard: Path,
+    cum_dir: Path,
+    dest_root: Path,
+    *,
+    web_app_dir: Path | None = None,
+) -> list[str]:
+    """Copy shell + sibling folders + Home Screen app into dest_root."""
     notes: list[str] = []
     dest_index = dest_root / "index.html"
     shutil.copy2(dashboard, dest_index)
@@ -114,7 +174,108 @@ def mirror_site(dashboard: Path, cum_dir: Path, dest_root: Path) -> list[str]:
             notes.append(f"copied {name}/")
         else:
             notes.append(f"skip {name}/ (missing at source)")
+    notes.extend(mirror_web_app(dest_root, web_app_dir))
+    eor_src = cum_dir / "eor_warsaw_sim"
+    if (eor_src / "dashboard.html").is_file():
+        eor_dst = dest_root / "eor"
+        eor_dst.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(eor_src / "dashboard.html", eor_dst / "index.html")
+        notes.append("copied EOR dashboard -> eor/index.html")
+        report = eor_src / "matchup_vs_champ.html"
+        if report.is_file():
+            shutil.copy2(report, eor_dst / "matchup_vs_champ.html")
+            notes.append("copied eor/matchup_vs_champ.html")
+    else:
+        notes.append("skip eor/ (no eor_warsaw_sim/dashboard.html)")
     return notes
+
+
+def web_app_problems(root: Path) -> list[str]:
+    """Return reasons the staged Home Screen app would not install."""
+    problems: list[str] = []
+    for name in PWA_PATHS:
+        if not (root / name).exists():
+            problems.append(f"missing {name}")
+    manifest_path = root / "manifest.webmanifest"
+    if manifest_path.is_file():
+        try:
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        except ValueError as exc:
+            problems.append(f"manifest is not JSON: {exc}")
+            manifest = {}
+        if manifest.get("id") != PWA_ID:
+            problems.append(f"manifest id is {manifest.get('id')!r}, not {PWA_ID!r}")
+        if manifest.get("scope") != PWA_ID:
+            problems.append(f"manifest scope is {manifest.get('scope')!r}, not {PWA_ID!r}")
+        if manifest.get("start_url") != PWA_START_URL:
+            problems.append(
+                f"manifest start_url is {manifest.get('start_url')!r}, not {PWA_START_URL!r}"
+            )
+        for icon in manifest.get("icons") or []:
+            src = str(icon.get("src") or "")
+            if not src:
+                problems.append("manifest icon has no src")
+            elif not (root / src).is_file():
+                problems.append(f"manifest icon missing: {src}")
+    index = root / "index.html"
+    if index.is_file():
+        text = index.read_text(encoding="utf-8")
+        for needle in (
+            'rel="manifest" href="manifest.webmanifest"',
+            'href="favicon.svg"',
+            'href="icons/icon-192.png"',
+            'href="icons/apple-touch-icon.png"',
+            'name="theme-color"',
+            'name="mobile-web-app-capable"',
+            "pwa-install.js",
+        ):
+            if needle not in text:
+                problems.append(f"index.html is missing {needle}")
+    else:
+        problems.append("missing index.html")
+    return problems
+
+
+def served_problems(root: Path) -> list[str]:
+    """Fetch every published app URL from a throwaway local server."""
+    manifest_path = root / "manifest.webmanifest"
+    if not manifest_path.is_file():
+        return ["missing manifest.webmanifest"]
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except ValueError as exc:
+        return [f"manifest is not JSON: {exc}"]
+    urls = list(PWA_FILES)
+    urls += [
+        str(icon.get("src"))
+        for icon in manifest.get("icons") or []
+        if icon.get("src")
+    ]
+    urls.append("icons/apple-touch-icon.png")
+
+    class QuietHandler(SimpleHTTPRequestHandler):
+        def log_message(self, format, *args):  # noqa: A003 - stdlib signature
+            return
+
+    handler = functools.partial(QuietHandler, directory=str(root))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    host, port = server.server_address[:2]
+    problems: list[str] = []
+    try:
+        for rel in urls:
+            url = f"http://{host}:{port}/{rel}"
+            try:
+                with urllib.request.urlopen(url, timeout=5) as res:
+                    if res.status != 200:
+                        problems.append(f"{rel}: {res.status}")
+            except Exception as exc:  # noqa: BLE001 - report every failed fetch
+                problems.append(f"{rel}: {exc}")
+    finally:
+        server.shutdown()
+        server.server_close()
+    return problems
 
 
 def run_ensure_seo() -> None:
@@ -143,7 +304,8 @@ def git_publish(*, skip_commit: bool, skip_push: bool) -> None:
         print("Done (copy + SEO/analytics). Skipped commit.")
         return
 
-    paths = ["index.html", "robots.txt", "sitemap.xml", *SIBLING_NAMES]
+    paths = ["index.html", "robots.txt", "sitemap.xml", *SIBLING_NAMES, *PWA_PATHS,
+             "eor"]
     subprocess.run(["git", "add", "--", *paths], cwd=str(REPO_ROOT), check=True)
     status = subprocess.run(
         ["git", "status", "--porcelain", "--", *paths],
@@ -194,7 +356,10 @@ def dry_run(dashboard: Path, cum_dir: Path) -> int:
         for name in SIBLING_NAMES:
             if (cum_dir / name).is_dir() and not (dest / name).is_dir():
                 raise SystemExit(f"dry-run: failed to stage {name}/")
-    print("dry-run ok (temp stage + SEO/analytics)")
+        problems = web_app_problems(dest) + served_problems(dest)
+        if problems:
+            raise SystemExit("dry-run: Home Screen app: " + " | ".join(problems))
+    print("dry-run ok (temp stage + SEO/analytics + Home Screen app)")
     return 0
 
 
@@ -214,16 +379,49 @@ def self_test() -> int:
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
 <title>World meta — all weeks</title>
 </head><body>
 <h1 id="page-title">World meta — all weeks</h1>
 <script>
 const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}};
 </script>
+<script src="pwa-install.js" defer></script>
 </body></html>
 """,
             encoding="utf-8",
         )
+
+        # Fake Home Screen package: the same publishable shape as the real one.
+        pwa = root / PWA_DIR_NAME
+        (pwa / "icons").mkdir(parents=True)
+        (pwa / "manifest.webmanifest").write_text(
+            json.dumps(
+                {
+                    "id": PWA_ID,
+                    "scope": PWA_ID,
+                    "start_url": PWA_START_URL,
+                    "icons": [
+                        {"src": "icons/icon-192.png", "sizes": "192x192"},
+                        {"src": "icons/icon-512.png", "sizes": "512x512"},
+                    ],
+                }
+            ),
+            encoding="utf-8",
+        )
+        (pwa / "sw.js").write_text(
+            "/* test */\nconst VERSION = 'ncm-v0';\n",
+            encoding="utf-8",
+        )
+        for name in ("pwa-install.js", "favicon.svg"):
+            (pwa / name).write_text(name, encoding="utf-8")
+        for name in ("icon-192.png", "icon-512.png", "apple-touch-icon.png"):
+            (pwa / "icons" / name).write_bytes(b"png")
 
         resolved = resolve_week_dir("w9", tcg_root=root)
         assert resolved == week.resolve(), resolved
@@ -239,10 +437,19 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
 
         dest = root / "pages"
         dest.mkdir()
-        mirror_site(got_dash, got_cum, dest)
+        mirror_site(got_dash, got_cum, dest, web_app_dir=pwa)
         assert (dest / "index.html").is_file()
         for name in SIBLING_NAMES:
             assert (dest / name / "probe.txt").read_text(encoding="utf-8") == name
+        for name in PWA_PATHS:
+            assert (dest / name).exists(), f"Home Screen {name} not staged"
+        stamped = (dest / "sw.js").read_text(encoding="utf-8")
+        assert "const VERSION = 'ncm-v0';" not in stamped, stamped
+        assert PWA_VERSION_RE.search(stamped), stamped
+        problems = web_app_problems(dest)
+        assert not problems, problems
+        served = served_problems(dest)
+        assert not served, served
 
         apply_seo_html_only(dest / "index.html")
         text = (dest / "index.html").read_text(encoding="utf-8")
