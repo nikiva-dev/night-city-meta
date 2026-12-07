@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,3.0,8
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,8
+main,(Don't Fear) The Reaper,3,core,1.0,2.88,8
+main,MaxTac AV,3,core,1.0,2.75,8
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.75,8
+main,Overwatch | Panam's Gift,3,core,1.0,2.75,8
+main,Sandevistan,3,core,1.0,2.75,8
+main,Peace Offering,3,core,1.0,2.62,8
+main,Mantis Blades,2,core,1.0,2.5,8
+main,Memory Relapse,3,core,0.875,3.0,7
+main,Wild in the Streets,2,core,0.875,2.0,7
+main,Industrial Assembly,3,flex,0.625,2.8,5
+main,La Llorona | Ghost of the Past,2,flex,0.625,1.8,5
+main,MaxTac Squadron,3,flex,0.5,3.0,4
+main,Satori | Sword of Saburo,1,flex,0.5,2.25,4
+side,Royce | Don't Call Me Simon,2,side,1.0,2.5,8
+side,Valentino Street Racer,2,side,0.5,2.0,4
+side,Detonate,1,side,0.5,1.25,4
+side,Nadia | Fighting Through Grief,2,side,0.375,2.33,3

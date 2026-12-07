@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Jacked-In Voodoo Boy,3,core,1.0,3.0,4
+main,Les Élémens,3,core,1.0,3.0,4
+main,Pyramid Song,3,core,1.0,3.0,4
+main,Chrome Reverie,3,core,1.0,2.75,4
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.75,4
+main,"Three Mouths, One Desire",3,core,1.0,2.75,4
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,2.5,4
+main,Towerfall,2,core,1.0,2.0,4
+main,Detonate,2,core,1.0,1.5,4
+main,Placide | Voodoo Sentinel,2,core,1.0,1.5,4
+main,Nocturne OP55 N1,3,core,0.75,3.0,3
+main,Trust No One,3,core,0.75,3.0,3
+main,Maman Brigitte | Spirit of Death,2,core,0.75,2.0,3
+main,Floor It,3,flex,0.5,3.0,2
+main,Mantis Blades,3,flex,0.5,3.0,2
+side,Detonate,1,side,0.75,1.67,3
+side,Modded Kusanagi,2,side,0.75,1.67,3
+side,Royce | Don't Call Me Simon,2,side,0.5,2.0,2
+side,Tetratronic Rippler,2,side,0.5,2.0,2

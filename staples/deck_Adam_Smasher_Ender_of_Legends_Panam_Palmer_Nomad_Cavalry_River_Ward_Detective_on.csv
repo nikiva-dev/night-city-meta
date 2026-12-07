@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Corporate Surveillance,3,core,1.0,3.0,2
+main,Mantis Blades,3,core,1.0,3.0,2
+main,MaxTac AV,3,core,1.0,3.0,2
+main,Memory Relapse,3,core,1.0,3.0,2
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,2
+main,Riot Shield,3,core,1.0,3.0,2
+main,Synapse Burnout,3,core,1.0,3.0,2
+main,Zetatech Faceplate,3,core,1.0,3.0,2
+main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.5,2
+main,Satori | Sword of Saburo,2,core,1.0,2.5,2
+main,Detonate,2,core,1.0,2.0,2
+main,Dexter DeShawn | One Last Chance,2,core,1.0,2.0,2
+main,Johnny Silverhand | Never Stop Fighting,2,core,1.0,2.0,2
+main,Mandibular Upgrade,2,core,1.0,2.0,2
+main,Jackie Welles | Ride or Die Choom,1,core,1.0,1.0,2
+main,Offduty Malfini,2,flex,0.5,2.0,1
+main,Saul Bright | Stormrider,1,flex,0.5,2.0,1
+side,Heywood Ripperdoc,2,side,0.5,2.0,1
+side,Nadia | Fighting Through Grief,2,side,0.5,2.0,1
+side,Royce | Don't Call Me Simon,2,side,0.5,2.0,1
+side,Saul Bright | Stormrider,1,side,0.5,1.0,1

@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,4
+main,Sandevistan,3,core,1.0,3.0,4
+main,Satori | Sword of Saburo,3,core,1.0,3.0,4
+main,Field Operator,2,core,1.0,2.5,4
+main,Goro Takemura | Losing His Way,2,core,1.0,2.25,4
+main,Minotaur,2,core,1.0,2.25,4
+main,Meredith Stout | Stone Cold Corpo,3,core,0.75,3.0,3
+main,(Don't Fear) The Reaper,3,core,0.75,2.67,3
+main,Corpo Security,3,core,0.75,2.67,3
+main,Industrial Assembly,3,core,0.75,2.67,3
+main,Synapse Burnout,2,core,0.75,2.33,3
+main,Arasaka Emergency Radioport,2,core,0.75,2.0,3
+main,Over the Edge,2,core,0.75,2.0,3
+main,La Llorona | Ghost of the Past,3,flex,0.5,3.0,2
+main,MaxTac Squadron,2,flex,0.5,2.5,2
+main,Shattered Memories,2,flex,0.5,2.5,2
+side,Detonate,3,side,0.5,3.0,2
+side,Johnny Silverhand | Never Stop Fighting,2,side,0.5,2.0,2
+side,Royce | Don't Call Me Simon,2,side,0.25,3.0,1

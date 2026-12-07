@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,(Don't Fear) The Reaper,3,core,1.0,3.0,8
+main,MaxTac Squadron,3,core,1.0,3.0,8
+main,Memory Relapse,3,core,1.0,3.0,8
+main,Zetatech Faceplate,3,core,1.0,3.0,8
+main,Overwatch | Panam's Gift,3,core,1.0,2.88,8
+main,Sandevistan,3,core,1.0,2.88,8
+main,Corpo Security,3,core,1.0,2.75,8
+main,Wild in the Streets,3,core,1.0,2.62,8
+main,MaxTac AV,2,core,0.875,2.43,7
+main,Dexter DeShawn | One Last Chance,3,core,0.75,2.67,6
+main,Riot Shield,2,core,0.75,2.17,6
+main,Synapse Burnout,2,core,0.75,1.67,6
+main,Take Control,2,core,0.75,1.67,6
+main,Valentino Street Racer,2,flex,0.625,2.4,5
+main,Pepe Najarro | Working Doubles,2,flex,0.625,2.0,5
+main,We Gotta Live Together,1,flex,0.625,1.8,5
+side,MaxTac Suppression Team,2,side,0.625,1.8,5
+side,Heywood Ripperdoc,2,side,0.5,2.0,4
+side,Caliber | Totentanz's Top Dog,2,side,0.375,2.33,3
+side,Riding Nomad,1,side,0.375,2.33,3

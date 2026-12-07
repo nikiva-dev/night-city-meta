@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Bonnie and Clyde,3,core,1.0,3.0,4
+main,Carnage at the Colosseum,3,core,1.0,3.0,4
+main,Mantis Blades,3,core,1.0,3.0,4
+main,Memory Relapse,3,core,1.0,3.0,4
+main,Synapse Burnout,3,core,1.0,3.0,4
+main,Detonate,3,core,1.0,2.75,4
+main,Riot Shield,2,core,1.0,1.5,4
+main,Pepe Najarro | Working Doubles,3,core,0.75,3.0,3
+main,Yorinobu Arasaka | Steel Dragon,3,core,0.75,3.0,3
+main,6th Street Recruits,3,core,0.75,2.67,3
+main,Gunpoint Diplomacy,2,core,0.75,2.33,3
+main,Satori | Sword of Saburo,2,core,0.75,2.33,3
+main,Animals Wrecker,2,core,0.75,2.0,3
+main,Maelstrom Zealots,1,core,0.75,1.33,3
+main,Saul Bright | Stormrider,1,core,0.75,1.33,3
+main,La Llorona | Ghost of the Past,3,flex,0.5,3.0,2
+side,Royce | Don't Call Me Simon,2,side,0.75,2.33,3
+side,Riot Shield,1,side,0.75,1.33,3
+side,Valentino Street Racer,2,side,0.5,1.5,2
+side,Shattered Memories,2,side,0.25,3.0,1

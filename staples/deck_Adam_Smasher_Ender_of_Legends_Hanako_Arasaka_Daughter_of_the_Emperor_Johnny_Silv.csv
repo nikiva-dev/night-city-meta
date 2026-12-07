@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Arasaka Emergency Radioport,3,core,1.0,3.0,1
+main,Bonnie and Clyde,3,core,1.0,3.0,1
+main,Carnage at the Colosseum,3,core,1.0,3.0,1
+main,Industrial Assembly,3,core,1.0,3.0,1
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,3.0,1
+main,Mantis Blades,3,core,1.0,3.0,1
+main,Peace Offering,3,core,1.0,3.0,1
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,1
+main,Satori | Sword of Saburo,3,core,1.0,3.0,1
+main,6th Street Recruits,2,core,1.0,2.0,1
+main,Animals Wrecker,2,core,1.0,2.0,1
+main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.0,1
+main,Synapse Burnout,2,core,1.0,2.0,1
+main,Valentino Street Racer,2,core,1.0,2.0,1
+main,Yorinobu Arasaka | Steel Dragon,2,core,1.0,2.0,1
+main,Take Control,1,core,1.0,1.0,1
+side,Riot Shield,3,side,1.0,3.0,1
+side,Detonate,2,side,1.0,2.0,1
+side,Royce | Don't Call Me Simon,2,side,1.0,2.0,1

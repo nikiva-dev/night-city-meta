@@ -1,0 +1,2024 @@
+{
+  "window": {
+    "week_key": "w4",
+    "week_label": "Week 4",
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "weeks_pooled": [
+      "w1",
+      "w2",
+      "w3",
+      "w4"
+    ],
+    "avg_players": 10,
+    "avg_players_pooled": 12,
+    "staples_min_lists": 12,
+    "players": 10,
+    "swiss_rounds": 4,
+    "top_cut": 4,
+    "complete_lists_last": 482,
+    "events_last": 255
+  },
+  "colors": [
+    {
+      "label": "R Y Y",
+      "ev": 0.4825,
+      "conv": 0.067,
+      "rank": 9,
+      "display": "YYR",
+      "conv_kind": "champ",
+      "conv_n_full": 791,
+      "conv_n_filt": 53,
+      "actual_share": 0.2726,
+      "tgw": 50.91
+    },
+    {
+      "label": "R R G",
+      "ev": 0.5371,
+      "conv": 0.08,
+      "rank": 2,
+      "display": "RRG",
+      "conv_kind": "champ",
+      "conv_n_full": 500,
+      "conv_n_filt": 40,
+      "actual_share": 0.1723,
+      "tgw": 54.01
+    },
+    {
+      "label": "G B B",
+      "ev": 0.5343,
+      "conv": 0.0771,
+      "rank": 3,
+      "display": "BBG",
+      "conv_kind": "champ",
+      "conv_n_full": 493,
+      "conv_n_filt": 38,
+      "actual_share": 0.1699,
+      "tgw": 53.85
+    },
+    {
+      "label": "R G G",
+      "ev": 0.5292,
+      "conv": 0.1003,
+      "rank": 4,
+      "display": "GGR",
+      "conv_kind": "champ",
+      "conv_n_full": 399,
+      "conv_n_filt": 40,
+      "actual_share": 0.1375,
+      "tgw": 54.21
+    },
+    {
+      "label": "Y Y B",
+      "ev": 0.4576,
+      "conv": 0.0534,
+      "rank": 10,
+      "display": "YYB",
+      "conv_kind": "champ",
+      "conv_n_full": 131,
+      "conv_n_filt": 7,
+      "actual_share": 0.0451,
+      "tgw": 48.0
+    }
+  ],
+  "legends_by_color": {
+    "R Y Y": [
+      {
+        "label": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+        "ev": 0.5271,
+        "conv": 0.0823,
+        "rank": 1,
+        "display": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+        "conv_kind": "champ",
+        "conv_n_full": 401,
+        "conv_n_filt": 33,
+        "colors": "R Y Y",
+        "colors_display": "YYR",
+        "actual_share": 0.1382,
+        "tgw": 53.79,
+        "beats": [
+          {
+            "label": "Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Corporate Exile",
+            "wr": 81.2,
+            "games": 16
+          },
+          {
+            "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+            "wr": 75.0,
+            "games": 12
+          },
+          {
+            "label": "Muamar Reyes — El Capitán | Rogue Amendiares — Preem Solo | V — Corporate Exile",
+            "wr": 75.0,
+            "games": 12
+          },
+          {
+            "label": "Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down | V — Corporate Exile",
+            "wr": 69.2,
+            "games": 13
+          },
+          {
+            "label": "Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Royce — Psycho on the Edge",
+            "wr": 63.6,
+            "games": 22
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Padre — Man of the Cross",
+            "wr": 61.3,
+            "games": 31
+          }
+        ],
+        "beats_summary": {
+          "fav": 15,
+          "unfav": 27,
+          "even": 6,
+          "total": 48,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      },
+      {
+        "label": "Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+        "ev": 0.4832,
+        "conv": 0.065,
+        "rank": 2,
+        "display": "Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+        "conv_kind": "champ",
+        "conv_n_full": 200,
+        "conv_n_filt": 13,
+        "colors": "R Y Y",
+        "colors_display": "YYR",
+        "actual_share": 0.0689,
+        "tgw": 51.3,
+        "beats": [
+          {
+            "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch",
+            "wr": 70.6,
+            "games": 17
+          },
+          {
+            "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+            "wr": 70.0,
+            "games": 10
+          },
+          {
+            "label": "Kerry Eurodyne — Axe, Attitude, Audience | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+            "wr": 66.7,
+            "games": 15
+          },
+          {
+            "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+            "wr": 65.6,
+            "games": 125
+          },
+          {
+            "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+            "wr": 64.3,
+            "games": 14
+          },
+          {
+            "label": "Dexter DeShawn — Off the Grid | Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite",
+            "wr": 63.6,
+            "games": 11
+          }
+        ],
+        "beats_summary": {
+          "fav": 13,
+          "unfav": 8,
+          "even": 4,
+          "total": 25,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      }
+    ],
+    "R R G": [
+      {
+        "label": "Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid",
+        "ev": 0.5285,
+        "conv": 0.0749,
+        "rank": 1,
+        "display": "Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid",
+        "conv_kind": "champ",
+        "conv_n_full": 227,
+        "conv_n_filt": 17,
+        "colors": "R R G",
+        "colors_display": "RRG",
+        "actual_share": 0.0782,
+        "tgw": 54.51,
+        "beats": [
+          {
+            "label": "Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Corporate Exile",
+            "wr": 65.0,
+            "games": 20
+          },
+          {
+            "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+            "wr": 61.9,
+            "games": 21
+          },
+          {
+            "label": "Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | V — Corporate Exile",
+            "wr": 58.6,
+            "games": 29
+          },
+          {
+            "label": "Dexter DeShawn — Off the Grid | Jackie Welles — Mama's Favorite | Padre — Man of the Cross",
+            "wr": 58.3,
+            "games": 12
+          },
+          {
+            "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+            "wr": 57.8,
+            "games": 128
+          },
+          {
+            "label": "Goro Takemura — Hands Unclean | Saburo Arasaka — Stubborn Patriarch | Yorinobu Arasaka — Embracing Destruction",
+            "wr": 54.5,
+            "games": 11
+          }
+        ],
+        "beats_summary": {
+          "fav": 11,
+          "unfav": 13,
+          "even": 5,
+          "total": 29,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      },
+      {
+        "label": "Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid",
+        "ev": 0.5442,
+        "conv": 0.097,
+        "rank": 2,
+        "display": "Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid",
+        "conv_kind": "champ",
+        "conv_n_full": 165,
+        "conv_n_filt": 16,
+        "colors": "R R G",
+        "colors_display": "RRG",
+        "actual_share": 0.0569,
+        "tgw": 55.42,
+        "beats": [
+          {
+            "label": "Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Padre — Man of the Cross",
+            "wr": 75.0,
+            "games": 16
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Kerry Eurodyne — Axe, Attitude, Audience | River Ward — Detective on the Hunt",
+            "wr": 55.6,
+            "games": 18
+          },
+          {
+            "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+            "wr": 53.9,
+            "games": 26
+          },
+          {
+            "label": "Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+            "wr": 53.3,
+            "games": 15
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+            "wr": 52.6,
+            "games": 215
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch",
+            "wr": 50.0,
+            "games": 16
+          }
+        ],
+        "beats_summary": {
+          "fav": 5,
+          "unfav": 11,
+          "even": 6,
+          "total": 22,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      }
+    ],
+    "G B B": [
+      {
+        "label": "Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me",
+        "ev": 0.5418,
+        "conv": 0.078,
+        "rank": 1,
+        "display": "Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me",
+        "conv_kind": "champ",
+        "conv_n_full": 423,
+        "conv_n_filt": 33,
+        "colors": "G B B",
+        "colors_display": "BBG",
+        "actual_share": 0.1458,
+        "tgw": 54.84,
+        "beats": [
+          {
+            "label": "Dexter DeShawn — Off the Grid | V — Streetkid | Wakako Okada — Peace and Harmony",
+            "wr": 76.5,
+            "games": 17
+          },
+          {
+            "label": "Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Padre — Man of the Cross",
+            "wr": 73.3,
+            "games": 15
+          },
+          {
+            "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+            "wr": 73.1,
+            "games": 26
+          },
+          {
+            "label": "Jackie Welles — Pour One Out For Me | Muamar Reyes — El Capitán | V — Corporate Exile",
+            "wr": 72.7,
+            "games": 11
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Padre — Man of the Cross",
+            "wr": 72.4,
+            "games": 29
+          },
+          {
+            "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+            "wr": 60.0,
+            "games": 20
+          }
+        ],
+        "beats_summary": {
+          "fav": 12,
+          "unfav": 35,
+          "even": 5,
+          "total": 52,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      }
+    ],
+    "R G G": [
+      {
+        "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+        "ev": 0.5885,
+        "conv": 0.1508,
+        "rank": 1,
+        "display": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+        "conv_kind": "champ",
+        "conv_n_full": 179,
+        "conv_n_filt": 27,
+        "colors": "R G G",
+        "colors_display": "GGR",
+        "actual_share": 0.0617,
+        "tgw": 57.63,
+        "beats": [
+          {
+            "label": "Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down | V — Corporate Exile",
+            "wr": 69.2,
+            "games": 13
+          },
+          {
+            "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+            "wr": 61.1,
+            "games": 18
+          },
+          {
+            "label": "Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Streetkid",
+            "wr": 60.0,
+            "games": 15
+          },
+          {
+            "label": "Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Panam Palmer — Nomad Cavalry",
+            "wr": 54.5,
+            "games": 11
+          },
+          {
+            "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+            "wr": 53.9,
+            "games": 26
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch",
+            "wr": 52.0,
+            "games": 25
+          }
+        ],
+        "beats_summary": {
+          "fav": 5,
+          "unfav": 12,
+          "even": 2,
+          "total": 19,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      }
+    ],
+    "Y Y B": [
+      {
+        "label": "River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | V — Corporate Exile",
+        "ev": 0.4694,
+        "conv": 0.0741,
+        "rank": 1,
+        "display": "River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | V — Corporate Exile",
+        "conv_kind": "champ",
+        "conv_n_full": 54,
+        "conv_n_filt": 4,
+        "colors": "Y Y B",
+        "colors_display": "YYB",
+        "actual_share": 0.0186,
+        "tgw": 50.44,
+        "beats": [
+          {
+            "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+            "wr": 71.4,
+            "games": 21
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+            "wr": 54.2,
+            "games": 72
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid",
+            "wr": 53.6,
+            "games": 28
+          },
+          {
+            "label": "Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me",
+            "wr": 52.8,
+            "games": 72
+          },
+          {
+            "label": "Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo",
+            "wr": 50.0,
+            "games": 12
+          },
+          {
+            "label": "Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid",
+            "wr": 47.1,
+            "games": 34
+          }
+        ],
+        "beats_summary": {
+          "fav": 4,
+          "unfav": 3,
+          "even": 1,
+          "total": 8,
+          "min_games": 10,
+          "win_pct": 52.0,
+          "lose_pct": 48.0
+        }
+      }
+    ]
+  },
+  "hero": {
+    "colors": "R Y Y",
+    "colors_display": "YYR",
+    "legends": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax"
+  },
+  "out_dir": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples",
+  "week_dir": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta",
+  "page": "staples",
+  "decks": {
+    "Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid",
+      "n_jobs": 62,
+      "n_cached": 62,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "Mantis Blades",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.984,
+          "mean_copies": 2.95,
+          "n_decks": 61
+        },
+        {
+          "card_name": "Pepe Najarro | Working Doubles",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.968,
+          "mean_copies": 2.88,
+          "n_decks": 60
+        },
+        {
+          "card_name": "Meredith Stout | Stone Cold Corpo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.968,
+          "mean_copies": 2.68,
+          "n_decks": 60
+        },
+        {
+          "card_name": "Memory Relapse",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.952,
+          "mean_copies": 2.92,
+          "n_decks": 59
+        },
+        {
+          "card_name": "Synapse Burnout",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.952,
+          "mean_copies": 2.71,
+          "n_decks": 59
+        },
+        {
+          "card_name": "Yorinobu Arasaka | Steel Dragon",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.952,
+          "mean_copies": 2.46,
+          "n_decks": 59
+        },
+        {
+          "card_name": "Carnage at the Colosseum",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.935,
+          "mean_copies": 2.98,
+          "n_decks": 58
+        },
+        {
+          "card_name": "Bonnie and Clyde",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.935,
+          "mean_copies": 2.9,
+          "n_decks": 58
+        },
+        {
+          "card_name": "Satori | Sword of Saburo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.935,
+          "mean_copies": 2.84,
+          "n_decks": 58
+        },
+        {
+          "card_name": "Industrial Assembly",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.935,
+          "mean_copies": 2.78,
+          "n_decks": 58
+        },
+        {
+          "card_name": "Peace Offering",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.919,
+          "mean_copies": 2.79,
+          "n_decks": 57
+        },
+        {
+          "card_name": "Animals Wrecker",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.903,
+          "mean_copies": 2.68,
+          "n_decks": 56
+        },
+        {
+          "card_name": "6th Street Recruits",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.903,
+          "mean_copies": 2.43,
+          "n_decks": 56
+        },
+        {
+          "card_name": "Valentino Street Racer",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.694,
+          "mean_copies": 1.84,
+          "n_decks": 43
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 1,
+          "role": "flex",
+          "inclusion": 0.452,
+          "mean_copies": 1.71,
+          "n_decks": 28
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Riot Shield",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.71,
+          "mean_copies": 1.77,
+          "n_decks": 44
+        },
+        {
+          "card_name": "Nadia | Fighting Through Grief",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.613,
+          "mean_copies": 2.45,
+          "n_decks": 38
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.613,
+          "mean_copies": 1.71,
+          "n_decks": 38
+        },
+        {
+          "card_name": "Royce | Don't Call Me Simon",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.355,
+          "mean_copies": 2.27,
+          "n_decks": 22
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "Adam_Smasher_Ender_of_Legends_Padre_Man_of_the_Cross_V_Streetkid",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_Adam_Smasher_Ender_of_Legends_Padre_Man_of_the_Cross_V_Streetkid.csv",
+      "beats": [
+        {
+          "label": "Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Padre — Man of the Cross",
+          "wr": 75.0,
+          "games": 16
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Kerry Eurodyne — Axe, Attitude, Audience | River Ward — Detective on the Hunt",
+          "wr": 55.6,
+          "games": 18
+        },
+        {
+          "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+          "wr": 53.9,
+          "games": 26
+        },
+        {
+          "label": "Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+          "wr": 53.3,
+          "games": 15
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+          "wr": 52.6,
+          "games": 215
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch",
+          "wr": 50.0,
+          "games": 16
+        }
+      ],
+      "beats_summary": {
+        "fav": 5,
+        "unfav": 11,
+        "even": 6,
+        "total": 22,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    },
+    "Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid",
+      "n_jobs": 76,
+      "n_cached": 76,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "Pepe Najarro | Working Doubles",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.97,
+          "n_decks": 76
+        },
+        {
+          "card_name": "Yorinobu Arasaka | Steel Dragon",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.95,
+          "n_decks": 76
+        },
+        {
+          "card_name": "Carnage at the Colosseum",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.91,
+          "n_decks": 76
+        },
+        {
+          "card_name": "Bonnie and Clyde",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.8,
+          "n_decks": 76
+        },
+        {
+          "card_name": "Memory Relapse",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.79,
+          "n_decks": 76
+        },
+        {
+          "card_name": "Meredith Stout | Stone Cold Corpo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.987,
+          "mean_copies": 2.53,
+          "n_decks": 75
+        },
+        {
+          "card_name": "Mantis Blades",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.974,
+          "mean_copies": 2.97,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Animals Wrecker",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.974,
+          "mean_copies": 2.65,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Industrial Assembly",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.947,
+          "mean_copies": 2.89,
+          "n_decks": 72
+        },
+        {
+          "card_name": "Synapse Burnout",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.908,
+          "mean_copies": 2.35,
+          "n_decks": 69
+        },
+        {
+          "card_name": "Satori | Sword of Saburo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.803,
+          "mean_copies": 2.75,
+          "n_decks": 61
+        },
+        {
+          "card_name": "Peace Offering",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.803,
+          "mean_copies": 2.43,
+          "n_decks": 61
+        },
+        {
+          "card_name": "Maelstrom Zealots",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.711,
+          "mean_copies": 1.78,
+          "n_decks": 54
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.684,
+          "mean_copies": 1.92,
+          "n_decks": 52
+        },
+        {
+          "card_name": "Riot Shield",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.658,
+          "mean_copies": 2.06,
+          "n_decks": 50
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Royce | Don't Call Me Simon",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.671,
+          "mean_copies": 2.25,
+          "n_decks": 51
+        },
+        {
+          "card_name": "Nadia | Fighting Through Grief",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.474,
+          "mean_copies": 2.31,
+          "n_decks": 36
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.474,
+          "mean_copies": 1.72,
+          "n_decks": 36
+        },
+        {
+          "card_name": "Riot Shield",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.408,
+          "mean_copies": 1.52,
+          "n_decks": 31
+        },
+        {
+          "card_name": "Maelstrom Zealots",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.289,
+          "mean_copies": 1.36,
+          "n_decks": 22
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "Adam_Smasher_Ender_of_Legends_Saburo_Arasaka_Stubborn_Patriarch_V_Streetkid",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_Adam_Smasher_Ender_of_Legends_Saburo_Arasaka_Stubborn_Patriarch_V_Streetkid.csv",
+      "beats": [
+        {
+          "label": "Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Corporate Exile",
+          "wr": 65.0,
+          "games": 20
+        },
+        {
+          "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+          "wr": 61.9,
+          "games": 21
+        },
+        {
+          "label": "Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | V — Corporate Exile",
+          "wr": 58.6,
+          "games": 29
+        },
+        {
+          "label": "Dexter DeShawn — Off the Grid | Jackie Welles — Mama's Favorite | Padre — Man of the Cross",
+          "wr": 58.3,
+          "games": 12
+        },
+        {
+          "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+          "wr": 57.8,
+          "games": 128
+        },
+        {
+          "label": "Goro Takemura — Hands Unclean | Saburo Arasaka — Stubborn Patriarch | Yorinobu Arasaka — Embracing Destruction",
+          "wr": 54.5,
+          "games": 11
+        }
+      ],
+      "beats_summary": {
+        "fav": 11,
+        "unfav": 13,
+        "even": 5,
+        "total": 29,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    },
+    "Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me",
+      "n_jobs": 140,
+      "n_cached": 140,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "Jacked-In Voodoo Boy",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 140
+        },
+        {
+          "card_name": "Les Élémens",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.99,
+          "n_decks": 140
+        },
+        {
+          "card_name": "Trust No One",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.99,
+          "n_decks": 140
+        },
+        {
+          "card_name": "Nocturne OP55 N1",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.96,
+          "n_decks": 140
+        },
+        {
+          "card_name": "Pyramid Song",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.96,
+          "n_decks": 140
+        },
+        {
+          "card_name": "Three Mouths, One Desire",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.986,
+          "mean_copies": 2.99,
+          "n_decks": 138
+        },
+        {
+          "card_name": "Peace Offering",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.979,
+          "mean_copies": 2.96,
+          "n_decks": 137
+        },
+        {
+          "card_name": "Pepe Najarro | Working Doubles",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.979,
+          "mean_copies": 2.92,
+          "n_decks": 137
+        },
+        {
+          "card_name": "Chrome Reverie",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.957,
+          "mean_copies": 2.46,
+          "n_decks": 134
+        },
+        {
+          "card_name": "Maman Brigitte | Spirit of Death",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.95,
+          "mean_copies": 2.36,
+          "n_decks": 133
+        },
+        {
+          "card_name": "Towerfall",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.943,
+          "mean_copies": 2.52,
+          "n_decks": 132
+        },
+        {
+          "card_name": "Take Control",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.843,
+          "mean_copies": 2.06,
+          "n_decks": 118
+        },
+        {
+          "card_name": "Floor It",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.814,
+          "mean_copies": 2.32,
+          "n_decks": 114
+        },
+        {
+          "card_name": "Lizzy Wizzy | Delicate Weapon",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.75,
+          "mean_copies": 1.97,
+          "n_decks": 105
+        },
+        {
+          "card_name": "Valentino Street Racer",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.7,
+          "mean_copies": 1.51,
+          "n_decks": 98
+        },
+        {
+          "card_name": "Riot Shield",
+          "copies": 1,
+          "role": "flex",
+          "inclusion": 0.579,
+          "mean_copies": 1.79,
+          "n_decks": 81
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Modded Kusanagi",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.629,
+          "mean_copies": 1.39,
+          "n_decks": 88
+        },
+        {
+          "card_name": "Riot Shield",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.529,
+          "mean_copies": 1.74,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Valentino Street Racer",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.507,
+          "mean_copies": 1.42,
+          "n_decks": 71
+        },
+        {
+          "card_name": "Placide | Voodoo Sentinel",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.371,
+          "mean_copies": 1.58,
+          "n_decks": 52
+        },
+        {
+          "card_name": "Mox Inciters",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.271,
+          "mean_copies": 1.89,
+          "n_decks": 38
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "Alt_Cunningham_Soulkiller_Architect_Hanako_Arasaka_Daughter_of_the_Emperor_Jacki",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_Alt_Cunningham_Soulkiller_Architect_Hanako_Arasaka_Daughter_of_the_Emperor_Jacki.csv",
+      "beats": [
+        {
+          "label": "Dexter DeShawn — Off the Grid | V — Streetkid | Wakako Okada — Peace and Harmony",
+          "wr": 76.5,
+          "games": 17
+        },
+        {
+          "label": "Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Padre — Man of the Cross",
+          "wr": 73.3,
+          "games": 15
+        },
+        {
+          "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+          "wr": 73.1,
+          "games": 26
+        },
+        {
+          "label": "Jackie Welles — Pour One Out For Me | Muamar Reyes — El Capitán | V — Corporate Exile",
+          "wr": 72.7,
+          "games": 11
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Padre — Man of the Cross",
+          "wr": 72.4,
+          "games": 29
+        },
+        {
+          "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+          "wr": 60.0,
+          "games": 20
+        }
+      ],
+      "beats_summary": {
+        "fav": 12,
+        "unfav": 35,
+        "even": 5,
+        "total": 52,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    },
+    "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+      "n_jobs": 74,
+      "n_cached": 74,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "(Don't Fear) The Reaper",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.97,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Memory Relapse",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.92,
+          "n_decks": 74
+        },
+        {
+          "card_name": "MaxTac AV",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.85,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Sandevistan",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.81,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Johnny Silverhand | Never Stop Fighting",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.73,
+          "n_decks": 74
+        },
+        {
+          "card_name": "Mantis Blades",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.986,
+          "mean_copies": 2.99,
+          "n_decks": 73
+        },
+        {
+          "card_name": "MaxTac Squadron",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.986,
+          "mean_copies": 2.82,
+          "n_decks": 73
+        },
+        {
+          "card_name": "Overwatch | Panam's Gift",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.986,
+          "mean_copies": 2.6,
+          "n_decks": 73
+        },
+        {
+          "card_name": "Meredith Stout | Stone Cold Corpo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.973,
+          "mean_copies": 2.62,
+          "n_decks": 72
+        },
+        {
+          "card_name": "Wild in the Streets",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.973,
+          "mean_copies": 2.25,
+          "n_decks": 72
+        },
+        {
+          "card_name": "Corpo Security",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.959,
+          "mean_copies": 1.99,
+          "n_decks": 71
+        },
+        {
+          "card_name": "Satori | Sword of Saburo",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.919,
+          "mean_copies": 2.19,
+          "n_decks": 68
+        },
+        {
+          "card_name": "Pepe Najarro | Working Doubles",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.865,
+          "mean_copies": 2.23,
+          "n_decks": 64
+        },
+        {
+          "card_name": "Peace Offering",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.811,
+          "mean_copies": 2.77,
+          "n_decks": 60
+        },
+        {
+          "card_name": "Riot Shield",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.622,
+          "mean_copies": 1.93,
+          "n_decks": 46
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Royce | Don't Call Me Simon",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.838,
+          "mean_copies": 2.44,
+          "n_decks": 62
+        },
+        {
+          "card_name": "Riding Nomad",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.527,
+          "mean_copies": 2.28,
+          "n_decks": 39
+        },
+        {
+          "card_name": "Take Control",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.473,
+          "mean_copies": 1.74,
+          "n_decks": 35
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.378,
+          "mean_copies": 2.04,
+          "n_decks": 28
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "Jackie_Welles_Mama_s_Favorite_Padre_Man_of_the_Cross_V_Streetkid",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_Jackie_Welles_Mama_s_Favorite_Padre_Man_of_the_Cross_V_Streetkid.csv",
+      "beats": [
+        {
+          "label": "Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down | V — Corporate Exile",
+          "wr": 69.2,
+          "games": 13
+        },
+        {
+          "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+          "wr": 61.1,
+          "games": 18
+        },
+        {
+          "label": "Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Streetkid",
+          "wr": 60.0,
+          "games": 15
+        },
+        {
+          "label": "Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Panam Palmer — Nomad Cavalry",
+          "wr": 54.5,
+          "games": 11
+        },
+        {
+          "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+          "wr": 53.9,
+          "games": 26
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch",
+          "wr": 52.0,
+          "games": 25
+        }
+      ],
+      "beats_summary": {
+        "fav": 5,
+        "unfav": 12,
+        "even": 2,
+        "total": 19,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    },
+    "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+      "n_jobs": 127,
+      "n_cached": 127,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "Adrenaline Converter",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 127
+        },
+        {
+          "card_name": "Mantis Blades",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 127
+        },
+        {
+          "card_name": "Zetatech Faceplate",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.992,
+          "mean_copies": 3.0,
+          "n_decks": 126
+        },
+        {
+          "card_name": "Bootleg Black Sapphire Show",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.976,
+          "mean_copies": 2.96,
+          "n_decks": 124
+        },
+        {
+          "card_name": "Satori | Sword of Saburo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.976,
+          "mean_copies": 2.96,
+          "n_decks": 124
+        },
+        {
+          "card_name": "Mandibular Upgrade",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.961,
+          "mean_copies": 2.77,
+          "n_decks": 122
+        },
+        {
+          "card_name": "Johnny Silverhand | Never Stop Fighting",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.953,
+          "mean_copies": 2.92,
+          "n_decks": 121
+        },
+        {
+          "card_name": "Live with the Aftermath",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.921,
+          "mean_copies": 2.76,
+          "n_decks": 117
+        },
+        {
+          "card_name": "Secondhand Bombus",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.906,
+          "mean_copies": 2.52,
+          "n_decks": 115
+        },
+        {
+          "card_name": "Meredith Stout | Stone Cold Corpo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.882,
+          "mean_copies": 2.64,
+          "n_decks": 112
+        },
+        {
+          "card_name": "Gorilla Arms",
+          "copies": 1,
+          "role": "core",
+          "inclusion": 0.787,
+          "mean_copies": 1.24,
+          "n_decks": 100
+        },
+        {
+          "card_name": "Rockn' Rockerboy",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.717,
+          "mean_copies": 2.01,
+          "n_decks": 91
+        },
+        {
+          "card_name": "Safety Override",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.693,
+          "mean_copies": 2.2,
+          "n_decks": 88
+        },
+        {
+          "card_name": "Sketchy Ripper",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.63,
+          "mean_copies": 2.27,
+          "n_decks": 80
+        },
+        {
+          "card_name": "Dexter DeShawn | One Last Chance",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.583,
+          "mean_copies": 2.03,
+          "n_decks": 74
+        },
+        {
+          "card_name": "6th Street Recruits",
+          "copies": 1,
+          "role": "flex",
+          "inclusion": 0.496,
+          "mean_copies": 2.37,
+          "n_decks": 63
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Royce | Don't Call Me Simon",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.795,
+          "mean_copies": 2.28,
+          "n_decks": 101
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.764,
+          "mean_copies": 1.85,
+          "n_decks": 97
+        },
+        {
+          "card_name": "MaxTac Suppression Team",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.535,
+          "mean_copies": 1.72,
+          "n_decks": 68
+        },
+        {
+          "card_name": "Heywood Ripperdoc",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.488,
+          "mean_copies": 1.56,
+          "n_decks": 62
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "Adam_Smasher_Ender_of_Legends_River_Ward_Detective_on_the_Hunt_Viktor_Vektor_Sit",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_Adam_Smasher_Ender_of_Legends_River_Ward_Detective_on_the_Hunt_Viktor_Vektor_Sit.csv",
+      "beats": [
+        {
+          "label": "Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Corporate Exile",
+          "wr": 81.2,
+          "games": 16
+        },
+        {
+          "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+          "wr": 75.0,
+          "games": 12
+        },
+        {
+          "label": "Muamar Reyes — El Capitán | Rogue Amendiares — Preem Solo | V — Corporate Exile",
+          "wr": 75.0,
+          "games": 12
+        },
+        {
+          "label": "Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down | V — Corporate Exile",
+          "wr": 69.2,
+          "games": 13
+        },
+        {
+          "label": "Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Royce — Psycho on the Edge",
+          "wr": 63.6,
+          "games": 22
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Padre — Man of the Cross",
+          "wr": 61.3,
+          "games": 31
+        }
+      ],
+      "beats_summary": {
+        "fav": 15,
+        "unfav": 27,
+        "even": 6,
+        "total": 48,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    },
+    "Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+      "n_jobs": 49,
+      "n_cached": 49,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "Adrenaline Converter",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 49
+        },
+        {
+          "card_name": "Zetatech Faceplate",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 49
+        },
+        {
+          "card_name": "Mantis Blades",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.96,
+          "n_decks": 49
+        },
+        {
+          "card_name": "Bootleg Black Sapphire Show",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.94,
+          "n_decks": 49
+        },
+        {
+          "card_name": "Johnny Silverhand | Never Stop Fighting",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.92,
+          "n_decks": 49
+        },
+        {
+          "card_name": "Live with the Aftermath",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 2.92,
+          "n_decks": 49
+        },
+        {
+          "card_name": "Satori | Sword of Saburo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.939,
+          "mean_copies": 2.87,
+          "n_decks": 46
+        },
+        {
+          "card_name": "Meredith Stout | Stone Cold Corpo",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.939,
+          "mean_copies": 2.76,
+          "n_decks": 46
+        },
+        {
+          "card_name": "Mandibular Upgrade",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.939,
+          "mean_copies": 2.15,
+          "n_decks": 46
+        },
+        {
+          "card_name": "Safety Override",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.918,
+          "mean_copies": 2.4,
+          "n_decks": 45
+        },
+        {
+          "card_name": "Secondhand Bombus",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.878,
+          "mean_copies": 2.47,
+          "n_decks": 43
+        },
+        {
+          "card_name": "Gorilla Arms",
+          "copies": 1,
+          "role": "core",
+          "inclusion": 0.857,
+          "mean_copies": 1.38,
+          "n_decks": 42
+        },
+        {
+          "card_name": "MaxTac Suppression Team",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.653,
+          "mean_copies": 2.06,
+          "n_decks": 32
+        },
+        {
+          "card_name": "Dexter DeShawn | One Last Chance",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.592,
+          "mean_copies": 1.9,
+          "n_decks": 29
+        },
+        {
+          "card_name": "Sketchy Ripper",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.551,
+          "mean_copies": 2.41,
+          "n_decks": 27
+        },
+        {
+          "card_name": "Rockn' Rockerboy",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.551,
+          "mean_copies": 1.93,
+          "n_decks": 27
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 1,
+          "role": "flex",
+          "inclusion": 0.551,
+          "mean_copies": 1.74,
+          "n_decks": 27
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Heywood Ripperdoc",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.816,
+          "mean_copies": 1.57,
+          "n_decks": 40
+        },
+        {
+          "card_name": "Royce | Don't Call Me Simon",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.796,
+          "mean_copies": 2.15,
+          "n_decks": 39
+        },
+        {
+          "card_name": "Detonate",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.735,
+          "mean_copies": 1.5,
+          "n_decks": 36
+        },
+        {
+          "card_name": "MaxTac Suppression Team",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.449,
+          "mean_copies": 1.5,
+          "n_decks": 22
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "Adam_Smasher_Ender_of_Legends_Muamar_Reyes_El_Capit_n_River_Ward_Detective_on_th",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_Adam_Smasher_Ender_of_Legends_Muamar_Reyes_El_Capit_n_River_Ward_Detective_on_th.csv",
+      "beats": [
+        {
+          "label": "Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch",
+          "wr": 70.6,
+          "games": 17
+        },
+        {
+          "label": "Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán",
+          "wr": 70.0,
+          "games": 10
+        },
+        {
+          "label": "Kerry Eurodyne — Axe, Attitude, Audience | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt",
+          "wr": 66.7,
+          "games": 15
+        },
+        {
+          "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+          "wr": 65.6,
+          "games": 125
+        },
+        {
+          "label": "Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid",
+          "wr": 64.3,
+          "games": 14
+        },
+        {
+          "label": "Dexter DeShawn — Off the Grid | Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite",
+          "wr": 63.6,
+          "games": 11
+        }
+      ],
+      "beats_summary": {
+        "fav": 13,
+        "unfav": 8,
+        "even": 4,
+        "total": 25,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    },
+    "River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | V — Corporate Exile": {
+      "ok": true,
+      "reason": "ok",
+      "legends": "River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | V — Corporate Exile",
+      "n_jobs": 17,
+      "n_cached": 17,
+      "max_rank": 4,
+      "main_size_target": 40,
+      "side_size_target": 7,
+      "main": [
+        {
+          "card_name": "Adrenaline Converter",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 17
+        },
+        {
+          "card_name": "Live with the Aftermath",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 17
+        },
+        {
+          "card_name": "Zetatech Faceplate",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 1.0,
+          "mean_copies": 3.0,
+          "n_decks": 17
+        },
+        {
+          "card_name": "Bootleg Black Sapphire Show",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.941,
+          "mean_copies": 3.0,
+          "n_decks": 16
+        },
+        {
+          "card_name": "Placide | Voodoo Sentinel",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.941,
+          "mean_copies": 2.06,
+          "n_decks": 16
+        },
+        {
+          "card_name": "Safety Override",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.882,
+          "mean_copies": 2.67,
+          "n_decks": 15
+        },
+        {
+          "card_name": "Psycho Squad",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.765,
+          "mean_copies": 2.54,
+          "n_decks": 13
+        },
+        {
+          "card_name": "Dying Night | V's Pistol",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.765,
+          "mean_copies": 2.31,
+          "n_decks": 13
+        },
+        {
+          "card_name": "Nocturne OP55 N1",
+          "copies": 3,
+          "role": "core",
+          "inclusion": 0.706,
+          "mean_copies": 3.0,
+          "n_decks": 12
+        },
+        {
+          "card_name": "Dexter DeShawn | One Last Chance",
+          "copies": 2,
+          "role": "core",
+          "inclusion": 0.706,
+          "mean_copies": 2.08,
+          "n_decks": 12
+        },
+        {
+          "card_name": "Augmented Negotiators",
+          "copies": 3,
+          "role": "flex",
+          "inclusion": 0.588,
+          "mean_copies": 2.6,
+          "n_decks": 10
+        },
+        {
+          "card_name": "Chrome Reverie",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.588,
+          "mean_copies": 2.3,
+          "n_decks": 10
+        },
+        {
+          "card_name": "NetWatch Netdriver",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.588,
+          "mean_copies": 2.1,
+          "n_decks": 10
+        },
+        {
+          "card_name": "Floor It",
+          "copies": 3,
+          "role": "flex",
+          "inclusion": 0.529,
+          "mean_copies": 3.0,
+          "n_decks": 9
+        },
+        {
+          "card_name": "Gorilla Arms",
+          "copies": 2,
+          "role": "flex",
+          "inclusion": 0.529,
+          "mean_copies": 2.22,
+          "n_decks": 9
+        },
+        {
+          "card_name": "Secondhand Bombus",
+          "copies": 1,
+          "role": "flex",
+          "inclusion": 0.529,
+          "mean_copies": 1.89,
+          "n_decks": 9
+        }
+      ],
+      "side": [
+        {
+          "card_name": "Heywood Ripperdoc",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.882,
+          "mean_copies": 1.8,
+          "n_decks": 15
+        },
+        {
+          "card_name": "Caliber | Totentanz's Top Dog",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.706,
+          "mean_copies": 2.42,
+          "n_decks": 12
+        },
+        {
+          "card_name": "MaxTac Suppression Team",
+          "copies": 2,
+          "role": "side",
+          "inclusion": 0.471,
+          "mean_copies": 1.88,
+          "n_decks": 8
+        },
+        {
+          "card_name": "Modded Kusanagi",
+          "copies": 1,
+          "role": "side",
+          "inclusion": 0.353,
+          "mean_copies": 1.33,
+          "n_decks": 6
+        }
+      ],
+      "main_total": 40,
+      "side_total": 7,
+      "slug": "River_Ward_Detective_on_the_Hunt_Rogue_Amendiares_Preem_Solo_V_Corporate_Exile",
+      "csv": "C:\\Users\\Nikola\\Desktop\\CyberpunkTCG\\WTNC\\WTNC_w4_2026-12-05\\world_meta\\cumulative\\staples\\deck_River_Ward_Detective_on_the_Hunt_Rogue_Amendiares_Preem_Solo_V_Corporate_Exile.csv",
+      "beats": [
+        {
+          "label": "Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid",
+          "wr": 71.4,
+          "games": 21
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax",
+          "wr": 54.2,
+          "games": 72
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid",
+          "wr": 53.6,
+          "games": 28
+        },
+        {
+          "label": "Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me",
+          "wr": 52.8,
+          "games": 72
+        },
+        {
+          "label": "Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo",
+          "wr": 50.0,
+          "games": 12
+        },
+        {
+          "label": "Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid",
+          "wr": 47.1,
+          "games": 34
+        }
+      ],
+      "beats_summary": {
+        "fav": 4,
+        "unfav": 3,
+        "even": 1,
+        "total": 8,
+        "min_games": 10,
+        "win_pct": 52.0,
+        "lose_pct": 48.0
+      }
+    }
+  }
+}

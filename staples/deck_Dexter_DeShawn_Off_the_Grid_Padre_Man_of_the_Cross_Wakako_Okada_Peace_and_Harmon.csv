@@ -1,0 +1,19 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,6th Street Recruits,3,core,1.0,3.0,2
+main,Chrome Reverie,3,core,1.0,3.0,2
+main,Mantis Blades,3,core,1.0,3.0,2
+main,Satori | Sword of Saburo,3,core,1.0,3.0,2
+main,Synapse Burnout,3,core,1.0,3.0,2
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,2.5,2
+main,MaxTac AV,2,core,1.0,2.5,2
+main,Nocturne OP55 N1,2,core,1.0,2.5,2
+main,Valentino Street Racer,2,core,1.0,2.0,2
+main,Detonate,3,flex,0.5,3.0,1
+main,Floor It,3,flex,0.5,3.0,1
+main,Industrial Assembly,3,flex,0.5,3.0,1
+main,Johnny Silverhand | Never Stop Fighting,3,flex,0.5,3.0,1
+main,NetWatch Netdriver,3,flex,0.5,3.0,1
+main,Pepe Najarro | Working Doubles,2,flex,0.5,3.0,1
+side,Take Control,2,side,1.0,2.0,2
+side,Riot Shield,3,side,0.5,3.0,1
+side,Memory Relapse,2,side,0.5,2.0,1

@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,17
+main,Live with the Aftermath,3,core,1.0,3.0,17
+main,Zetatech Faceplate,3,core,1.0,3.0,17
+main,Bootleg Black Sapphire Show,3,core,0.941,3.0,16
+main,Placide | Voodoo Sentinel,2,core,0.941,2.06,16
+main,Safety Override,3,core,0.882,2.67,15
+main,Psycho Squad,3,core,0.765,2.54,13
+main,Dying Night | V's Pistol,2,core,0.765,2.31,13
+main,Nocturne OP55 N1,3,core,0.706,3.0,12
+main,Dexter DeShawn | One Last Chance,2,core,0.706,2.08,12
+main,Augmented Negotiators,3,flex,0.588,2.6,10
+main,Chrome Reverie,2,flex,0.588,2.3,10
+main,NetWatch Netdriver,2,flex,0.588,2.1,10
+main,Floor It,3,flex,0.529,3.0,9
+main,Gorilla Arms,2,flex,0.529,2.22,9
+main,Secondhand Bombus,1,flex,0.529,1.89,9
+side,Heywood Ripperdoc,2,side,0.882,1.8,15
+side,Caliber | Totentanz's Top Dog,2,side,0.706,2.42,12
+side,MaxTac Suppression Team,2,side,0.471,1.88,8
+side,Modded Kusanagi,1,side,0.353,1.33,6
