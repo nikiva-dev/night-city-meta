@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,0.996,2.99,231
+main,Adrenaline Converter,3,core,0.991,3.0,230
+main,Zetatech Faceplate,3,core,0.987,3.0,229
+main,Satori | Sword of Saburo,3,core,0.983,2.96,228
+main,Bootleg Black Sapphire Show,3,core,0.978,2.95,227
+main,Johnny Silverhand | Never Stop Fighting,3,core,0.966,2.92,224
+main,Mandibular Upgrade,3,core,0.944,2.73,219
+main,Live with the Aftermath,3,core,0.922,2.77,214
+main,Meredith Stout | Stone Cold Corpo,3,core,0.892,2.64,207
+main,Secondhand Bombus,2,core,0.866,2.5,201
+main,Gorilla Arms,1,core,0.819,1.36,190
+main,Rockn' Rockerboy,2,core,0.707,2.05,164
+main,Sketchy Ripper,2,flex,0.659,2.25,153
+main,Safety Override,2,flex,0.634,2.2,147
+main,Dexter DeShawn | One Last Chance,2,flex,0.599,2.01,139
+main,6th Street Recruits,2,flex,0.478,2.34,111
+side,Royce | Don't Call Me Simon,2,side,0.733,2.24,170
+side,Detonate,2,side,0.69,1.89,160
+side,MaxTac Suppression Team,2,side,0.56,1.85,130
+side,Heywood Ripperdoc,1,side,0.448,1.53,104

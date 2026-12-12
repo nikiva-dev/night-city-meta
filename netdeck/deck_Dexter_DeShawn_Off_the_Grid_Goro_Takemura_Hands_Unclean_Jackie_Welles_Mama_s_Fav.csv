@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,3.0,9
+main,Sandevistan,3,core,1.0,3.0,9
+main,Mantis Blades,3,core,1.0,2.89,9
+main,(Don't Fear) The Reaper,3,core,1.0,2.56,9
+main,Satori | Sword of Saburo,3,core,1.0,2.56,9
+main,Wild in the Streets,2,core,1.0,2.22,9
+main,MaxTac Squadron,3,core,0.889,3.0,8
+main,MaxTac AV,3,core,0.889,2.75,8
+main,Memory Relapse,3,core,0.889,2.62,8
+main,Corpo Security,3,core,0.778,2.71,7
+main,Johnny Silverhand | Never Stop Fighting,2,core,0.778,2.29,7
+main,Synapse Burnout,2,core,0.778,2.29,7
+main,Overwatch | Panam's Gift,3,flex,0.667,2.83,6
+main,Detonate,2,flex,0.556,2.2,5
+main,Riot Shield,2,flex,0.556,2.0,5
+side,Royce | Don't Call Me Simon,3,side,0.889,2.75,8
+side,Detonate,1,side,0.667,1.67,6
+side,Take Control,2,side,0.444,1.75,4
+side,Riding Nomad,1,side,0.333,2.0,3

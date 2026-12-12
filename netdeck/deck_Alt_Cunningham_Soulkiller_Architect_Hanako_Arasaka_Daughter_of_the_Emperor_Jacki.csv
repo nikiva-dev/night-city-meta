@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Les Élémens,3,core,0.996,2.96,269
+main,Pyramid Song,3,core,0.996,2.96,269
+main,Nocturne OP55 N1,3,core,0.996,2.93,269
+main,Trust No One,3,core,0.993,2.99,268
+main,Jacked-In Voodoo Boy,3,core,0.989,2.99,267
+main,"Three Mouths, One Desire",3,core,0.985,2.97,266
+main,Peace Offering,3,core,0.974,2.96,263
+main,Chrome Reverie,3,core,0.97,2.56,262
+main,Pepe Najarro | Working Doubles,3,core,0.967,2.9,261
+main,Towerfall,2,core,0.959,2.42,259
+main,Maman Brigitte | Spirit of Death,2,core,0.926,2.33,250
+main,Take Control,2,core,0.8,2.03,216
+main,Lizzy Wizzy | Delicate Weapon,2,core,0.789,2.1,213
+main,Floor It,2,core,0.778,2.33,210
+main,Valentino Street Racer,2,flex,0.644,1.54,174
+main,Riot Shield,1,flex,0.522,1.76,141
+side,Modded Kusanagi,1,side,0.611,1.45,165
+side,Riot Shield,2,side,0.556,1.81,150
+side,Valentino Street Racer,1,side,0.433,1.42,117
+side,Placide | Voodoo Sentinel,2,side,0.385,1.5,104
+side,Mox Inciters,1,side,0.256,1.84,69

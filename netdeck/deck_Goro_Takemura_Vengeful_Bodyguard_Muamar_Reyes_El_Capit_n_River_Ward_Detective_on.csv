@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mandibular Upgrade,3,core,1.0,3.0,2
+main,Adrenaline Converter,2,core,1.0,2.5,2
+main,Nadia | Fighting Through Grief,2,core,1.0,2.0,2
+main,Riot Shield,2,core,1.0,2.0,2
+main,Synapse Burnout,2,core,1.0,2.0,2
+main,The Heist,2,core,1.0,2.0,2
+main,Viktor Vektor | You Might Feel a Little Pinch,2,core,1.0,2.0,2
+main,Peace Offering,2,core,1.0,1.5,2
+main,Rockn' Rockerboy,2,core,1.0,1.5,2
+main,Afterparty at Lizzie's,3,flex,0.5,3.0,1
+main,Gorilla Arms,3,flex,0.5,3.0,1
+main,Maelstrom Zealots,3,flex,0.5,3.0,1
+main,MaxTac AV,3,flex,0.5,3.0,1
+main,Saul Bright | Stormrider,3,flex,0.5,3.0,1
+main,Trauma Team Operatives,3,flex,0.5,3.0,1
+main,Cyberpsychosis,2,flex,0.5,2.0,1
+main,Augmented Negotiators,1,flex,0.5,1.0,1
+side,Corpo Security,3,side,0.5,3.0,1
+side,Peace Offering,1,side,0.5,1.0,1
+side,Rockn' Rockerboy,1,side,0.5,1.0,1

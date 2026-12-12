@@ -1,0 +1,19 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Corpo Security,3,core,1.0,3.0,5
+main,Les Élémens,3,core,1.0,3.0,5
+main,MaxTac AV,3,core,1.0,3.0,5
+main,Nocturne OP55 N1,3,core,1.0,3.0,5
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,5
+main,Dying Night | V's Pistol,3,core,1.0,2.8,5
+main,NetWatch Netdriver,3,core,1.0,2.8,5
+main,Synapse Burnout,3,core,1.0,2.6,5
+main,Memory Relapse,2,core,1.0,2.4,5
+main,Towerfall,2,core,1.0,2.4,5
+main,MT0D12 Flathead,2,core,1.0,2.2,5
+main,Take Control,2,core,1.0,2.2,5
+main,Maman Brigitte | Spirit of Death,3,core,0.8,3.0,4
+main,Floor It,3,flex,0.6,2.67,3
+main,Chrome Reverie,2,flex,0.6,2.33,3
+side,Valentino Street Racer,3,side,0.6,2.67,3
+side,Riot Shield,3,side,0.4,3.0,2
+side,Modded Kusanagi,1,side,0.4,1.0,2

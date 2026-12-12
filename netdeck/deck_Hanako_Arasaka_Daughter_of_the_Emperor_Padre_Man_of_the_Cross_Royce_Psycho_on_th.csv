@@ -1,0 +1,23 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Satori | Sword of Saburo,3,core,1.0,3.0,3
+main,Mantis Blades,3,core,1.0,2.67,3
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.67,3
+main,Sandevistan,3,core,1.0,2.67,3
+main,(Don't Fear) The Reaper,2,core,1.0,2.0,3
+main,La Llorona | Ghost of the Past,2,core,1.0,2.0,3
+main,Riot Shield,2,core,1.0,2.0,3
+main,Sandayu Oda | Hanako's Guardian,2,core,1.0,2.0,3
+main,Fool on the Hill,3,flex,0.667,3.0,2
+main,Memory Relapse,3,flex,0.667,3.0,2
+main,Overwatch | Panam's Gift,3,flex,0.667,3.0,2
+main,Detonate,2,flex,0.667,2.0,2
+main,Johnny Silverhand | Never Stop Fighting,2,flex,0.667,2.0,2
+main,MaxTac AV,2,flex,0.667,2.0,2
+main,Panam Palmer | Strength Through Family,2,flex,0.667,2.0,2
+main,V | Roamer of the Badlands,2,flex,0.667,2.0,2
+main,Wild in the Streets,1,flex,0.667,2.0,2
+side,Detonate,1,side,1.0,1.33,3
+side,Corpo Security,2,side,0.667,2.0,2
+side,Wild in the Streets,2,side,0.667,1.5,2
+side,(Don't Fear) The Reaper,1,side,0.667,1.0,2
+side,Kerry Eurodyne | The Last Rockerboy,1,side,0.333,2.0,1

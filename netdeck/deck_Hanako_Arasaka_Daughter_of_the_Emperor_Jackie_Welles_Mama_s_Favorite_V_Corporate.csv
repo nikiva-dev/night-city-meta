@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,MaxTac Squadron,3,core,1.0,3.0,8
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,8
+main,Sandevistan,3,core,1.0,3.0,8
+main,Memory Relapse,3,core,1.0,2.88,8
+main,Overwatch | Panam's Gift,3,core,1.0,2.88,8
+main,Riot Shield,3,core,1.0,2.88,8
+main,(Don't Fear) The Reaper,2,core,1.0,2.38,8
+main,Corpo Security,2,core,1.0,2.12,8
+main,MaxTac AV,3,core,0.875,3.0,7
+main,Nocturne OP55 N1,3,core,0.875,3.0,7
+main,Wild in the Streets,3,core,0.875,2.86,7
+main,Dying Night | V's Pistol,3,core,0.875,2.71,7
+main,Take Control,2,core,0.75,2.0,6
+main,Panam Palmer | Strength Through Family,2,flex,0.625,2.0,5
+main,Rogue Amendiares | Queen of the Afterlife,2,flex,0.625,2.0,5
+side,Riding Nomad,3,side,0.75,2.83,6
+side,Modded Kusanagi,1,side,0.75,1.0,6
+side,(Don't Fear) The Reaper,1,side,0.625,1.0,5
+side,Corpo Security,1,side,0.625,1.0,5
+side,Take Control,1,side,0.625,1.0,5

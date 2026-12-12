@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,3.0,5
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,5
+main,Sandevistan,3,core,1.0,3.0,5
+main,Mantis Blades,3,core,1.0,2.8,5
+main,(Don't Fear) The Reaper,3,core,1.0,2.6,5
+main,Satori | Sword of Saburo,3,core,1.0,2.6,5
+main,Overwatch | Panam's Gift,2,core,1.0,2.2,5
+main,6th Street Recruits,2,core,0.8,2.5,4
+main,Industrial Assembly,2,core,0.8,2.5,4
+main,MaxTac AV,2,core,0.8,2.25,4
+main,Synapse Burnout,2,core,0.8,2.25,4
+main,Panam Palmer | Strength Through Family,2,core,0.8,2.0,4
+main,Sandayu Oda | Hanako's Guardian,2,core,0.8,2.0,4
+main,Wild in the Streets,2,flex,0.6,2.33,3
+main,Peace Offering,2,flex,0.6,2.0,3
+main,Detonate,1,flex,0.6,1.0,3
+main,Fool on the Hill,3,flex,0.4,3.0,2
+side,Royce | Don't Call Me Simon,2,side,0.6,2.0,3
+side,Saul Bright | Stormrider,2,side,0.6,1.67,3
+side,Nadia | Fighting Through Grief,2,side,0.4,2.5,2
+side,Detonate,1,side,0.4,2.0,2

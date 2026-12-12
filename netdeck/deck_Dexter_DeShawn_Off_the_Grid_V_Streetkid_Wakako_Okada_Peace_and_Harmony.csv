@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Bonnie and Clyde,3,core,1.0,3.0,7
+main,Carnage at the Colosseum,3,core,1.0,3.0,7
+main,Mantis Blades,3,core,1.0,3.0,7
+main,Nocturne OP55 N1,3,core,1.0,3.0,7
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,3.0,7
+main,6th Street Recruits,3,core,1.0,2.86,7
+main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.43,7
+main,Placide | Voodoo Sentinel,2,core,1.0,1.86,7
+main,Industrial Assembly,3,core,0.857,3.0,6
+main,Satori | Sword of Saburo,3,core,0.857,2.83,6
+main,Over the Edge,3,core,0.857,2.67,6
+main,Chrome Reverie,2,core,0.857,2.5,6
+main,Lizzy Wizzy | Delicate Weapon,2,core,0.857,2.17,6
+main,Psycho Squad,2,core,0.714,2.0,5
+main,Animals Wrecker,2,flex,0.571,2.5,4
+main,Jacked-In Voodoo Boy,1,flex,0.429,2.0,3
+side,Royce | Don't Call Me Simon,2,side,0.714,2.2,5
+side,Detonate,3,side,0.571,2.75,4
+side,Shattered Memories,2,side,0.286,2.5,2

@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Chrome Reverie,3,core,1.0,3.0,6
+main,Les Élémens,3,core,1.0,3.0,6
+main,Trust No One,3,core,1.0,3.0,6
+main,Dying Night | V's Pistol,3,core,1.0,2.83,6
+main,Pyramid Song,3,core,1.0,2.83,6
+main,"Three Mouths, One Desire",3,core,1.0,2.83,6
+main,Delamain | Rideshare AI,3,core,1.0,2.67,6
+main,Nocturne OP55 N1,3,core,1.0,2.67,6
+main,Towerfall,2,core,1.0,2.5,6
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,1.67,6
+main,Jacked-In Voodoo Boy,3,core,0.833,3.0,5
+main,MT0D12 Flathead,3,core,0.833,2.8,5
+main,Maman Brigitte | Spirit of Death,2,core,0.833,2.2,5
+main,Mox Inciters,2,core,0.833,2.2,5
+main,Psycho Squad,2,flex,0.667,2.0,4
+side,Modded Kusanagi,2,side,0.833,2.0,5
+side,Placide | Voodoo Sentinel,2,side,0.833,2.0,5
+side,Psycho Squad,1,side,0.833,1.6,5
+side,Westbrook Netrunner,2,side,0.667,2.0,4

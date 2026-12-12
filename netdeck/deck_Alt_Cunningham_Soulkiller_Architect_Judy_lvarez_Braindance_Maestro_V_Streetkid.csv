@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,"Three Mouths, One Desire",3,core,1.0,3.0,7
+main,Trust No One,3,core,1.0,3.0,7
+main,Pyramid Song,3,core,1.0,2.86,7
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,2.29,7
+main,Jacked-In Voodoo Boy,3,core,0.857,2.83,6
+main,Chrome Reverie,3,core,0.857,2.67,6
+main,Nocturne OP55 N1,3,core,0.857,2.67,6
+main,Towerfall,2,core,0.857,2.0,6
+main,Placide | Voodoo Sentinel,2,core,0.857,1.83,6
+main,Les Élémens,3,core,0.714,2.8,5
+main,Meredith Stout | Stone Cold Corpo,3,core,0.714,2.8,5
+main,Over the Edge,2,core,0.714,2.4,5
+main,Floor It,2,flex,0.571,2.25,4
+main,Maman Brigitte | Spirit of Death,2,flex,0.571,2.0,4
+main,Delamain | Rideshare AI,3,flex,0.429,3.0,3
+main,Dying Night | V's Pistol,1,flex,0.429,2.67,3
+side,Royce | Don't Call Me Simon,2,side,0.429,2.0,3
+side,Modded Kusanagi,1,side,0.429,1.33,3
+side,Detonate,2,side,0.286,1.5,2
+side,Floor It,1,side,0.286,1.0,2
+side,6th Street Recruits,1,side,0.143,3.0,1

@@ -1,0 +1,25 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,1
+main,Memory Relapse,3,core,1.0,3.0,1
+main,Zetatech Faceplate,3,core,1.0,3.0,1
+main,Afterparty at Lizzie's,2,core,1.0,2.0,1
+main,Arasaka Emergency Radioport,2,core,1.0,2.0,1
+main,Cyberpsychosis,2,core,1.0,2.0,1
+main,Detonate,2,core,1.0,2.0,1
+main,Industrial Assembly,2,core,1.0,2.0,1
+main,Johnny Silverhand | Never Stop Fighting,2,core,1.0,2.0,1
+main,Maelstrom Zealots,2,core,1.0,2.0,1
+main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.0,1
+main,Offduty Malfini,2,core,1.0,2.0,1
+main,Peace Offering,2,core,1.0,2.0,1
+main,Pepe Najarro | Working Doubles,2,core,1.0,2.0,1
+main,Rockn' Rockerboy,2,core,1.0,2.0,1
+main,Ruthless Lowlife,2,core,1.0,2.0,1
+main,Satori | Sword of Saburo,2,core,1.0,2.0,1
+main,Synapse Burnout,2,core,1.0,2.0,1
+main,Minotaur,1,core,1.0,1.0,1
+side,MaxTac Suppression Team,2,side,1.0,2.0,1
+side,Take Control,2,side,1.0,2.0,1
+side,Heywood Ripperdoc,1,side,1.0,1.0,1
+side,Royce | Don't Call Me Simon,1,side,1.0,1.0,1
+side,Satori | Sword of Saburo,1,side,1.0,1.0,1

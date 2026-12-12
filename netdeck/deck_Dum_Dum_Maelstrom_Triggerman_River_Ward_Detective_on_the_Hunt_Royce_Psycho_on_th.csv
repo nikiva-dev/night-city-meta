@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,5
+main,Mantis Blades,3,core,1.0,3.0,5
+main,Satori | Sword of Saburo,3,core,1.0,3.0,5
+main,Swordwise Huscle,3,core,1.0,3.0,5
+main,Gorilla Arms,3,core,1.0,2.8,5
+main,Zetatech Faceplate,3,core,1.0,2.8,5
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.6,5
+main,Safety Override,2,core,1.0,2.2,5
+main,Augmented Negotiators,3,core,0.8,3.0,4
+main,Screw | Lovelorn Fool,2,core,0.8,2.5,4
+main,The Heist,2,core,0.8,2.25,4
+main,Live with the Aftermath,3,flex,0.6,3.0,3
+main,All is Lost,2,flex,0.6,2.0,3
+main,Johnny Silverhand | Never Stop Fighting,2,flex,0.6,2.0,3
+main,Jackie Welles | Ride or Die Choom,2,flex,0.6,1.67,3
+main,Mandibular Upgrade,1,flex,0.4,2.5,2
+side,Bootleg Black Sapphire Show,3,side,0.4,3.0,2
+side,Heywood Ripperdoc,2,side,0.4,2.0,2
+side,MaxTac Suppression Team,2,side,0.4,2.0,2

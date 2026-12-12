@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,7
+main,Mantis Blades,3,core,1.0,3.0,7
+main,Zetatech Faceplate,3,core,1.0,3.0,7
+main,Bootleg Black Sapphire Show,3,core,1.0,2.86,7
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.86,7
+main,Live with the Aftermath,3,core,1.0,2.86,7
+main,Secondhand Bombus,3,core,1.0,2.71,7
+main,Satori | Sword of Saburo,3,core,1.0,2.57,7
+main,Mandibular Upgrade,3,core,0.857,2.67,6
+main,Meredith Stout | Stone Cold Corpo,3,core,0.857,2.67,6
+main,Safety Override,2,core,0.714,2.4,5
+main,MaxTac Suppression Team,2,core,0.714,2.0,5
+main,Gorilla Arms,1,core,0.714,1.4,5
+main,Augmented Negotiators,2,flex,0.571,2.5,4
+main,Detonate,2,flex,0.571,2.5,4
+main,Jackie Welles | Ride or Die Choom,1,flex,0.571,1.75,4
+side,Royce | Don't Call Me Simon,2,side,0.714,2.2,5
+side,Heywood Ripperdoc,2,side,0.714,1.8,5
+side,Detonate,1,side,0.286,2.0,2
+side,Safety Override,1,side,0.286,2.0,2
+side,Augmented Negotiators,1,side,0.286,1.5,2

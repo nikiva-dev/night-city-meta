@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,3
+main,Satori | Sword of Saburo,3,core,1.0,3.0,3
+main,Zetatech Faceplate,3,core,1.0,3.0,3
+main,6th Street Recruits,3,core,1.0,2.67,3
+main,Bonnie and Clyde,3,core,1.0,2.67,3
+main,Carnage at the Colosseum,3,core,1.0,2.67,3
+main,Industrial Assembly,3,core,1.0,2.67,3
+main,Mandibular Upgrade,3,core,1.0,2.67,3
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.67,3
+main,All is Lost,3,flex,0.667,3.0,2
+main,Augmented Negotiators,3,flex,0.667,3.0,2
+main,Meredith Stout | Stone Cold Corpo,2,flex,0.667,2.5,2
+main,MaxTac Suppression Team,2,flex,0.667,2.0,2
+main,Appetite for Destruction,2,flex,0.667,1.5,2
+main,Animals Wrecker,1,flex,0.333,3.0,1
+side,Detonate,2,side,1.0,2.0,3
+side,Royce | Don't Call Me Simon,2,side,0.667,2.5,2
+side,Heywood Ripperdoc,2,side,0.333,2.0,1
+side,MaxTac Suppression Team,1,side,0.333,2.0,1

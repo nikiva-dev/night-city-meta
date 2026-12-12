@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,6
+main,Zetatech Faceplate,3,core,1.0,2.83,6
+main,Live with the Aftermath,3,core,1.0,2.67,6
+main,MaxTac AV,3,core,1.0,2.67,6
+main,Memory Relapse,3,core,1.0,2.67,6
+main,Riot Shield,2,core,1.0,2.5,6
+main,Safety Override,2,core,1.0,2.5,6
+main,Gorilla Arms,2,core,1.0,1.67,6
+main,Synapse Burnout,2,core,0.833,2.4,5
+main,Bootleg Black Sapphire Show,3,flex,0.667,2.75,4
+main,Dexter DeShawn | One Last Chance,3,flex,0.667,2.75,4
+main,Saul Bright | Stormrider,3,flex,0.667,2.75,4
+main,MaxTac Suppression Team,2,flex,0.667,2.0,4
+main,Secondhand Bombus,2,flex,0.667,2.0,4
+main,Mandibular Upgrade,2,flex,0.667,1.75,4
+main,Jackie Welles | Ride or Die Choom,2,flex,0.667,1.5,4
+side,Heywood Ripperdoc,2,side,0.667,1.5,4
+side,Caliber | Totentanz's Top Dog,2,side,0.5,2.33,3
+side,Take Control,2,side,0.5,1.67,3
+side,Augmented Negotiators,1,side,0.333,3.0,2

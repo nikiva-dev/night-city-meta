@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,NetWatch Netdriver,3,core,1.0,3.0,3
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,3
+main,Sandevistan,3,core,1.0,3.0,3
+main,(Don't Fear) The Reaper,3,core,1.0,2.67,3
+main,Overwatch | Panam's Gift,3,core,1.0,2.67,3
+main,Panam Palmer | Strength Through Family,3,core,1.0,2.67,3
+main,Riot Shield,3,core,1.0,2.67,3
+main,Wild in the Streets,3,core,1.0,2.67,3
+main,Sandayu Oda | Hanako's Guardian,2,core,1.0,1.67,3
+main,Dying Night | V's Pistol,2,flex,0.667,2.5,2
+main,MaxTac Squadron,2,flex,0.667,2.5,2
+main,Memory Relapse,2,flex,0.667,2.5,2
+main,Valentino Street Racer,2,flex,0.667,2.5,2
+main,MaxTac AV,2,flex,0.667,1.5,2
+main,Saul Bright | Stormrider,1,flex,0.667,1.0,2
+main,Mox Inciters,3,flex,0.333,3.0,1
+side,Corpo Security,2,side,1.0,1.67,3
+side,Nadia | Fighting Through Grief,2,side,0.667,2.0,2
+side,Maelstrom Zealots,2,side,0.333,2.0,1
+side,MaxTac AV,1,side,0.333,2.0,1

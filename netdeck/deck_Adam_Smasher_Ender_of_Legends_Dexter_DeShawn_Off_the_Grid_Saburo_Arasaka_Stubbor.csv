@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,12
+main,Satori | Sword of Saburo,3,core,1.0,2.92,12
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.92,12
+main,Bonnie and Clyde,3,core,1.0,2.83,12
+main,Carnage at the Colosseum,3,core,1.0,2.75,12
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.67,12
+main,Detonate,2,core,1.0,2.42,12
+main,Synapse Burnout,2,core,1.0,2.17,12
+main,Animals Wrecker,3,core,0.917,2.73,11
+main,Pepe Najarro | Working Doubles,3,core,0.917,2.64,11
+main,Peace Offering,3,core,0.833,2.7,10
+main,Riot Shield,2,core,0.833,1.8,10
+main,Memory Relapse,3,core,0.75,2.89,9
+main,6th Street Recruits,2,core,0.75,1.89,9
+main,Maelstrom Zealots,2,core,0.75,1.78,9
+side,Royce | Don't Call Me Simon,3,side,0.667,2.62,8
+side,Nadia | Fighting Through Grief,1,side,0.5,1.33,6
+side,Saul Bright | Stormrider,1,side,0.5,1.33,6
+side,Gunpoint Diplomacy,2,side,0.417,2.0,5

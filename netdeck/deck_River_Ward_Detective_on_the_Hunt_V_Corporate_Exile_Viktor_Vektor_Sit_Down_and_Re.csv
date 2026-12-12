@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,3
+main,Dying Night | V's Pistol,3,core,1.0,3.0,3
+main,Psycho Squad,3,core,1.0,3.0,3
+main,Zetatech Faceplate,3,core,1.0,3.0,3
+main,Safety Override,3,core,1.0,2.67,3
+main,Secondhand Bombus,3,core,1.0,2.67,3
+main,Live with the Aftermath,2,core,1.0,2.33,3
+main,Mandibular Upgrade,2,core,1.0,2.33,3
+main,Tetratronic Rippler,3,flex,0.667,3.0,2
+main,Nocturne OP55 N1,2,flex,0.667,2.5,2
+main,Jackie Welles | Ride or Die Choom,2,flex,0.667,2.0,2
+main,Lizzy Wizzy | Delicate Weapon,2,flex,0.667,2.0,2
+main,Rockn' Rockerboy,2,flex,0.667,2.0,2
+main,Gorilla Arms,3,flex,0.333,3.0,1
+main,MaxTac Suppression Team,3,flex,0.333,3.0,1
+main,The Heist,1,flex,0.333,3.0,1
+side,Heywood Ripperdoc,2,side,1.0,2.33,3
+side,Modded Kusanagi,2,side,0.667,1.5,2
+side,Caliber | Totentanz's Top Dog,2,side,0.333,2.0,1
+side,Chrome Reverie,1,side,0.333,2.0,1

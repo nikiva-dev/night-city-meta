@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,10
+main,Sandevistan,3,core,1.0,3.0,10
+main,(Don't Fear) The Reaper,3,core,1.0,2.7,10
+main,Pepe Najarro | Working Doubles,3,core,1.0,2.7,10
+main,Satori | Sword of Saburo,3,core,1.0,2.6,10
+main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.4,10
+main,Overwatch | Panam's Gift,3,core,0.9,2.89,9
+main,Peace Offering,3,core,0.9,2.67,9
+main,Synapse Burnout,2,core,0.8,2.25,8
+main,Wild in the Streets,2,core,0.8,2.25,8
+main,Panam Palmer | Strength Through Family,2,core,0.8,2.0,8
+main,Nadia | Fighting Through Grief,2,core,0.8,1.75,8
+main,Industrial Assembly,2,core,0.7,2.0,7
+main,6th Street Recruits,3,flex,0.6,2.83,6
+main,Johnny Silverhand | Never Stop Fighting,2,flex,0.6,2.5,6
+main,Sandayu Oda | Hanako's Guardian,2,flex,0.6,1.83,6
+side,Detonate,2,side,0.9,1.78,9
+side,Royce | Don't Call Me Simon,2,side,0.4,2.0,4
+side,Take Control,2,side,0.4,1.5,4
+side,Nadia | Fighting Through Grief,1,side,0.3,1.67,3

@@ -1,0 +1,24 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Zetatech Faceplate,3,core,1.0,3.0,3
+main,Adrenaline Converter,3,core,1.0,2.67,3
+main,Riot Shield,3,core,1.0,2.67,3
+main,Pepe Najarro | Working Doubles,2,core,1.0,2.33,3
+main,Mandibular Upgrade,2,core,1.0,2.0,3
+main,Gorilla Arms,2,core,1.0,1.67,3
+main,Synapse Burnout,3,flex,0.667,3.0,2
+main,Corpo Security,2,flex,0.667,2.5,2
+main,Safety Override,2,flex,0.667,2.5,2
+main,Augmented Negotiators,2,flex,0.667,2.0,2
+main,Bootleg Black Sapphire Show,2,flex,0.667,2.0,2
+main,Secondhand Bombus,2,flex,0.667,2.0,2
+main,Memory Relapse,2,flex,0.667,1.5,2
+main,Live with the Aftermath,3,flex,0.333,3.0,1
+main,MaxTac AV,3,flex,0.333,3.0,1
+main,MaxTac Suppression Team,3,flex,0.333,3.0,1
+main,Peace Offering,1,flex,0.333,3.0,1
+side,Safety Override,1,side,0.333,2.0,1
+side,Dexter DeShawn | One Last Chance,1,side,0.333,1.0,1
+side,Mandibular Upgrade,1,side,0.333,1.0,1
+side,Nadia | Fighting Through Grief,1,side,0.333,1.0,1
+side,Valentino Street Racer,1,side,0.333,1.0,1
+side,Wraith Marauders,1,side,0.333,1.0,1

@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,16
+main,Zetatech Faceplate,3,core,1.0,3.0,16
+main,Satori | Sword of Saburo,3,core,1.0,2.94,16
+main,Industrial Assembly,3,core,1.0,2.88,16
+main,Bonnie and Clyde,3,core,1.0,2.81,16
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.81,16
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.81,16
+main,Augmented Negotiators,3,core,0.938,2.93,15
+main,Carnage at the Colosseum,3,core,0.875,2.86,14
+main,Over the Edge,2,core,0.875,2.5,14
+main,6th Street Recruits,3,flex,0.688,2.73,11
+main,Animals Wrecker,2,flex,0.688,2.09,11
+main,Detonate,2,flex,0.5,2.25,8
+main,Johnny Silverhand | Never Stop Fighting,2,flex,0.438,2.29,7
+main,La Llorona | Ghost of the Past,2,flex,0.375,3.0,6
+side,Heywood Ripperdoc,2,side,0.625,2.1,10
+side,MaxTac Suppression Team,2,side,0.562,1.78,9
+side,Royce | Don't Call Me Simon,2,side,0.375,2.0,6
+side,Shattered Memories,1,side,0.312,1.4,5

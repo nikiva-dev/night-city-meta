@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Chrome Reverie,3,core,1.0,3.0,12
+main,Industrial Assembly,3,core,1.0,3.0,12
+main,Mantis Blades,3,core,1.0,3.0,12
+main,Bonnie and Clyde,3,core,1.0,2.92,12
+main,Nocturne OP55 N1,3,core,1.0,2.92,12
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.75,12
+main,Yorinobu Arasaka | Steel Dragon,2,core,1.0,2.08,12
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,2.0,12
+main,Carnage at the Colosseum,3,core,0.917,3.0,11
+main,6th Street Recruits,3,core,0.917,2.91,11
+main,Detonate,2,core,0.917,2.27,11
+main,Floor It,2,core,0.917,2.18,11
+main,Over the Edge,2,core,0.917,2.0,11
+main,Placide | Voodoo Sentinel,2,core,0.917,1.82,11
+main,Animals Wrecker,2,core,0.833,2.0,10
+main,Mox Inciters,2,flex,0.5,2.0,6
+side,Royce | Don't Call Me Simon,2,side,0.917,2.09,11
+side,NetWatch Netdriver,3,side,0.75,2.78,9
+side,Modded Kusanagi,2,side,0.667,2.0,8

@@ -1,0 +1,19 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Live with the Aftermath,3,core,1.0,3.0,5
+main,Mandibular Upgrade,3,core,1.0,3.0,5
+main,Mantis Blades,3,core,1.0,3.0,5
+main,Satori | Sword of Saburo,3,core,1.0,3.0,5
+main,Zetatech Faceplate,3,core,1.0,3.0,5
+main,Adrenaline Converter,3,core,1.0,2.8,5
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.8,5
+main,Gorilla Arms,3,core,1.0,2.6,5
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.6,5
+main,Rockn' Rockerboy,2,core,0.8,2.25,4
+main,Secondhand Bombus,3,flex,0.6,2.67,3
+main,Sketchy Ripper,3,flex,0.6,2.67,3
+main,Safety Override,2,flex,0.6,2.33,3
+main,Jackie Welles | Ride or Die Choom,2,flex,0.6,2.0,3
+main,Swordwise Huscle,1,flex,0.4,3.0,2
+side,Detonate,3,side,0.6,2.67,3
+side,Royce | Don't Call Me Simon,2,side,0.4,2.0,2
+side,Bootleg Black Sapphire Show,2,side,0.2,3.0,1

@@ -1,0 +1,24 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,(Don't Fear) The Reaper,3,core,1.0,3.0,6
+main,Mantis Blades,3,core,1.0,3.0,6
+main,Sandevistan,3,core,1.0,3.0,6
+main,Overwatch | Panam's Gift,3,core,1.0,2.67,6
+main,Pepe Najarro | Working Doubles,3,core,1.0,2.67,6
+main,MaxTac AV,2,core,1.0,2.33,6
+main,Synapse Burnout,2,core,1.0,2.33,6
+main,Satori | Sword of Saburo,2,core,1.0,1.83,6
+main,MaxTac Squadron,2,core,0.833,2.4,5
+main,Johnny Silverhand | Never Stop Fighting,2,core,0.833,2.2,5
+main,Peace Offering,2,core,0.833,2.2,5
+main,Fool on the Hill,2,flex,0.667,2.25,4
+main,Memory Relapse,2,flex,0.667,2.25,4
+main,Panam Palmer | Strength Through Family,2,flex,0.667,2.0,4
+main,Riot Shield,2,flex,0.667,2.0,4
+main,Valentino Street Racer,2,flex,0.667,2.0,4
+main,Saul Bright | Stormrider,2,flex,0.667,1.5,4
+main,Zetatech Berserk,1,flex,0.5,1.67,3
+side,Detonate,2,side,0.833,2.0,5
+side,Riot Shield,1,side,0.833,1.4,5
+side,Royce | Don't Call Me Simon,2,side,0.667,2.5,4
+side,Valentino Guerrera,1,side,0.333,1.0,2
+side,Corpo Security,1,side,0.167,2.0,1

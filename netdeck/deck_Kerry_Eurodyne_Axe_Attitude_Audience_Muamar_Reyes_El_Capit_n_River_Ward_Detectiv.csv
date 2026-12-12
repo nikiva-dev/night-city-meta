@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adam Smasher | Metal Over Meat,3,core,1.0,3.0,3
+main,Adrenaline Converter,3,core,1.0,3.0,3
+main,Augmented Negotiators,3,core,1.0,3.0,3
+main,Bootleg Black Sapphire Show,3,core,1.0,3.0,3
+main,Live with the Aftermath,3,core,1.0,3.0,3
+main,Zetatech Faceplate,3,core,1.0,3.0,3
+main,Safety Override,3,core,1.0,2.67,3
+main,Mandibular Upgrade,2,core,1.0,2.33,3
+main,Dexter DeShawn | One Last Chance,2,core,1.0,2.0,3
+main,Gorilla Arms,2,core,1.0,2.0,3
+main,Viktor Vektor | You Might Feel a Little Pinch,1,core,1.0,1.33,3
+main,Afterparty at Lizzie's,3,flex,0.667,3.0,2
+main,Hanako Arasaka | In a Gilded Cage,3,flex,0.667,3.0,2
+main,Secondhand Bombus,3,flex,0.667,3.0,2
+main,Trauma Team Operatives,2,flex,0.667,2.0,2
+main,Alt Cunningham | Mother of Daemons,1,flex,0.667,1.0,2
+side,MaxTac Suppression Team,2,side,1.0,2.0,3
+side,Caliber | Totentanz's Top Dog,2,side,0.667,2.0,2
+side,Heywood Ripperdoc,2,side,0.667,2.0,2
+side,Jackie Welles | Ride or Die Choom,1,side,0.667,1.0,2

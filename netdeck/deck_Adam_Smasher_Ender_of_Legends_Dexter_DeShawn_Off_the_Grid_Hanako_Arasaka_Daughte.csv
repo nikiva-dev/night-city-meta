@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,3
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,3
+main,Bonnie and Clyde,3,core,1.0,2.67,3
+main,Carnage at the Colosseum,3,core,1.0,2.67,3
+main,Industrial Assembly,3,core,1.0,2.67,3
+main,Peace Offering,3,core,1.0,2.67,3
+main,Satori | Sword of Saburo,3,core,1.0,2.67,3
+main,Synapse Burnout,3,core,1.0,2.67,3
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.67,3
+main,Riot Shield,2,core,1.0,2.33,3
+main,Animals Wrecker,2,flex,0.667,2.5,2
+main,Memory Relapse,2,flex,0.667,2.5,2
+main,Meredith Stout | Stone Cold Corpo,2,flex,0.667,2.5,2
+main,Johnny Silverhand | Never Stop Fighting,2,flex,0.667,2.0,2
+main,MaxTac AV,2,flex,0.667,2.0,2
+main,6th Street Recruits,1,flex,0.333,3.0,1
+side,Johnny Silverhand | Never Stop Fighting,1,side,0.667,1.5,2
+side,Maelstrom Zealots,2,side,0.667,1.5,2
+side,Nadia | Fighting Through Grief,1,side,0.667,1.0,2
+side,6th Street Recruits,2,side,0.333,3.0,1
+side,Memory Relapse,1,side,0.333,3.0,1
