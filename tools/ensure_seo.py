@@ -184,11 +184,15 @@ def _eor_css_block() -> str:
     return (
         f"{EOR_CSS_START}\n"
         '<style id="eor-announce-css">\n'
-        ".eor-chip{display:inline-flex;align-items:center;min-height:44px;"
-        "margin-top:8px;padding:8px 14px;border:1px solid var(--rule);"
-        "border-radius:999px;background:var(--accent-soft);color:var(--accent);"
-        "font-size:14px;font-weight:600;line-height:1.3;text-decoration:none}\n"
+        ".eor-chip{display:inline-flex;align-items:center;grid-column:2;grid-row:3;"
+        "justify-self:start;width:max-content;max-width:100%;margin-top:8px;"
+        "padding:6px 12px;border:1px solid var(--rule);border-radius:999px;"
+        "background:var(--accent-soft);color:var(--accent);font-size:14px;"
+        "font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap}\n"
         ".eor-chip:hover{color:var(--accent)}\n"
+        "@media (max-width:900px){.eor-chip{min-height:44px;padding:8px 14px;"
+        "white-space:normal}}\n"
+        "@media (min-width:901px){.brand-bar .brand{min-width:min-content}}\n"
         "</style>\n"
         f"{EOR_CSS_END}\n"
     )
@@ -382,6 +386,8 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
     assert out2.count(f'<h1 id="page-title">{PAGE_TITLE}</h1>') == 1
     assert out.count(EOR_LABEL) == 1
     assert out.count('class="eor-chip"') == 1
+    assert "grid-column:2" in out
+    assert "white-space:nowrap" in out
     assert EOR_HREF in out
     assert out.index("</h1>") < out.index(EOR_START) < out.lower().index("</body>")
     assert out2.count(EOR_LABEL) == 1
