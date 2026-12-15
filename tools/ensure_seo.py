@@ -34,6 +34,9 @@ EOR_START = "<!-- night-city-meta:eor-announce-start -->"
 EOR_END = "<!-- night-city-meta:eor-announce-end -->"
 EOR_HREF = "https://nikiva-dev.github.io/night-city-meta/eor/"
 EOR_LABEL = "EOR Warsaw SIMULATION is up"
+# Generator link is the disk sibling. Pages copies that file to eor/index.html.
+_DISK_SIM_HREF = 'href="eor_warsaw_sim/dashboard.html"'
+_PAGES_SIM_HREF = 'href="eor/"'
 
 # Titles the generator commonly emits for the overall view / document title.
 WIPE_TITLES = (
@@ -234,6 +237,16 @@ def inject_eor_announce(html: str) -> str:
     return html[: h1.end()] + "\n" + link + html[h1.end() :]
 
 
+def rewrite_warsaw_sim_href(html: str) -> str:
+    """Point the header button at the published sim page.
+
+    The dashboard generator links to ``eor_warsaw_sim/dashboard.html`` because
+    that is the sibling folder on disk. ``publish.py`` copies that file to
+    ``eor/index.html``, so the same href 404s on GitHub Pages.
+    """
+    return html.replace(_DISK_SIM_HREF, _PAGES_SIM_HREF)
+
+
 def fix_page_title_h1(html: str) -> str:
     updated, n = re.subn(
         r'(<h1\b[^>]*\bid=["\']page-title["\'][^>]*>)(.*?)(</h1>)',
@@ -301,6 +314,7 @@ def apply_html_guards(html: str) -> str:
     html = fix_page_title_h1(html)
     html = fix_overall_view_title(html)
     html = inject_eor_announce(html)
+    html = rewrite_warsaw_sim_href(html)
     html = inject_analytics(html, _load_analytics_fragment())
     return html
 
@@ -373,6 +387,20 @@ const VIEWS = {"overall": {"title": "World meta — all weeks", "subtitle": "x"}
     assert out2.count(EOR_LABEL) == 1
     assert out2.count('class="eor-chip"') == 1
     assert out2.count(EOR_CSS_START) == 1
+
+    linked = wiped.replace(
+        "</h1>",
+        '</h1>\n<a class="theme-toggle warsaw-sim" '
+        'href="eor_warsaw_sim/dashboard.html" title="EOR Warsaw Monte Carlo">'
+        "Warsaw sim</a>",
+        1,
+    )
+    fixed = apply_html_guards(linked)
+    assert 'href="eor_warsaw_sim/dashboard.html"' not in fixed
+    assert 'class="theme-toggle warsaw-sim" href="eor/"' in fixed
+    again = apply_html_guards(fixed)
+    assert 'href="eor_warsaw_sim/dashboard.html"' not in again
+    assert again.count('class="theme-toggle warsaw-sim" href="eor/"') == 1
 
     missing = """<!DOCTYPE html>
 <html><head><meta charset="utf-8"><title>World meta</title></head>
