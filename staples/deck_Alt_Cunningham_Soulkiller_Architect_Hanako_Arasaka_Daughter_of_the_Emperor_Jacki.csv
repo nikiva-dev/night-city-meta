@@ -1,22 +1,22 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Jacked-In Voodoo Boy,3,core,1.0,3.0,141
-main,Les Élémens,3,core,1.0,2.99,141
-main,Trust No One,3,core,1.0,2.99,141
-main,Nocturne OP55 N1,3,core,1.0,2.96,141
-main,Pyramid Song,3,core,1.0,2.96,141
-main,"Three Mouths, One Desire",3,core,0.986,2.99,139
-main,Peace Offering,3,core,0.979,2.96,138
-main,Pepe Najarro | Working Doubles,3,core,0.979,2.92,138
-main,Chrome Reverie,2,core,0.957,2.46,135
-main,Maman Brigitte | Spirit of Death,2,core,0.95,2.37,134
-main,Towerfall,3,core,0.943,2.53,133
-main,Take Control,2,core,0.844,2.06,119
-main,Floor It,2,core,0.816,2.31,115
-main,Lizzy Wizzy | Delicate Weapon,2,core,0.745,1.97,105
-main,Valentino Street Racer,2,core,0.702,1.52,99
-main,Riot Shield,1,flex,0.582,1.79,82
-side,Modded Kusanagi,1,side,0.631,1.38,89
-side,Riot Shield,2,side,0.525,1.74,74
-side,Valentino Street Racer,1,side,0.504,1.42,71
-side,Placide | Voodoo Sentinel,2,side,0.369,1.58,52
-side,Mox Inciters,1,side,0.277,1.9,39
+main,Jacked-In Voodoo Boy,3,core,1.0,3.0,150
+main,Les Élémens,3,core,1.0,2.99,150
+main,Trust No One,3,core,1.0,2.99,150
+main,Nocturne OP55 N1,3,core,1.0,2.96,150
+main,Pyramid Song,3,core,1.0,2.96,150
+main,"Three Mouths, One Desire",3,core,0.987,2.99,148
+main,Peace Offering,3,core,0.98,2.96,147
+main,Pepe Najarro | Working Doubles,3,core,0.98,2.93,147
+main,Maman Brigitte | Spirit of Death,2,core,0.953,2.39,143
+main,Towerfall,3,core,0.947,2.56,142
+main,Chrome Reverie,2,core,0.947,2.43,142
+main,Take Control,2,core,0.847,2.04,127
+main,Floor It,2,core,0.82,2.33,123
+main,Lizzy Wizzy | Delicate Weapon,2,core,0.74,1.95,111
+main,Valentino Street Racer,2,core,0.72,1.54,108
+main,Riot Shield,1,flex,0.6,1.79,90
+side,Modded Kusanagi,1,side,0.64,1.38,96
+side,Valentino Street Racer,1,side,0.527,1.38,79
+side,Riot Shield,2,side,0.513,1.71,77
+side,Placide | Voodoo Sentinel,2,side,0.36,1.56,54
+side,Mox Inciters,1,side,0.287,1.91,43

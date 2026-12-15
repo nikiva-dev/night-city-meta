@@ -1,14 +1,114 @@
 Archetype,Field Share %,Exp/T,Apps,Mean pts,±pts,Top8/app%,Top8/app% low95,Top8 chance %,Champ chance %,Top8 seat%,Exp Top8 seats,Finalist/app%,Champ/app%,Exp Champions,Top8 n,Finalist n,Champ n
-Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid,25.31,2.53,980,7.09,2.86,53.98,50.85,50.85,16.53,32.18,1.287,32.24,16.53,0.4184,529,316,162
-Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Streetkid,2.19,0.22,85,6.49,2.98,47.06,36.81,36.81,10.59,2.01,0.081,23.53,10.59,0.0232,40,20,9
-Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me,11.25,1.12,479,6.19,2.85,43.01,38.65,38.65,13.36,10.87,0.435,23.59,13.36,0.1503,206,113,64
-Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid,3.44,0.34,128,6.4,3.19,42.19,33.98,33.98,11.72,2.92,0.117,21.09,11.72,0.0403,54,27,15
-Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax,10.16,1.02,441,6.3,2.85,42.18,37.65,37.65,11.34,9.56,0.382,21.09,11.34,0.1152,186,93,50
-Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,3.59,0.36,138,5.7,2.94,38.41,30.71,30.71,5.8,2.76,0.11,15.22,5.8,0.0208,53,21,8
-Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid,12.19,1.22,462,5.77,3.07,38.1,33.78,33.78,6.28,10.29,0.412,14.94,6.28,0.0765,176,69,29
-Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | V — Corporate Exile,4.84,0.48,207,5.65,3.0,34.3,28.17,28.17,7.73,3.41,0.136,15.46,7.73,0.0374,71,32,16
-River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | V — Corporate Exile,7.03,0.7,289,5.61,2.85,33.56,28.37,28.37,6.23,4.99,0.199,12.46,6.23,0.0438,97,36,18
-Dexter DeShawn — Off the Grid | Judy Álvarez — Braindance Maestro | V — Streetkid,3.75,0.38,148,5.19,3.32,31.08,24.18,24.18,8.11,2.27,0.091,18.92,8.11,0.0304,46,28,12
-Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt,9.69,0.97,384,5.04,2.97,26.82,22.64,22.64,3.12,5.48,0.219,9.64,3.12,0.0303,103,37,12
-Jackie Welles — Pour One Out For Me | Judy Álvarez — Braindance Maestro | V — Streetkid,1.72,0.17,74,4.66,2.57,18.92,11.62,11.62,4.05,0.5,0.02,5.41,4.05,0.007,14,4,3
-Dum Dum — Maelstrom Triggerman | River Ward — Detective on the Hunt | Royce — Psycho on the Edge,4.84,0.48,185,3.49,2.68,13.51,9.32,9.32,1.08,1.13,0.045,2.16,1.08,0.0052,25,4,2
+Dum Dum — Maelstrom Triggerman | Jackie Welles — Mama's Favorite | Viktor Vektor — Sit Down and Relax,0.11,0.27,115,15.0,3.96,10.43,6.07,6.07,1.74,0.21,0.016,1.74,1.74,0.0047,12,2,2
+Dexter DeShawn — Off the Grid | V — Streetkid | Wakako Okada — Peace and Harmony,0.65,1.63,636,14.17,4.25,9.91,7.82,7.82,1.57,1.59,0.127,2.83,1.57,0.0256,63,18,10
+Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán | Padre — Man of the Cross,0.22,0.54,231,14.53,4.13,9.52,6.37,6.37,1.73,0.43,0.035,2.6,1.73,0.0094,22,6,4
+Evelyn Parker — Beautiful Enigma | Goro Takemura — Hands Unclean | Royce — Psycho on the Edge,0.11,0.27,116,13.01,4.89,9.48,5.38,5.38,0.86,0.18,0.015,2.59,0.86,0.0023,11,3,1
+Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,0.43,1.08,462,14.4,4.18,9.31,6.98,6.98,0.87,0.95,0.076,1.95,0.87,0.0094,43,9,4
+Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán | V — Streetkid,0.33,0.81,313,13.91,4.42,9.27,6.53,6.53,2.56,0.66,0.053,4.47,2.56,0.0208,29,14,8
+Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade,0.22,0.54,219,13.7,4.2,9.13,5.99,5.99,0.91,0.41,0.032,1.83,0.91,0.0049,20,4,2
+Dexter DeShawn — Off the Grid | Jackie Welles — Mama's Favorite | V — Streetkid,0.33,0.81,304,13.88,4.31,8.88,6.18,6.18,1.64,0.63,0.05,3.62,1.64,0.0134,27,11,5
+"Adam Smasher — Ender of Legends | Kerry Eurodyne — Axe, Attitude, Audience | River Ward — Detective on the Hunt",0.11,0.27,119,12.43,4.86,7.56,4.03,4.03,0.0,0.14,0.011,1.68,0.0,0.0,9,2,0
+Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán,2.71,6.77,2775,13.74,4.24,7.14,6.24,6.24,1.55,5.28,0.422,2.59,1.55,0.1049,198,72,43
+Alt Cunningham — Soulkiller Architect | V — Streetkid | Wakako Okada — Peace and Harmony,0.43,1.08,423,13.56,4.27,7.09,5.01,5.01,1.65,0.68,0.054,3.55,1.65,0.0179,30,15,7
+Dexter DeShawn — Off the Grid | Evelyn Parker — Beautiful Enigma | Royce — Psycho on the Edge,0.22,0.54,233,13.31,4.1,6.87,4.27,4.27,0.86,0.29,0.023,1.72,0.86,0.0046,16,4,2
+Hanako Arasaka — Daughter of the Emperor | Sasha Yakovleva — Won't Let You Down | V — Corporate Exile,0.11,0.27,117,13.23,4.35,6.84,3.51,3.51,0.0,0.12,0.009,0.0,0.0,0.0,8,0,0
+Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Muamar Reyes — El Capitán,0.11,0.27,119,13.34,4.45,6.72,3.45,3.45,1.68,0.12,0.009,1.68,1.68,0.0046,8,2,2
+Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Muamar Reyes — El Capitán,0.11,0.27,105,14.2,3.59,6.67,3.27,3.27,1.9,0.11,0.009,1.9,1.9,0.0052,7,2,2
+Adam Smasher — Ender of Legends | Goro Takemura — Vengeful Bodyguard | V — Streetkid,0.22,0.54,211,12.95,4.3,6.64,3.99,3.99,0.95,0.27,0.022,1.42,0.95,0.0051,14,3,2
+River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | V — Corporate Exile,0.11,0.27,108,13.06,4.27,6.48,3.17,3.17,0.93,0.11,0.009,0.93,0.93,0.0025,7,1,1
+Dexter DeShawn — Off the Grid | Jackie Welles — Mama's Favorite | Padre — Man of the Cross,0.87,2.17,880,12.83,4.3,6.02,4.63,4.63,1.36,1.26,0.1,2.05,1.36,0.0295,53,18,12
+Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Padre — Man of the Cross,0.43,1.08,446,12.71,4.49,5.83,4.01,4.01,0.9,0.54,0.043,1.79,0.9,0.0097,26,8,4
+"Johnny Silverhand — Rocking Renegade | Kerry Eurodyne — Axe, Attitude, Audience | River Ward — Detective on the Hunt",0.22,0.54,207,11.96,4.66,5.8,3.35,3.35,0.97,0.23,0.018,0.97,0.97,0.0052,12,2,2
+Dexter DeShawn — Off the Grid | Jackie Welles — Mama's Favorite | Panam Palmer — Nomad Cavalry,0.22,0.54,225,13.51,4.31,5.78,3.41,3.41,1.78,0.23,0.018,2.67,1.78,0.0096,13,6,4
+Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me | V — Corporate Exile,0.33,0.81,314,13.21,4.32,5.73,3.66,3.66,0.32,0.37,0.03,1.27,0.32,0.0026,18,4,1
+Dexter DeShawn — Off the Grid | Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite,0.54,1.35,543,13.17,4.23,5.71,4.05,4.05,0.92,0.69,0.055,1.29,0.92,0.0125,31,7,5
+Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | Yorinobu Arasaka — Embracing Destruction,0.54,1.35,544,13.27,4.37,5.7,4.04,4.04,0.55,0.68,0.055,1.65,0.55,0.0075,31,9,3
+Goro Takemura — Vengeful Bodyguard | Hanako Arasaka — Daughter of the Emperor | V — Streetkid,0.11,0.27,90,13.0,4.2,5.56,2.4,2.4,1.11,0.08,0.006,2.22,1.11,0.003,5,2,1
+Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Sasha Yakovleva — Won't Let You Down,0.11,0.27,90,11.4,4.74,5.56,2.4,2.4,0.0,0.08,0.006,0.0,0.0,0.0,5,0,0
+Dexter DeShawn — Off the Grid | Judy Álvarez — Braindance Maestro | Wakako Okada — Peace and Harmony,0.11,0.27,109,12.99,3.9,5.5,2.55,2.55,0.92,0.09,0.007,1.83,0.92,0.0025,6,2,1
+Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | River Ward — Detective on the Hunt,0.22,0.54,203,12.81,4.18,5.42,3.05,3.05,0.0,0.21,0.017,0.99,0.0,0.0,11,2,0
+Jackie Welles — Mama's Favorite | Muamar Reyes — El Capitán | Viktor Vektor — Sit Down and Relax,0.33,0.81,289,13.53,3.95,5.19,3.17,3.17,1.73,0.32,0.026,2.08,1.73,0.0141,15,6,5
+Jackie Welles — Mama's Favorite | River Ward — Detective on the Hunt | V — Corporate Exile,0.11,0.27,117,13.26,4.35,5.13,2.37,2.37,0.0,0.08,0.006,0.85,0.0,0.0,6,1,0
+Jackie Welles — Pour One Out For Me | Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down,0.11,0.27,118,13.37,4.22,5.08,2.35,2.35,0.85,0.08,0.006,1.69,0.85,0.0023,6,2,1
+Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me | Judy Álvarez — Braindance Maestro,0.54,1.35,475,13.0,4.03,4.84,3.25,3.25,0.42,0.55,0.044,1.47,0.42,0.0057,23,7,2
+Jackie Welles — Mama's Favorite | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,0.43,1.08,463,12.54,4.53,4.75,3.16,3.16,0.86,0.43,0.034,1.08,0.86,0.0094,22,5,4
+Dexter DeShawn — Off the Grid | Padre — Man of the Cross | V — Streetkid,0.22,0.54,222,12.01,4.31,4.5,2.46,2.46,0.45,0.17,0.013,0.45,0.45,0.0024,10,1,1
+Jackie Welles — Mama's Favorite | Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down,0.22,0.54,204,11.78,4.55,4.41,2.34,2.34,0.49,0.16,0.013,1.96,0.49,0.0027,9,4,1
+Jackie Welles — Pour One Out For Me | Judy Álvarez — Braindance Maestro | V — Streetkid,0.11,0.27,92,12.95,3.95,4.35,1.7,1.7,1.09,0.06,0.005,2.17,1.09,0.0029,4,2,1
+Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Corporate Exile,0.33,0.81,304,12.69,3.99,4.28,2.52,2.52,0.66,0.26,0.02,0.66,0.66,0.0053,13,2,2
+"Kerry Eurodyne — Axe, Attitude, Audience | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo",0.11,0.27,94,13.44,3.83,4.26,1.67,1.67,0.0,0.06,0.005,1.06,0.0,0.0,4,1,0
+Padre — Man of the Cross | Sasha Yakovleva — Won't Let You Down | V — Corporate Exile,0.65,1.63,638,12.14,4.34,4.23,2.92,2.92,0.47,0.59,0.048,1.41,0.47,0.0076,27,9,3
+Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Corporate Exile,0.54,1.35,523,12.84,4.23,4.21,2.79,2.79,0.19,0.47,0.038,0.96,0.19,0.0026,22,5,1
+Adam Smasher — Ender of Legends | Dum Dum — Maelstrom Triggerman | V — Streetkid,0.65,1.63,648,12.35,4.23,4.17,2.88,2.88,0.77,0.58,0.047,0.93,0.77,0.0125,27,6,5
+Adam Smasher — Ender of Legends | Judy Álvarez — Braindance Maestro | V — Streetkid,0.11,0.27,99,12.27,4.24,4.04,1.58,1.58,0.0,0.05,0.004,0.0,0.0,0.0,4,0,0
+Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Wakako Okada — Peace and Harmony,0.11,0.27,103,12.32,4.07,3.88,1.52,1.52,0.97,0.05,0.004,1.94,0.97,0.0026,4,2,1
+Adam Smasher — Ender of Legends | Saburo Arasaka — Stubborn Patriarch | V — Streetkid,3.68,9.21,3700,12.34,4.21,3.81,3.24,3.24,0.3,3.73,0.298,0.86,0.3,0.0274,141,32,11
+Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite | V — Streetkid,2.17,5.42,2168,12.43,4.23,3.69,2.97,2.97,0.32,2.01,0.161,0.88,0.32,0.0175,80,19,7
+Jackie Welles — Mama's Favorite | Padre — Man of the Cross | V — Streetkid,15.17,37.92,15114,12.49,4.12,3.68,3.39,3.39,0.48,16.07,1.286,0.95,0.48,0.1806,556,144,72
+Goro Takemura — Hands Unclean | Jackie Welles — Mama's Favorite | Rogue Amendiares — Preem Solo,0.22,0.54,219,12.11,4.6,3.65,1.86,1.86,0.91,0.13,0.01,1.37,0.91,0.0049,8,3,2
+Johnny Silverhand — Rocking Renegade | River Ward — Detective on the Hunt | V — Streetkid,0.22,0.54,220,11.65,4.35,3.64,1.85,1.85,0.45,0.13,0.01,1.36,0.45,0.0025,8,3,1
+Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | V — Corporate Exile,2.17,5.42,2155,12.34,4.18,3.39,2.7,2.7,0.28,1.83,0.146,0.51,0.28,0.0151,73,11,6
+Dexter DeShawn — Off the Grid | Evelyn Parker — Beautiful Enigma | V — Streetkid,0.43,1.08,418,11.57,4.35,3.35,2.01,2.01,0.0,0.27,0.022,0.24,0.0,0.0,14,1,0
+Adam Smasher — Ender of Legends | Padre — Man of the Cross | V — Streetkid,3.68,9.21,3704,11.78,4.26,3.21,2.69,2.69,0.27,3.1,0.248,0.84,0.27,0.0249,119,31,10
+Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Jackie Welles — Mama's Favorite,0.33,0.81,328,11.45,4.13,3.05,1.66,1.66,0.3,0.17,0.014,0.61,0.3,0.0025,10,2,1
+Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Pour One Out For Me,21.78,54.44,21944,12.19,4.07,3.05,2.83,2.83,0.32,19.28,1.543,0.72,0.32,0.1761,670,158,71
+Dexter DeShawn — Off the Grid | Johnny Silverhand — Rocking Renegade | Muamar Reyes — El Capitán,0.11,0.27,101,12.48,4.22,2.97,1.02,1.02,0.99,0.03,0.003,1.98,0.99,0.0027,3,2,1
+Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | V — Streetkid,0.11,0.27,106,11.8,4.35,2.83,0.97,0.97,0.94,0.03,0.003,0.94,0.94,0.0026,3,1,1
+"Johnny Silverhand — Rocking Renegade | Kerry Eurodyne — Axe, Attitude, Audience | Rogue Amendiares — Preem Solo",0.11,0.27,107,11.58,4.03,2.8,0.96,0.96,0.0,0.03,0.003,0.0,0.0,0.0,3,0,0
+Dexter DeShawn — Off the Grid | River Ward — Detective on the Hunt | Royce — Psycho on the Edge,0.11,0.27,111,10.51,4.54,2.7,0.92,0.92,0.0,0.03,0.003,1.8,0.0,0.0,3,2,0
+Goro Takemura — Vengeful Bodyguard | Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade,0.11,0.27,112,13.31,3.58,2.68,0.92,0.92,0.0,0.03,0.002,0.0,0.0,0.0,3,0,0
+Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch | V — Streetkid,0.22,0.54,227,12.52,3.84,2.64,1.22,1.22,0.44,0.08,0.007,0.44,0.44,0.0024,6,1,1
+Dexter DeShawn — Off the Grid | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,0.11,0.27,115,9.86,4.11,2.61,0.89,0.89,0.87,0.03,0.002,0.87,0.87,0.0024,3,1,1
+Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | V — Streetkid,0.22,0.54,201,11.9,4.32,2.49,1.07,1.07,0.0,0.07,0.006,0.5,0.0,0.0,5,1,0
+Adam Smasher — Ender of Legends | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax,14.95,37.38,15088,11.92,4.04,2.3,2.07,2.07,0.28,9.68,0.775,0.51,0.28,0.104,347,77,42
+Johnny Silverhand — Rocking Renegade | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,0.11,0.27,101,8.73,4.1,1.98,0.54,0.54,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | Judy Álvarez — Braindance Maestro,0.43,1.08,407,10.77,4.35,1.97,1.0,1.0,0.74,0.14,0.011,0.98,0.74,0.008,8,4,3
+"Kerry Eurodyne — Axe, Attitude, Audience | River Ward — Detective on the Hunt | V — Corporate Exile",0.22,0.54,205,13.1,3.98,1.95,0.76,0.76,0.0,0.05,0.004,0.0,0.0,0.0,4,0,0
+Alt Cunningham — Soulkiller Architect | Jackie Welles — Pour One Out For Me | V — Streetkid,0.65,1.63,614,10.8,4.25,1.95,1.12,1.12,0.0,0.23,0.018,0.33,0.0,0.0,12,2,0
+Dexter DeShawn — Off the Grid | Hanako Arasaka — Daughter of the Emperor | Padre — Man of the Cross,0.11,0.27,104,11.05,4.06,1.92,0.53,0.53,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Johnny Silverhand — Rocking Renegade | River Ward — Detective on the Hunt | Royce — Psycho on the Edge,0.11,0.27,104,11.62,3.92,1.92,0.53,0.53,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Jackie Welles — Mama's Favorite | Panam Palmer — Nomad Cavalry | Sasha Yakovleva — Won't Let You Down,0.22,0.54,208,10.59,4.01,1.92,0.75,0.75,0.0,0.05,0.004,0.0,0.0,0.0,4,0,0
+"Kerry Eurodyne — Axe, Attitude, Audience | Rogue Amendiares — Preem Solo | Royce — Psycho on the Edge",0.11,0.27,108,11.61,4.66,1.85,0.51,0.51,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Goro Takemura — Vengeful Bodyguard | Jackie Welles — Mama's Favorite | V — Streetkid,0.11,0.27,110,12.63,4.07,1.82,0.5,0.5,0.91,0.02,0.001,0.91,0.91,0.0025,2,1,1
+River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | Sasha Yakovleva — Won't Let You Down,0.33,0.81,334,9.72,4.26,1.8,0.83,0.83,0.0,0.08,0.007,0.0,0.0,0.0,6,0,0
+Dexter DeShawn — Off the Grid | Hanako Arasaka — Daughter of the Emperor | Jackie Welles — Mama's Favorite,0.11,0.27,115,11.4,4.1,1.74,0.48,0.48,0.87,0.02,0.001,0.87,0.87,0.0024,2,1,1
+Evelyn Parker — Beautiful Enigma | Hanako Arasaka — Daughter of the Emperor | V — Corporate Exile,0.11,0.27,121,11.53,3.95,1.65,0.45,0.45,0.0,0.02,0.001,0.83,0.0,0.0,2,1,0
+Jackie Welles — Mama's Favorite | Panam Palmer — Nomad Cavalry | V — Streetkid,0.65,1.63,665,10.66,4.21,1.5,0.82,0.82,0.15,0.17,0.013,0.15,0.15,0.0024,10,1,1
+Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Johnny Silverhand — Rocking Renegade,0.22,0.54,207,10.86,3.99,1.45,0.49,0.49,0.0,0.03,0.003,0.0,0.0,0.0,3,0,0
+Jackie Welles — Mama's Favorite | Panam Palmer — Nomad Cavalry | V — Corporate Exile,0.22,0.54,211,12.16,4.28,1.42,0.48,0.48,0.0,0.03,0.003,0.0,0.0,0.0,3,0,0
+Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | River Ward — Detective on the Hunt,6.61,16.52,6525,10.8,4.09,1.39,1.14,1.14,0.11,2.35,0.188,0.15,0.11,0.0177,91,10,7
+Jackie Welles — Mama's Favorite | Padre — Man of the Cross | Royce — Psycho on the Edge,0.22,0.54,216,10.64,4.06,1.39,0.47,0.47,0.46,0.03,0.003,0.46,0.46,0.0025,3,1,1
+Jackie Welles — Mama's Favorite | Panam Palmer — Nomad Cavalry | River Ward — Detective on the Hunt,0.76,1.9,796,10.88,4.32,1.26,0.68,0.68,0.25,0.16,0.013,0.38,0.25,0.0048,10,3,2
+Johnny Silverhand — Rocking Renegade | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax,0.33,0.81,343,10.92,4.24,1.17,0.45,0.45,0.0,0.05,0.004,0.0,0.0,0.0,4,0,0
+Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Sasha Yakovleva — Won't Let You Down,0.33,0.81,350,11.17,4.07,1.14,0.45,0.45,0.0,0.05,0.004,0.29,0.0,0.0,4,1,0
+Adam Smasher — Ender of Legends | Dexter DeShawn — Off the Grid | Saburo Arasaka — Stubborn Patriarch,0.54,1.35,539,10.27,4.11,1.11,0.51,0.51,0.0,0.09,0.007,0.0,0.0,0.0,6,0,0
+Dum Dum — Maelstrom Triggerman | River Ward — Detective on the Hunt | Viktor Vektor — Sit Down and Relax,0.22,0.54,191,10.74,4.04,1.05,0.29,0.29,0.52,0.02,0.002,1.05,0.52,0.0028,2,2,1
+Adam Smasher — Ender of Legends | Panam Palmer — Nomad Cavalry | V — Streetkid,0.11,0.27,96,11.12,4.06,1.04,0.18,0.18,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,0.11,0.27,98,11.39,4.13,1.02,0.18,0.18,0.0,0.01,0.0,1.02,0.0,0.0,1,1,0
+Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | River Ward — Detective on the Hunt,0.11,0.27,105,12.14,3.83,0.95,0.17,0.17,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Adam Smasher — Ender of Legends | Panam Palmer — Nomad Cavalry | River Ward — Detective on the Hunt,0.22,0.54,214,10.53,4.21,0.93,0.26,0.26,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Adam Smasher — Ender of Legends | Goro Takemura — Vengeful Bodyguard | Hanako Arasaka — Daughter of the Emperor,0.11,0.27,108,10.72,3.83,0.93,0.16,0.16,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Adam Smasher — Ender of Legends | Jackie Welles — Pour One Out For Me | Judy Álvarez — Braindance Maestro,0.11,0.27,107,8.8,4.19,0.93,0.17,0.17,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Hanako Arasaka — Daughter of the Emperor | Johnny Silverhand — Rocking Renegade | V — Streetkid,0.11,0.27,108,11.08,3.86,0.93,0.16,0.16,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+River Ward — Detective on the Hunt | Sasha Yakovleva — Won't Let You Down | Viktor Vektor — Sit Down and Relax,0.11,0.27,109,9.52,4.2,0.92,0.16,0.16,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+"Adam Smasher — Ender of Legends | Johnny Silverhand — Rocking Renegade | Kerry Eurodyne — Axe, Attitude, Audience",0.22,0.54,224,11.01,3.96,0.89,0.25,0.25,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Alt Cunningham — Soulkiller Architect | Jackie Welles — Pour One Out For Me | V — Corporate Exile,0.11,0.27,116,11.77,3.98,0.86,0.15,0.15,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Panam Palmer — Nomad Cavalry | River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo,0.11,0.27,122,10.35,3.88,0.82,0.14,0.14,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0
+Adam Smasher — Ender of Legends | Dum Dum — Maelstrom Triggerman | River Ward — Detective on the Hunt,0.54,1.35,536,9.62,4.05,0.75,0.29,0.29,0.0,0.05,0.004,0.0,0.0,0.0,4,0,0
+Goro Takemura — Hands Unclean | Saburo Arasaka — Stubborn Patriarch | Yorinobu Arasaka — Embracing Destruction,0.33,0.81,306,10.14,4.01,0.65,0.18,0.18,0.33,0.02,0.001,0.33,0.33,0.0027,2,1,1
+Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Saburo Arasaka — Stubborn Patriarch,0.33,0.81,334,10.28,3.97,0.6,0.16,0.16,0.0,0.02,0.001,0.3,0.0,0.0,2,1,0
+Adam Smasher — Ender of Legends | Muamar Reyes — El Capitán | Viktor Vektor — Sit Down and Relax,0.22,0.54,218,9.15,3.91,0.46,0.08,0.08,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | Royce — Psycho on the Edge,0.54,1.35,500,9.73,3.93,0.4,0.11,0.11,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Muamar Reyes — El Capitán | River Ward — Detective on the Hunt | Royce — Psycho on the Edge,0.54,1.35,523,9.69,4.01,0.38,0.1,0.1,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+River Ward — Detective on the Hunt | Royce — Psycho on the Edge | Viktor Vektor — Sit Down and Relax,0.65,1.63,682,8.62,3.96,0.29,0.08,0.08,0.0,0.02,0.001,0.0,0.0,0.0,2,0,0
+Alt Cunningham — Soulkiller Architect | Judy Álvarez — Braindance Maestro | V — Streetkid,0.43,1.08,439,8.3,4.15,0.23,0.04,0.04,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Jackie Welles — Pour One Out For Me | Judy Álvarez — Braindance Maestro | V — Corporate Exile,0.43,1.08,444,10.24,3.96,0.23,0.04,0.04,0.0,0.01,0.0,0.0,0.0,0.0,1,0,0
+Alt Cunningham — Soulkiller Architect | Hanako Arasaka — Daughter of the Emperor | V — Corporate Exile,0.22,0.54,207,7.97,3.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+River Ward — Detective on the Hunt | Rogue Amendiares — Preem Solo | Viktor Vektor — Sit Down and Relax,0.22,0.54,205,7.86,3.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Jackie Welles — Mama's Favorite | Johnny Silverhand — Rocking Renegade | Panam Palmer — Nomad Cavalry,0.22,0.54,217,9.75,4.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Adam Smasher — Ender of Legends | Hanako Arasaka — Daughter of the Emperor | Padre — Man of the Cross,0.11,0.27,116,11.43,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Dum Dum — Maelstrom Triggerman | Panam Palmer — Nomad Cavalry | River Ward — Detective on the Hunt,0.11,0.27,122,9.57,3.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Hanako Arasaka — Daughter of the Emperor | Panam Palmer — Nomad Cavalry | V — Corporate Exile,0.11,0.27,105,11.43,4.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Padre — Man of the Cross | Royce — Psycho on the Edge | V — Streetkid,0.11,0.27,109,9.55,3.94,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Dexter DeShawn — Off the Grid | Judy Álvarez — Braindance Maestro | V — Streetkid,0.11,0.27,94,8.49,4.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0
+Dum Dum — Maelstrom Triggerman | River Ward — Detective on the Hunt | Royce — Psycho on the Edge,0.11,0.27,78,11.85,3.66,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0

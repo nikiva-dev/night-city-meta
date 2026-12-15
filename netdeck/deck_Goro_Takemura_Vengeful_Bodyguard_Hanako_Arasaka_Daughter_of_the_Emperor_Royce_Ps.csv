@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Peace Offering,3,core,1.0,3.0,2
+main,Sandevistan,3,core,1.0,3.0,2
+main,Swordwise Huscle,3,core,1.0,3.0,2
+main,Industrial Assembly,2,core,1.0,2.5,2
+main,Maelstrom Zealots,2,core,1.0,2.5,2
+main,Mantis Blades,2,core,1.0,2.5,2
+main,Riot Shield,2,core,1.0,2.5,2
+main,Overwatch | Panam's Gift,2,core,1.0,2.0,2
+main,Satori | Sword of Saburo,2,core,1.0,2.0,2
+main,6th Street Recruits,3,flex,0.5,3.0,1
+main,Arasaka Emergency Radioport,3,flex,0.5,3.0,1
+main,La Llorona | Ghost of the Past,3,flex,0.5,3.0,1
+main,Meredith Stout | Stone Cold Corpo,3,flex,0.5,3.0,1
+main,Valentino Street Racer,3,flex,0.5,3.0,1
+main,We Gotta Live Together,3,flex,0.5,3.0,1
+main,(Don't Fear) The Reaper,1,flex,0.5,2.0,1
+side,MaxTac Squadron,3,side,0.5,3.0,1
+side,(Don't Fear) The Reaper,2,side,0.5,2.0,1
+side,Sandayu Oda | Hanako's Guardian,2,side,0.5,2.0,1

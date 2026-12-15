@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,2
+main,Mantis Blades,3,core,1.0,3.0,2
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,3.0,2
+main,6th Street Recruits,2,core,1.0,2.5,2
+main,Live with the Aftermath,2,core,1.0,2.5,2
+main,Satori | Sword of Saburo,2,core,1.0,2.5,2
+main,Zetatech Faceplate,2,core,1.0,2.5,2
+main,Over the Edge,2,core,1.0,2.0,2
+main,Bootleg Black Sapphire Show,3,flex,0.5,3.0,1
+main,Johnny Silverhand | Never Stop Fighting,3,flex,0.5,3.0,1
+main,Safety Override,3,flex,0.5,3.0,1
+main,Secondhand Bombus,3,flex,0.5,3.0,1
+main,The Heist,3,flex,0.5,3.0,1
+main,Trauma Team Operatives,3,flex,0.5,3.0,1
+main,Arasaka Emergency Radioport,2,flex,0.5,2.0,1
+main,Detonate,1,flex,0.5,2.0,1
+side,MaxTac Suppression Team,2,side,1.0,2.0,2
+side,Sketchy Ripper,3,side,0.5,3.0,1
+side,Detonate,2,side,0.5,2.0,1

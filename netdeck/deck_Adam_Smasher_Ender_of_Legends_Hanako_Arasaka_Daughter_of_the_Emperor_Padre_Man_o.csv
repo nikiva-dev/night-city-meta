@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Mantis Blades,3,core,1.0,3.0,7
+main,(Don't Fear) The Reaper,3,core,1.0,2.71,7
+main,Riot Shield,2,core,1.0,2.14,7
+main,Synapse Burnout,3,core,0.857,3.0,6
+main,La Llorona | Ghost of the Past,3,core,0.857,2.83,6
+main,Memory Relapse,3,core,0.857,2.83,6
+main,Sandevistan,3,core,0.857,2.83,6
+main,MaxTac AV,3,core,0.857,2.67,6
+main,Johnny Silverhand | Never Stop Fighting,2,core,0.714,2.2,5
+main,Sandayu Oda | Hanako's Guardian,2,core,0.714,2.0,5
+main,Corporate Surveillance,3,flex,0.571,2.75,4
+main,Overwatch | Panam's Gift,2,flex,0.571,2.5,4
+main,Peace Offering,2,flex,0.571,2.5,4
+main,Wild in the Streets,2,flex,0.571,2.25,4
+main,Meredith Stout | Stone Cold Corpo,3,flex,0.429,3.0,3
+main,Pepe Najarro | Working Doubles,1,flex,0.429,3.0,3
+side,Royce | Don't Call Me Simon,2,side,0.571,2.25,4
+side,Saul Bright | Stormrider,2,side,0.571,1.75,4
+side,Detonate,2,side,0.286,2.0,2
+side,Royce: Don't Call Me Simon,1,side,0.143,2.0,1

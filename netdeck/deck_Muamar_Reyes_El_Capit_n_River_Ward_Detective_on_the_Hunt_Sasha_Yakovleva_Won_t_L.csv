@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Adrenaline Converter,3,core,1.0,3.0,2
+main,Bootleg Black Sapphire Show,3,core,1.0,3.0,2
+main,Live with the Aftermath,3,core,1.0,3.0,2
+main,Nocturne OP55 N1,3,core,1.0,3.0,2
+main,Zetatech Faceplate,3,core,1.0,3.0,2
+main,Safety Override,2,core,1.0,2.5,2
+main,Secondhand Bombus,2,core,1.0,2.5,2
+main,Dexter DeShawn | One Last Chance,2,core,1.0,2.0,2
+main,Placide | Voodoo Sentinel,2,core,1.0,2.0,2
+main,Rockn' Rockerboy,2,core,1.0,2.0,2
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,1.5,2
+main,Tetratronic Rippler,2,core,1.0,1.5,2
+main,Afterparty at Lizzie's,3,flex,0.5,3.0,1
+main,Chrome Reverie,3,flex,0.5,3.0,1
+main,Jackie Welles | Ride or Die Choom,3,flex,0.5,3.0,1
+main,Rita Wheeler | No Stupid Questions,2,flex,0.5,3.0,1
+side,Heywood Ripperdoc,2,side,1.0,1.5,2
+side,Mandibular Upgrade,2,side,0.5,2.0,1
+side,MaxTac Suppression Team,2,side,0.5,2.0,1
+side,Modded Kusanagi,1,side,0.5,2.0,1
