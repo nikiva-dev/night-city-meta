@@ -305,7 +305,7 @@ def git_publish(*, skip_commit: bool, skip_push: bool) -> None:
         return
 
     paths = ["index.html", "robots.txt", "sitemap.xml", *SIBLING_NAMES, *PWA_PATHS,
-             "eor"]
+             "eor", "netdeck", "staples"]
     subprocess.run(["git", "add", "--", *paths], cwd=str(REPO_ROOT), check=True)
     status = subprocess.run(
         ["git", "status", "--porcelain", "--", *paths],

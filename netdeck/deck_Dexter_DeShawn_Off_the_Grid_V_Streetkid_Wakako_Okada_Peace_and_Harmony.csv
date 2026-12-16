@@ -1,21 +1,22 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Bonnie and Clyde,3,core,1.0,3.0,8
-main,Mantis Blades,3,core,1.0,3.0,8
-main,Nocturne OP55 N1,3,core,1.0,3.0,8
-main,6th Street Recruits,3,core,1.0,2.88,8
-main,Carnage at the Colosseum,3,core,1.0,2.88,8
-main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.88,8
-main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.5,8
-main,Placide | Voodoo Sentinel,2,core,1.0,1.88,8
-main,Industrial Assembly,3,core,0.875,3.0,7
-main,Satori | Sword of Saburo,3,core,0.875,2.86,7
-main,Over the Edge,3,core,0.875,2.57,7
-main,Chrome Reverie,2,core,0.875,2.43,7
-main,Lizzy Wizzy | Delicate Weapon,2,core,0.875,2.14,7
-main,Psycho Squad,2,core,0.75,2.0,6
-main,Animals Wrecker,2,flex,0.5,2.5,4
-main,Detonate,1,flex,0.375,2.33,3
-side,Royce | Don't Call Me Simon,2,side,0.75,2.17,6
-side,Detonate,2,side,0.5,2.75,4
-side,Shattered Memories,2,side,0.25,2.5,2
-side,Modded Kusanagi,1,side,0.25,1.5,2
+main,6th Street Recruits,3,core,1.0,3.0,11
+main,Bonnie and Clyde,3,core,1.0,3.0,11
+main,Industrial Assembly,3,core,1.0,3.0,11
+main,Mantis Blades,3,core,1.0,3.0,11
+main,Nocturne OP55 N1,3,core,1.0,3.0,11
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.73,11
+main,Carnage at the Colosseum,3,core,1.0,2.64,11
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.64,11
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,2.18,11
+main,Placide | Voodoo Sentinel,2,core,1.0,1.82,11
+main,Chrome Reverie,2,core,0.909,2.4,10
+main,Over the Edge,2,core,0.909,2.3,10
+main,Psycho Squad,2,core,0.909,1.7,10
+main,Satori | Sword of Saburo,3,flex,0.636,2.86,7
+main,Detonate,2,flex,0.545,2.5,6
+main,Animals Wrecker,1,flex,0.545,2.17,6
+side,Royce | Don't Call Me Simon,2,side,0.818,2.0,9
+side,Detonate,1,side,0.545,2.17,6
+side,Modded Kusanagi,1,side,0.364,1.0,4
+side,Gunpoint Diplomacy,2,side,0.273,2.0,3
+side,Placide | Voodoo Sentinel,1,side,0.273,1.0,3

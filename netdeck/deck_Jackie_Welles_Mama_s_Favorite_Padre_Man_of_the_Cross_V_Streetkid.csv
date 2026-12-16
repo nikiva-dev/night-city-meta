@@ -1,20 +1,20 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,(Don't Fear) The Reaper,3,core,1.0,2.98,130
-main,Memory Relapse,3,core,1.0,2.92,130
-main,MaxTac AV,3,core,1.0,2.82,130
-main,Sandevistan,3,core,1.0,2.8,130
-main,Mantis Blades,3,core,0.992,2.98,129
-main,MaxTac Squadron,3,core,0.992,2.81,129
-main,Johnny Silverhand | Never Stop Fighting,3,core,0.992,2.67,129
-main,Overwatch | Panam's Gift,3,core,0.992,2.62,129
-main,Wild in the Streets,2,core,0.969,2.21,126
-main,Meredith Stout | Stone Cold Corpo,3,core,0.962,2.58,125
-main,Corpo Security,2,core,0.946,2.02,123
-main,Satori | Sword of Saburo,2,core,0.915,2.08,119
-main,Pepe Najarro | Working Doubles,2,core,0.885,2.27,115
-main,Peace Offering,3,core,0.808,2.75,105
-main,Riot Shield,2,flex,0.623,1.91,81
-side,Royce | Don't Call Me Simon,2,side,0.823,2.39,107
-side,Riding Nomad,2,side,0.531,2.25,69
-side,Take Control,2,side,0.477,1.69,62
-side,Detonate,1,side,0.354,1.93,46
+main,(Don't Fear) The Reaper,3,core,1.0,2.97,130
+main,Memory Relapse,3,core,1.0,2.9,130
+main,MaxTac AV,3,core,1.0,2.86,130
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.63,130
+main,Mantis Blades,3,core,0.992,2.99,129
+main,MaxTac Squadron,3,core,0.992,2.85,129
+main,Sandevistan,3,core,0.992,2.83,129
+main,Overwatch | Panam's Gift,3,core,0.985,2.7,128
+main,Meredith Stout | Stone Cold Corpo,3,core,0.977,2.57,127
+main,Wild in the Streets,2,core,0.969,2.17,126
+main,Corpo Security,2,core,0.962,2.18,125
+main,Satori | Sword of Saburo,2,core,0.946,2.13,123
+main,Pepe Najarro | Working Doubles,2,core,0.908,2.19,118
+main,Peace Offering,3,core,0.715,2.67,93
+main,Synapse Burnout,2,flex,0.654,1.92,85
+side,Royce | Don't Call Me Simon,2,side,0.877,2.45,114
+side,Riding Nomad,2,side,0.546,2.23,71
+side,Take Control,2,side,0.446,1.62,58
+side,Detonate,1,side,0.377,1.98,49

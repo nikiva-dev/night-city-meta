@@ -1,18 +1,22 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,2
-main,Afterparty at Lizzie's,3,core,1.0,3.0,2
-main,Bootleg Black Sapphire Show,3,core,1.0,3.0,2
-main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,2
-main,Riot Shield,3,core,1.0,3.0,2
-main,Secondhand Bombus,3,core,1.0,3.0,2
-main,Zetatech Faceplate,3,core,1.0,3.0,2
-main,Corpo Security,2,core,1.0,2.0,2
-main,Jackie Welles | Ride or Die Choom,2,core,1.0,2.0,2
-main,Live with the Aftermath,2,core,1.0,2.0,2
-main,Mandibular Upgrade,2,core,1.0,2.0,2
-main,MaxTac AV,2,core,1.0,2.0,2
-main,MaxTac Suppression Team,2,core,1.0,2.0,2
-main,Memory Relapse,2,core,1.0,2.0,2
-main,Safety Override,2,core,1.0,2.0,2
-main,Saul Bright | Stormrider,2,core,1.0,2.0,2
-main,Gorilla Arms,1,core,1.0,1.0,2
+main,Adrenaline Converter,3,core,1.0,3.0,1
+main,Bootleg Black Sapphire Show,3,core,1.0,3.0,1
+main,Live with the Aftermath,3,core,1.0,3.0,1
+main,Mandibular Upgrade,3,core,1.0,3.0,1
+main,Memory Relapse,3,core,1.0,3.0,1
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,1
+main,Riot Shield,3,core,1.0,3.0,1
+main,Zetatech Faceplate,3,core,1.0,3.0,1
+main,Dexter DeShawn | One Last Chance,2,core,1.0,2.0,1
+main,Kiroshi Optics,2,core,1.0,2.0,1
+main,MaxTac AV,2,core,1.0,2.0,1
+main,Nadia | Fighting Through Grief,2,core,1.0,2.0,1
+main,Sandayu Oda | Hanako's Guardian,2,core,1.0,2.0,1
+main,Saul Bright | Stormrider,2,core,1.0,2.0,1
+main,Synapse Burnout,2,core,1.0,2.0,1
+main,Heywood Ripperdoc,1,core,1.0,1.0,1
+main,MaxTac Suppression Team,1,core,1.0,1.0,1
+side,Caliber | Totentanz's Top Dog,2,side,1.0,2.0,1
+side,Corpo Security,2,side,1.0,2.0,1
+side,Heywood Ripperdoc,2,side,1.0,2.0,1
+side,Nadia | Fighting Through Grief,1,side,1.0,1.0,1

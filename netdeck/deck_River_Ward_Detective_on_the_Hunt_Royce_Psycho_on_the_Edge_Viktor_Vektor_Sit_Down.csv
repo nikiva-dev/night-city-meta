@@ -1,22 +1,23 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Mantis Blades,3,core,1.0,3.0,14
-main,Satori | Sword of Saburo,3,core,1.0,3.0,14
-main,Zetatech Faceplate,3,core,1.0,3.0,14
-main,Adrenaline Converter,3,core,1.0,2.93,14
-main,Mandibular Upgrade,2,core,1.0,2.36,14
-main,Johnny Silverhand | Never Stop Fighting,3,core,0.929,2.77,13
-main,Live with the Aftermath,2,core,0.857,2.33,12
-main,Gorilla Arms,2,core,0.857,1.58,12
-main,Rockn' Rockerboy,3,core,0.786,2.55,11
-main,Safety Override,2,core,0.786,2.0,11
-main,Bootleg Black Sapphire Show,3,core,0.714,2.6,10
-main,Sketchy Ripper,2,flex,0.643,2.0,9
-main,Meredith Stout | Stone Cold Corpo,2,flex,0.571,2.38,8
-main,Secondhand Bombus,2,flex,0.571,2.38,8
-main,Arasaka Emergency Radioport,2,flex,0.571,1.88,8
-main,Augmented Negotiators,2,flex,0.5,2.29,7
-main,6th Street Recruits,1,flex,0.429,2.17,6
-side,Heywood Ripperdoc,2,side,0.571,1.88,8
-side,Detonate,2,side,0.5,1.71,7
-side,MaxTac Suppression Team,2,side,0.286,2.5,4
-side,Dexter DeShawn | One Last Chance,1,side,0.214,2.33,3
+main,Adrenaline Converter,3,core,1.0,3.0,8
+main,Mantis Blades,3,core,1.0,3.0,8
+main,Satori | Sword of Saburo,3,core,1.0,3.0,8
+main,Zetatech Faceplate,3,core,1.0,3.0,8
+main,Mandibular Upgrade,2,core,1.0,2.38,8
+main,Johnny Silverhand | Never Stop Fighting,3,core,0.875,2.71,7
+main,Rockn' Rockerboy,2,core,0.875,2.14,7
+main,Gorilla Arms,2,core,0.875,1.71,7
+main,Bootleg Black Sapphire Show,3,core,0.75,2.67,6
+main,Live with the Aftermath,2,core,0.75,2.33,6
+main,Arasaka Emergency Radioport,2,core,0.75,2.0,6
+main,Sketchy Ripper,2,core,0.75,2.0,6
+main,Augmented Negotiators,2,flex,0.625,2.2,5
+main,Safety Override,2,flex,0.625,2.0,5
+main,Detonate,2,flex,0.5,2.25,4
+main,Meredith Stout | Stone Cold Corpo,2,flex,0.5,2.25,4
+main,La Llorona | Ghost of the Past,2,flex,0.5,2.0,4
+side,Detonate,1,side,0.5,1.75,4
+side,Heywood Ripperdoc,2,side,0.5,1.5,4
+side,Meredith Stout | Stone Cold Corpo,1,side,0.375,2.33,3
+side,Royce | Don't Call Me Simon,2,side,0.375,2.0,3
+side,Dexter DeShawn | One Last Chance,1,side,0.25,2.0,2

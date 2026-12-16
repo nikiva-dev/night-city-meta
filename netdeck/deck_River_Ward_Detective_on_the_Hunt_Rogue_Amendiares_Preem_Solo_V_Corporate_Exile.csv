@@ -1,21 +1,23 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Live with the Aftermath,3,core,0.968,3.0,30
-main,Adrenaline Converter,3,core,0.968,2.97,30
-main,Zetatech Faceplate,3,core,0.968,2.97,30
-main,Bootleg Black Sapphire Show,3,core,0.871,2.93,27
-main,Placide | Voodoo Sentinel,2,core,0.839,2.23,26
-main,Safety Override,3,core,0.806,2.76,25
-main,Nocturne OP55 N1,3,core,0.742,3.0,23
-main,Dying Night | V's Pistol,2,core,0.742,2.48,23
-main,Augmented Negotiators,3,flex,0.645,2.75,20
-main,Psycho Squad,2,flex,0.645,2.5,20
-main,Gorilla Arms,2,flex,0.645,2.05,20
-main,Dexter DeShawn | One Last Chance,2,flex,0.581,2.17,18
-main,Chrome Reverie,2,flex,0.452,2.36,14
-main,NetWatch Netdriver,2,flex,0.452,2.0,14
-main,Floor It,3,flex,0.419,2.85,13
-main,Lizzy Wizzy | Delicate Weapon,2,flex,0.419,2.15,13
-side,Heywood Ripperdoc,2,side,0.71,1.95,22
-side,Caliber | Totentanz's Top Dog,2,side,0.613,2.32,19
-side,MaxTac Suppression Team,2,side,0.548,1.94,17
-side,Modded Kusanagi,1,side,0.323,1.4,10
+main,Adrenaline Converter,3,core,1.0,3.0,27
+main,Live with the Aftermath,3,core,1.0,3.0,27
+main,Zetatech Faceplate,3,core,1.0,3.0,27
+main,Bootleg Black Sapphire Show,3,core,0.926,3.0,25
+main,Safety Override,3,core,0.926,2.8,25
+main,Placide | Voodoo Sentinel,2,core,0.926,2.08,25
+main,Nocturne OP55 N1,3,core,0.815,2.95,22
+main,Psycho Squad,2,core,0.815,2.41,22
+main,Dexter DeShawn | One Last Chance,2,core,0.778,2.19,21
+main,Dying Night | V's Pistol,2,core,0.741,2.25,20
+main,MaxTac Suppression Team,2,flex,0.63,2.29,17
+main,Gorilla Arms,2,flex,0.63,1.94,17
+main,Floor It,3,flex,0.593,2.94,16
+main,Augmented Negotiators,2,flex,0.556,2.47,15
+main,NetWatch Netdriver,2,flex,0.556,1.93,15
+main,Chrome Reverie,2,flex,0.519,2.5,14
+main,Secondhand Bombus,1,flex,0.519,2.07,14
+side,Heywood Ripperdoc,2,side,0.852,1.96,23
+side,Caliber | Totentanz's Top Dog,2,side,0.704,2.37,19
+side,MaxTac Suppression Team,1,side,0.444,1.58,12
+side,Modded Kusanagi,1,side,0.37,1.4,10
+side,Offduty Malfini,1,side,0.222,1.33,6

@@ -1,21 +1,21 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,21
-main,Live with the Aftermath,3,core,1.0,3.0,21
-main,Zetatech Faceplate,3,core,1.0,3.0,21
-main,Secondhand Bombus,3,core,1.0,2.86,21
-main,Mandibular Upgrade,3,core,1.0,2.57,21
-main,Adam Smasher | Metal Over Meat,2,core,1.0,2.33,21
-main,Bootleg Black Sapphire Show,3,core,0.952,3.0,20
-main,Gorilla Arms,2,core,0.952,2.35,20
-main,MaxTac Suppression Team,2,core,0.905,2.47,19
-main,Safety Override,2,core,0.857,2.22,18
-main,The Heist,3,core,0.81,2.94,17
-main,Dexter DeShawn | One Last Chance,3,core,0.762,2.56,16
-main,Rockn' Rockerboy,3,core,0.714,2.67,15
-main,Hanako Arasaka | In a Gilded Cage,2,core,0.714,2.33,15
-main,The Relic | Experimental Biochip,2,flex,0.571,2.42,12
-main,Afterparty at Lizzie's,1,flex,0.524,2.36,11
-side,Heywood Ripperdoc,2,side,1.0,1.95,21
-side,Caliber | Totentanz's Top Dog,2,side,0.714,1.87,15
-side,Safety Override,1,side,0.381,1.0,8
-side,Jackie Welles | Ride or Die Choom,2,side,0.333,1.86,7
+main,Adrenaline Converter,3,core,1.0,3.0,9
+main,Bootleg Black Sapphire Show,3,core,1.0,3.0,9
+main,Live with the Aftermath,3,core,1.0,3.0,9
+main,Zetatech Faceplate,3,core,1.0,3.0,9
+main,Secondhand Bombus,3,core,1.0,2.78,9
+main,Adam Smasher | Metal Over Meat,2,core,1.0,2.33,9
+main,Mandibular Upgrade,2,core,1.0,2.33,9
+main,The Heist,3,core,0.889,3.0,8
+main,MaxTac Suppression Team,3,core,0.889,2.62,8
+main,Gorilla Arms,2,core,0.889,2.38,8
+main,Safety Override,2,core,0.889,2.12,8
+main,Dexter DeShawn | One Last Chance,3,core,0.778,2.71,7
+main,Rockn' Rockerboy,3,core,0.778,2.71,7
+main,Hanako Arasaka | In a Gilded Cage,2,core,0.778,2.29,7
+main,The Relic | Experimental Biochip,2,core,0.778,2.14,7
+main,Jackie Welles | Ride or Die Choom,1,flex,0.444,1.75,4
+side,Heywood Ripperdoc,2,side,1.0,2.0,9
+side,Caliber | Totentanz's Top Dog,2,side,0.667,2.0,6
+side,Safety Override,1,side,0.444,1.0,4
+side,Jackie Welles | Ride or Die Choom,2,side,0.333,2.0,3

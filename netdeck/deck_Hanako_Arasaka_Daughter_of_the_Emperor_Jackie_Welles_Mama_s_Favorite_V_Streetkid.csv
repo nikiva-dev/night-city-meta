@@ -1,20 +1,19 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Pepe Najarro | Working Doubles,3,core,1.0,2.94,18
-main,Mantis Blades,3,core,1.0,2.78,18
-main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.72,18
-main,Sandevistan,3,core,1.0,2.72,18
-main,(Don't Fear) The Reaper,3,core,1.0,2.61,18
-main,Peace Offering,3,core,0.944,2.76,17
-main,Overwatch | Panam's Gift,3,core,0.944,2.65,17
-main,Johnny Silverhand | Never Stop Fighting,3,core,0.944,2.59,17
-main,Memory Relapse,3,core,0.889,2.81,16
-main,Wild in the Streets,2,core,0.889,2.12,16
-main,MaxTac AV,3,core,0.833,2.73,15
-main,MaxTac Squadron,3,flex,0.611,2.55,11
-main,Riot Shield,2,flex,0.556,1.9,10
-main,Sandayu Oda | Hanako's Guardian,2,flex,0.556,1.8,10
-main,Satori | Sword of Saburo,1,flex,0.5,2.56,9
-side,Royce | Don't Call Me Simon,2,side,0.778,2.5,14
-side,Detonate,2,side,0.5,1.56,9
-side,Nadia | Fighting Through Grief,2,side,0.444,2.38,8
-side,Valentino Street Racer,1,side,0.333,2.0,6
+main,(Don't Fear) The Reaper,3,core,1.0,2.93,15
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.87,15
+main,MaxTac AV,3,core,1.0,2.87,15
+main,Overwatch | Panam's Gift,3,core,1.0,2.87,15
+main,Sandevistan,3,core,1.0,2.87,15
+main,Pepe Najarro | Working Doubles,3,core,1.0,2.8,15
+main,Mantis Blades,3,core,1.0,2.73,15
+main,Memory Relapse,3,core,0.933,2.93,14
+main,Meredith Stout | Stone Cold Corpo,3,core,0.933,2.71,14
+main,Peace Offering,3,core,0.933,2.57,14
+main,Wild in the Streets,2,core,0.8,2.08,12
+main,MaxTac Squadron,3,flex,0.667,2.8,10
+main,Corpo Security,2,flex,0.6,2.11,9
+main,Synapse Burnout,2,flex,0.6,2.0,9
+main,Satori | Sword of Saburo,1,flex,0.533,2.0,8
+side,Royce | Don't Call Me Simon,3,side,1.0,2.53,15
+side,Detonate,2,side,0.467,1.57,7
+side,Riding Nomad,2,side,0.4,2.17,6

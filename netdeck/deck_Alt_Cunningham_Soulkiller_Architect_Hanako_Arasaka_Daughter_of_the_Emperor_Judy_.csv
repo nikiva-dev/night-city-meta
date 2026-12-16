@@ -1,22 +1,20 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Chrome Reverie,3,core,1.0,3.0,11
-main,"Three Mouths, One Desire",3,core,1.0,3.0,11
-main,Trust No One,3,core,1.0,3.0,11
-main,Peace Offering,3,core,1.0,2.91,11
-main,Jacked-In Voodoo Boy,3,core,1.0,2.82,11
-main,Pyramid Song,3,core,1.0,2.73,11
-main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,2.09,11
-main,Towerfall,2,core,1.0,2.0,11
-main,Nocturne OP55 N1,3,core,0.909,2.9,10
-main,Les Élémens,3,core,0.909,2.8,10
-main,Memory Relapse,2,core,0.818,2.44,9
-main,Pepe Najarro | Working Doubles,2,core,0.818,2.44,9
-main,Maman Brigitte | Spirit of Death,2,core,0.818,2.11,9
-main,Take Control,2,core,0.727,1.88,8
-main,Placide | Voodoo Sentinel,2,flex,0.455,1.8,5
-main,Sandayu Oda | Hanako's Guardian,1,flex,0.455,1.4,5
-main,Mox Inciters,1,flex,0.364,2.25,4
-side,Riot Shield,2,side,0.636,2.14,7
-side,Placide | Voodoo Sentinel,1,side,0.455,1.2,5
-side,Nadia | Fighting Through Grief,2,side,0.364,2.25,4
-side,Valentino Street Racer,2,side,0.273,3.0,3
+main,Chrome Reverie,3,core,1.0,3.0,6
+main,Les Élémens,3,core,1.0,3.0,6
+main,Nocturne OP55 N1,3,core,1.0,3.0,6
+main,Peace Offering,3,core,1.0,3.0,6
+main,"Three Mouths, One Desire",3,core,1.0,3.0,6
+main,Trust No One,3,core,1.0,3.0,6
+main,Jacked-In Voodoo Boy,3,core,1.0,2.83,6
+main,Memory Relapse,3,core,1.0,2.83,6
+main,Pyramid Song,3,core,1.0,2.67,6
+main,Towerfall,2,core,1.0,2.5,6
+main,Maman Brigitte | Spirit of Death,2,core,1.0,2.0,6
+main,Lizzy Wizzy | Delicate Weapon,2,core,1.0,1.67,6
+main,Take Control,2,core,1.0,1.67,6
+main,Pepe Najarro | Working Doubles,3,core,0.833,2.6,5
+main,Mox Inciters,2,flex,0.667,2.0,4
+side,Riot Shield,2,side,0.833,2.0,5
+side,Valentino Street Racer,3,side,0.667,3.0,4
+side,Maman Brigitte | Spirit of Death,1,side,0.667,1.0,4
+side,Placide | Voodoo Sentinel,1,side,0.5,1.0,3

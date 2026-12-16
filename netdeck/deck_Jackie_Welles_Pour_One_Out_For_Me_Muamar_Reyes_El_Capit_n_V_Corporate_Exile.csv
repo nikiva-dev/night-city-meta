@@ -1,0 +1,23 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks
+main,Les Élémens,3,core,1.0,3.0,2
+main,NetWatch Netdriver,3,core,1.0,3.0,2
+main,Pyramid Song,3,core,1.0,3.0,2
+main,Secondhand Bombus,3,core,1.0,3.0,2
+main,"Three Mouths, One Desire",3,core,1.0,3.0,2
+main,Zetatech Faceplate,3,core,1.0,3.0,2
+main,Dying Night | V's Pistol,2,core,1.0,2.5,2
+main,Jackie Welles | Ride or Die Choom,2,core,1.0,2.5,2
+main,Nocturne OP55 N1,2,core,1.0,2.5,2
+main,Augmented Negotiators,2,core,1.0,2.0,2
+main,Dexter DeShawn | One Last Chance,2,core,1.0,2.0,2
+main,Maman Brigitte | Spirit of Death,2,core,1.0,2.0,2
+main,MaxTac Suppression Team,2,core,1.0,2.0,2
+main,Towerfall,2,core,1.0,2.0,2
+main,Modded Kusanagi,1,core,1.0,1.0,2
+main,Placide | Voodoo Sentinel,1,core,1.0,1.0,2
+main,Floor It,2,flex,0.5,2.0,1
+main,Reboot Optics,2,flex,0.5,2.0,1
+side,Heywood Ripperdoc,2,side,1.0,1.5,2
+side,Caliber | Totentanz's Top Dog,2,side,0.5,2.0,1
+side,Rogue Amendiares | Queen of the Afterlife,2,side,0.5,2.0,1
+side,Trust No One,1,side,0.5,2.0,1

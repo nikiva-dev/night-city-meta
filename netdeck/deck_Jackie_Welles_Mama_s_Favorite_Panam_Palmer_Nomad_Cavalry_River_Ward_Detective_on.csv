@@ -1,21 +1,21 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Zetatech Faceplate,3,core,1.0,3.0,7
-main,Memory Relapse,3,core,1.0,2.86,7
-main,Pepe Najarro | Working Doubles,3,core,1.0,2.86,7
-main,Riot Shield,3,core,1.0,2.71,7
-main,Overwatch | Panam's Gift,3,core,1.0,2.57,7
-main,Sandevistan,3,core,1.0,2.57,7
-main,(Don't Fear) The Reaper,3,core,0.857,2.83,6
-main,Synapse Burnout,2,core,0.857,2.33,6
-main,Mandibular Upgrade,3,core,0.714,2.8,5
-main,Panam Palmer | Strength Through Family,2,core,0.714,2.2,5
-main,Jackie Welles | Ride or Die Choom,2,core,0.714,1.8,5
-main,MaxTac AV,2,core,0.714,1.8,5
-main,MaxTac Suppression Team,2,core,0.714,1.8,5
-main,MaxTac Squadron,2,flex,0.571,2.5,4
-main,Peace Offering,3,flex,0.429,2.67,3
-main,Augmented Negotiators,1,flex,0.429,2.0,3
-side,Caliber | Totentanz's Top Dog,2,side,0.714,1.8,5
-side,Riding Nomad,2,side,0.571,2.25,4
-side,Heywood Ripperdoc,2,side,0.429,1.67,3
-side,Nadia | Fighting Through Grief,1,side,0.286,2.5,2
+main,(Don't Fear) The Reaper,3,core,1.0,3.0,5
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,5
+main,Riot Shield,3,core,1.0,3.0,5
+main,Zetatech Faceplate,3,core,1.0,3.0,5
+main,Memory Relapse,3,core,1.0,2.8,5
+main,Overwatch | Panam's Gift,3,core,1.0,2.8,5
+main,Sandevistan,3,core,1.0,2.8,5
+main,MaxTac Squadron,3,core,0.8,2.75,4
+main,Panam Palmer | Strength Through Family,2,core,0.8,2.5,4
+main,Synapse Burnout,2,core,0.8,2.25,4
+main,MaxTac AV,2,core,0.8,2.0,4
+main,Jackie Welles | Ride or Die Choom,2,core,0.8,1.75,4
+main,Peace Offering,3,flex,0.6,2.67,3
+main,Wild in the Streets,2,flex,0.6,2.33,3
+main,MaxTac Suppression Team,2,flex,0.6,2.0,3
+main,Mandibular Upgrade,1,flex,0.4,2.5,2
+side,Riding Nomad,2,side,0.8,2.5,4
+side,Caliber | Totentanz's Top Dog,2,side,0.8,2.0,4
+side,Heywood Ripperdoc,1,side,0.6,1.33,3
+side,Take Control,2,side,0.4,1.5,2
