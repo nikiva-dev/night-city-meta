@@ -1,21 +1,21 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,179
-main,Mantis Blades,3,core,1.0,2.99,179
-main,Zetatech Faceplate,3,core,0.994,3.0,178
-main,Bootleg Black Sapphire Show,3,core,0.983,2.97,176
-main,Satori | Sword of Saburo,3,core,0.978,2.95,175
-main,Johnny Silverhand | Never Stop Fighting,3,core,0.966,2.92,173
-main,Mandibular Upgrade,3,core,0.966,2.75,173
-main,Live with the Aftermath,3,core,0.939,2.75,168
-main,Secondhand Bombus,3,core,0.916,2.54,164
-main,Meredith Stout | Stone Cold Corpo,3,core,0.911,2.64,163
-main,Gorilla Arms,1,core,0.76,1.25,136
-main,Safety Override,2,flex,0.693,2.19,124
-main,Dexter DeShawn | One Last Chance,2,flex,0.654,2.14,117
-main,Rockn' Rockerboy,2,flex,0.637,2.04,114
-main,Sketchy Ripper,2,flex,0.57,2.18,102
-main,6th Street Recruits,1,flex,0.48,2.26,86
-side,Royce | Don't Call Me Simon,2,side,0.844,2.26,151
-side,Detonate,2,side,0.782,1.79,140
-side,Heywood Ripperdoc,1,side,0.581,1.48,104
-side,MaxTac Suppression Team,2,side,0.536,1.71,96
+main,Adrenaline Converter,3,core,1.0,3.0,181
+main,Mantis Blades,3,core,1.0,2.99,181
+main,Zetatech Faceplate,3,core,0.994,3.0,180
+main,Bootleg Black Sapphire Show,3,core,0.983,2.97,178
+main,Satori | Sword of Saburo,3,core,0.978,2.95,177
+main,Johnny Silverhand | Never Stop Fighting,3,core,0.967,2.91,175
+main,Mandibular Upgrade,3,core,0.967,2.74,175
+main,Live with the Aftermath,3,core,0.939,2.75,170
+main,Secondhand Bombus,3,core,0.917,2.54,166
+main,Meredith Stout | Stone Cold Corpo,3,core,0.912,2.65,165
+main,Gorilla Arms,1,core,0.762,1.25,138
+main,Safety Override,2,flex,0.696,2.19,126
+main,Dexter DeShawn | One Last Chance,2,flex,0.657,2.13,119
+main,Rockn' Rockerboy,2,flex,0.641,2.03,116
+main,Sketchy Ripper,2,flex,0.575,2.16,104
+main,6th Street Recruits,1,flex,0.481,2.24,87
+side,Royce | Don't Call Me Simon,2,side,0.845,2.26,153
+side,Detonate,2,side,0.785,1.8,142
+side,Heywood Ripperdoc,1,side,0.586,1.48,106
+side,MaxTac Suppression Team,2,side,0.541,1.7,98

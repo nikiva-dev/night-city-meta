@@ -1,22 +1,23 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,9
-main,Live with the Aftermath,3,core,1.0,3.0,9
-main,Mantis Blades,3,core,1.0,3.0,9
-main,Zetatech Faceplate,3,core,1.0,3.0,9
-main,Bootleg Black Sapphire Show,3,core,1.0,2.89,9
-main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.89,9
-main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.56,9
-main,Secondhand Bombus,2,core,1.0,2.33,9
-main,Safety Override,3,core,0.889,2.62,8
-main,Satori | Sword of Saburo,3,core,0.889,2.62,8
-main,MaxTac Suppression Team,2,core,0.889,1.62,8
-main,Mandibular Upgrade,2,core,0.778,2.29,7
-main,Detonate,2,flex,0.667,2.17,6
-main,Dexter DeShawn | One Last Chance,2,flex,0.667,2.17,6
-main,Gorilla Arms,2,flex,0.667,1.5,6
-main,Augmented Negotiators,1,flex,0.556,2.2,5
-side,Royce | Don't Call Me Simon,2,side,0.778,2.0,7
-side,Heywood Ripperdoc,2,side,0.778,1.57,7
-side,Detonate,1,side,0.444,1.5,4
-side,MaxTac Suppression Team,1,side,0.444,1.5,4
-side,Augmented Negotiators,1,side,0.222,1.5,2
+main,Adrenaline Converter,3,core,1.0,3.0,10
+main,Live with the Aftermath,3,core,1.0,3.0,10
+main,Mantis Blades,3,core,1.0,3.0,10
+main,Zetatech Faceplate,3,core,1.0,3.0,10
+main,Bootleg Black Sapphire Show,3,core,1.0,2.9,10
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.9,10
+main,Meredith Stout | Stone Cold Corpo,2,core,1.0,2.5,10
+main,Secondhand Bombus,2,core,1.0,2.3,10
+main,Safety Override,3,core,0.9,2.67,9
+main,Satori | Sword of Saburo,3,core,0.9,2.56,9
+main,MaxTac Suppression Team,2,core,0.9,1.67,9
+main,Mandibular Upgrade,2,core,0.8,2.25,8
+main,Detonate,2,core,0.7,2.14,7
+main,Dexter DeShawn | One Last Chance,2,core,0.7,2.14,7
+main,Gorilla Arms,1,core,0.7,1.43,7
+main,Augmented Negotiators,2,flex,0.5,2.2,5
+main,Rockn' Rockerboy,1,flex,0.5,2.0,5
+side,Royce | Don't Call Me Simon,2,side,0.8,2.0,8
+side,Heywood Ripperdoc,2,side,0.8,1.62,8
+side,Detonate,1,side,0.4,1.5,4
+side,MaxTac Suppression Team,1,side,0.4,1.5,4
+side,Augmented Negotiators,1,side,0.3,1.33,3

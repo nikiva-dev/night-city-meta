@@ -1,21 +1,21 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Pepe Najarro | Working Doubles,3,core,1.0,2.98,103
-main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.95,103
-main,Carnage at the Colosseum,3,core,1.0,2.9,103
-main,Bonnie and Clyde,3,core,1.0,2.85,103
-main,Memory Relapse,3,core,1.0,2.79,103
-main,Meredith Stout | Stone Cold Corpo,3,core,0.99,2.57,102
-main,Mantis Blades,3,core,0.981,2.98,101
-main,Animals Wrecker,3,core,0.971,2.67,100
-main,Industrial Assembly,3,core,0.942,2.86,97
-main,Synapse Burnout,2,core,0.913,2.36,94
-main,Peace Offering,2,core,0.806,2.49,83
-main,Satori | Sword of Saburo,3,core,0.767,2.75,79
-main,Maelstrom Zealots,2,core,0.738,1.78,76
-main,Detonate,2,flex,0.689,1.94,71
-main,Riot Shield,2,flex,0.66,2.01,68
-side,Royce | Don't Call Me Simon,2,side,0.68,2.2,70
-side,Nadia | Fighting Through Grief,2,side,0.515,2.34,53
-side,Detonate,1,side,0.495,1.76,51
-side,Riot Shield,1,side,0.417,1.56,43
-side,Maelstrom Zealots,1,side,0.262,1.37,27
+main,Pepe Najarro | Working Doubles,3,core,1.0,2.98,105
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.95,105
+main,Carnage at the Colosseum,3,core,1.0,2.9,105
+main,Bonnie and Clyde,3,core,1.0,2.86,105
+main,Memory Relapse,3,core,1.0,2.79,105
+main,Meredith Stout | Stone Cold Corpo,3,core,0.99,2.57,104
+main,Mantis Blades,3,core,0.981,2.98,103
+main,Animals Wrecker,3,core,0.971,2.66,102
+main,Industrial Assembly,3,core,0.943,2.85,99
+main,Synapse Burnout,2,core,0.914,2.36,96
+main,Peace Offering,2,core,0.81,2.49,85
+main,Satori | Sword of Saburo,3,core,0.762,2.75,80
+main,Maelstrom Zealots,2,core,0.743,1.77,78
+main,Detonate,2,flex,0.695,1.92,73
+main,Riot Shield,2,flex,0.657,2.01,69
+side,Royce | Don't Call Me Simon,2,side,0.686,2.18,72
+side,Nadia | Fighting Through Grief,2,side,0.505,2.34,53
+side,Detonate,1,side,0.505,1.75,53
+side,Riot Shield,1,side,0.429,1.56,45
+side,Maelstrom Zealots,1,side,0.276,1.34,29

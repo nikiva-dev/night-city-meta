@@ -1,22 +1,21 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,17
-main,Bootleg Black Sapphire Show,3,core,1.0,3.0,17
-main,Live with the Aftermath,3,core,1.0,3.0,17
-main,Zetatech Faceplate,3,core,1.0,3.0,17
-main,Nocturne OP55 N1,3,core,1.0,2.94,17
-main,Psycho Squad,3,core,1.0,2.71,17
-main,Floor It,3,core,0.941,2.88,16
-main,Safety Override,3,core,0.941,2.88,16
-main,Placide | Voodoo Sentinel,3,core,0.941,2.81,16
-main,Chrome Reverie,3,core,0.941,2.69,16
-main,MaxTac Suppression Team,1,core,0.941,1.44,16
-main,Dexter DeShawn | One Last Chance,2,core,0.882,2.0,15
-main,Lizzy Wizzy | Delicate Weapon,2,core,0.882,1.73,15
-main,Mox Inciters,2,core,0.824,2.5,14
-main,Afterparty at Lizzie's,2,flex,0.647,2.27,11
-main,NetWatch Netdriver,1,flex,0.471,1.12,8
-side,Modded Kusanagi,1,side,0.824,1.29,14
-side,Caliber | Totentanz's Top Dog,2,side,0.706,2.5,12
-side,MaxTac Suppression Team,1,side,0.706,1.25,12
-side,Heywood Ripperdoc,2,side,0.588,1.8,10
-side,Dexter DeShawn | One Last Chance,1,side,0.294,1.4,5
+main,Adrenaline Converter,3,core,1.0,3.0,19
+main,Bootleg Black Sapphire Show,3,core,1.0,3.0,19
+main,Live with the Aftermath,3,core,1.0,3.0,19
+main,Zetatech Faceplate,3,core,1.0,3.0,19
+main,Nocturne OP55 N1,3,core,1.0,2.95,19
+main,Psycho Squad,3,core,1.0,2.68,19
+main,Floor It,3,core,0.947,2.89,18
+main,Safety Override,3,core,0.947,2.89,18
+main,Placide | Voodoo Sentinel,3,core,0.947,2.83,18
+main,Chrome Reverie,3,core,0.947,2.72,18
+main,MaxTac Suppression Team,1,core,0.947,1.39,18
+main,Dexter DeShawn | One Last Chance,2,core,0.895,2.0,17
+main,Lizzy Wizzy | Delicate Weapon,2,core,0.895,1.76,17
+main,Mox Inciters,2,core,0.842,2.5,16
+main,Afterparty at Lizzie's,2,flex,0.684,2.31,13
+main,NetWatch Netdriver,1,flex,0.474,1.11,9
+side,Modded Kusanagi,1,side,0.842,1.31,16
+side,Caliber | Totentanz's Top Dog,3,side,0.684,2.54,13
+side,MaxTac Suppression Team,1,side,0.684,1.23,13
+side,Heywood Ripperdoc,2,side,0.526,1.8,10
