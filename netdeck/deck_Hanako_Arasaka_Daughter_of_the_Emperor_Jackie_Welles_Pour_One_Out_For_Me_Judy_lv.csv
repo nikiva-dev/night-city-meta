@@ -1,21 +1,22 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Jacked-In Voodoo Boy,3,core,1.0,3.0,9
-main,Peace Offering,3,core,1.0,3.0,9
-main,Pyramid Song,3,core,1.0,3.0,9
-main,"Three Mouths, One Desire",3,core,1.0,3.0,9
-main,Trust No One,3,core,1.0,3.0,9
-main,Les Élémens,3,core,1.0,2.89,9
-main,Nocturne OP55 N1,3,core,1.0,2.89,9
-main,Chrome Reverie,3,core,1.0,2.67,9
-main,Towerfall,2,core,1.0,2.33,9
-main,Lizzy Wizzy | Delicate Weapon,3,core,0.889,2.75,8
-main,Delamain | Rideshare AI,3,core,0.778,3.0,7
-main,Maman Brigitte | Spirit of Death,2,flex,0.667,2.5,6
-main,Placide | Voodoo Sentinel,2,flex,0.667,1.67,6
-main,Take Control,2,flex,0.556,1.6,5
-main,Evelyn Parker | Scheming Siren,2,flex,0.444,2.5,4
-side,Riot Shield,2,side,0.556,2.0,5
-side,Placide | Voodoo Sentinel,1,side,0.556,1.0,5
-side,Valentino Street Racer,2,side,0.444,1.75,4
-side,Maman Brigitte | Spirit of Death,1,side,0.444,1.5,4
-side,Modded Kusanagi,1,side,0.444,1.5,4
+main,Jacked-In Voodoo Boy,3,core,1.0,3.0,8
+main,Peace Offering,3,core,1.0,3.0,8
+main,Pyramid Song,3,core,1.0,3.0,8
+main,"Three Mouths, One Desire",3,core,1.0,3.0,8
+main,Trust No One,3,core,1.0,3.0,8
+main,Les Élémens,3,core,1.0,2.88,8
+main,Nocturne OP55 N1,3,core,1.0,2.88,8
+main,Chrome Reverie,3,core,1.0,2.62,8
+main,Towerfall,2,core,1.0,2.25,8
+main,Delamain | Rideshare AI,3,core,0.875,3.0,7
+main,Lizzy Wizzy | Delicate Weapon,3,core,0.875,2.71,7
+main,Placide | Voodoo Sentinel,2,core,0.75,1.67,6
+main,Maman Brigitte | Spirit of Death,2,flex,0.625,2.4,5
+main,Evelyn Parker | Scheming Siren,2,flex,0.5,2.5,4
+main,Valentino Street Racer,2,flex,0.5,1.75,4
+side,Placide | Voodoo Sentinel,1,side,0.625,1.0,5
+side,Riot Shield,2,side,0.5,2.0,4
+side,Valentino Street Racer,1,side,0.5,1.75,4
+side,Maman Brigitte | Spirit of Death,1,side,0.5,1.5,4
+side,Towerfall,1,side,0.5,1.25,4
+side,Memory Relapse,1,side,0.375,1.67,3

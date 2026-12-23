@@ -1,22 +1,22 @@
 zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,66
-main,Zetatech Faceplate,3,core,1.0,3.0,66
-main,Bootleg Black Sapphire Show,3,core,1.0,2.95,66
-main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.94,66
-main,Live with the Aftermath,3,core,1.0,2.94,66
-main,Mantis Blades,3,core,1.0,2.92,66
-main,Satori | Sword of Saburo,3,core,0.955,2.86,63
-main,Meredith Stout | Stone Cold Corpo,3,core,0.955,2.78,63
-main,Mandibular Upgrade,2,core,0.939,2.15,62
-main,Safety Override,2,core,0.924,2.44,61
-main,Secondhand Bombus,2,core,0.879,2.45,58
-main,Gorilla Arms,1,core,0.848,1.41,56
-main,MaxTac Suppression Team,2,flex,0.667,2.07,44
-main,Dexter DeShawn | One Last Chance,2,flex,0.591,1.97,39
-main,Sketchy Ripper,2,flex,0.561,2.38,37
-main,Rockn' Rockerboy,2,flex,0.545,1.89,36
-main,Detonate,1,flex,0.53,1.74,35
-side,Heywood Ripperdoc,2,side,0.833,1.62,55
-side,Royce | Don't Call Me Simon,2,side,0.803,2.15,53
-side,Detonate,2,side,0.697,1.52,46
-side,MaxTac Suppression Team,1,side,0.455,1.57,30
+main,Adrenaline Converter,3,core,1.0,3.0,64
+main,Zetatech Faceplate,3,core,1.0,3.0,64
+main,Bootleg Black Sapphire Show,3,core,1.0,2.95,64
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.94,64
+main,Live with the Aftermath,3,core,1.0,2.94,64
+main,Mantis Blades,3,core,1.0,2.92,64
+main,Satori | Sword of Saburo,3,core,0.953,2.85,61
+main,Meredith Stout | Stone Cold Corpo,3,core,0.953,2.77,61
+main,Mandibular Upgrade,2,core,0.938,2.15,60
+main,Safety Override,2,core,0.922,2.44,59
+main,Secondhand Bombus,2,core,0.891,2.44,57
+main,Gorilla Arms,1,core,0.844,1.41,54
+main,MaxTac Suppression Team,2,flex,0.656,2.05,42
+main,Dexter DeShawn | One Last Chance,2,flex,0.609,1.97,39
+main,Sketchy Ripper,2,flex,0.547,2.37,35
+main,Rockn' Rockerboy,2,flex,0.547,1.91,35
+main,Detonate,1,flex,0.531,1.74,34
+side,Heywood Ripperdoc,2,side,0.828,1.6,53
+side,Royce | Don't Call Me Simon,2,side,0.797,2.12,51
+side,Detonate,2,side,0.703,1.53,45
+side,MaxTac Suppression Team,1,side,0.469,1.57,30

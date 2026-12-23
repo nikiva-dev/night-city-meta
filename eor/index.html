@@ -134,7 +134,9 @@ html[data-theme="light"] .cc-l[data-c="B"]{background:var(--accent-soft,#E7EEF8)
    (docs/dashboard-formatting.md § Dimensions / cp_dashboard_dimensions).
    Separation is the 3px .cc gap only — no outer outline. */
 .html-bars .lab .cc-l,.bar-row .lab .cc-l{
-  width:28px;height:28px;min-width:28px;padding:0;font-size:13px;border-radius:3px}
+  width:var(--bar-icon,28px);height:var(--bar-icon,28px);
+  min-width:var(--bar-icon,28px);padding:0;
+  font-size:calc(var(--bar-icon,28px) * .46);border-radius:3px}
 .movers .cc-l,.mover .cc-l,.svp-split-lab .cc-l{
   width:var(--mover-icon,52px);height:var(--mover-icon,52px);
   min-width:var(--mover-icon,52px);padding:0;border-radius:3px;
@@ -146,7 +148,9 @@ html[data-theme="light"] .cc-l[data-c="B"]{background:var(--accent-soft,#E7EEF8)
 @media (max-width:900px){
   .cc-l{min-width:1.35em;height:1.9em;font-size:.8em}
   .html-bars .lab .cc-l,.bar-row .lab .cc-l{
-    width:28px;height:28px;min-width:28px;padding:0;font-size:13px}
+    width:var(--bar-icon,28px);height:var(--bar-icon,28px);
+    min-width:var(--bar-icon,28px);padding:0;
+    font-size:calc(var(--bar-icon,28px) * .46)}
   .movers .cc-l,.mover .cc-l,.svp-split-lab .cc-l{
     width:var(--mover-icon,52px);height:var(--mover-icon,52px);
     min-width:var(--mover-icon,52px);padding:0;
@@ -161,6 +165,9 @@ html[data-theme="light"] .cc-l[data-c="B"]{background:var(--accent-soft,#E7EEF8)
   width:28px; height:28px; object-fit:cover; display:block;
   padding:1px; background:var(--icon-frame); box-shadow:0 0 0 1px var(--rule);
 }
+/* Single-icon board: one extra pixel of frame so dark art edges still read
+   as a whole tile instead of looking clipped on the left. */
+.bars.share.one .icons img { width:32px; height:32px; padding:2px; }
 .icons-sm img { width:22px; height:22px; }
 .mh-col .icons-sm { flex-direction:column; }
 .mh-col .icons-sm img, .mh-col .tok-sm { width:22px; height:22px; }
@@ -189,7 +196,7 @@ html[data-theme="light"] .fill-depth { color:#fff; }
 .bars.share .row { grid-template-columns:minmax(5.4rem,6.2rem) minmax(0,1fr); }
 .bars.share.colors .row { grid-template-columns:5.6rem minmax(0,1fr); }
 /* One icon, not a trio. The wide label column left a hole before the bar. */
-.bars.share.one .row { grid-template-columns:28px minmax(0,1fr); }
+.bars.share.one .row { grid-template-columns:34px minmax(0,1fr); }
 .bars.share .fair-legend,
 .bars.share.colors .fair-legend { margin-right:0; }
 .bars.share .track {
@@ -358,7 +365,8 @@ table.deck-tbl th, table.deck-tbl td { text-align:center; }
   .bars.colors .row { grid-template-columns:5.2rem 1fr 4.2rem; }
   .bars.share .row { grid-template-columns:minmax(5rem,5.6rem) minmax(0,1fr); }
   .bars.share.colors .row { grid-template-columns:5.2rem minmax(0,1fr); }
-  .bars.share.one .row { grid-template-columns:26px minmax(0,1fr); }
+  .bars.share.one .row { grid-template-columns:32px minmax(0,1fr); }
+  .bars.share.one .icons img { width:30px; height:30px; }
   .bars .lab .cc-l { width:26px; height:26px; min-width:26px; font-size:11px; }
   .icons img, .tok { width:26px; height:26px; }
   .icons-sm img, .tok-sm { width:20px; height:20px; }
@@ -585,7 +593,7 @@ table.deck-tbl th, table.deck-tbl td { text-align:center; }
 </div></div>
     </div>
     <div class="field-view" data-field-panel="venn" hidden>
-    <p class="venn-note">Circle size matches field share for that color. 100% means every player.</p><svg class="venn" viewBox="0 0 420 420" role="img" aria-label="four color circles, area by share of field"><circle cx="134.4" cy="138.6" r="109.2" fill="#D55E00" fill-opacity="0.45" stroke="#D55E00" stroke-width="2"><title>Red 65.5%</title></circle><text x="134.4" y="134.6" text-anchor="middle">R 65.5%</text><text x="134.4" y="152.6" text-anchor="middle" class="pair">Red</text><circle cx="285.6" cy="138.6" r="86.5" fill="#E69F00" fill-opacity="0.45" stroke="#E69F00" stroke-width="2"><title>Yellow 41.1%</title></circle><text x="285.6" y="134.6" text-anchor="middle">Y 41.1%</text><text x="285.6" y="152.6" text-anchor="middle" class="pair">Yellow</text><circle cx="134.4" cy="281.4" r="105.5" fill="#009E73" fill-opacity="0.45" stroke="#009E73" stroke-width="2"><title>Green 61.1%</title></circle><text x="134.4" y="277.4" text-anchor="middle">G 61.1%</text><text x="134.4" y="295.4" text-anchor="middle" class="pair">Green</text><circle cx="285.6" cy="281.4" r="74.9" fill="#5B8DEF" fill-opacity="0.45" stroke="#5B8DEF" stroke-width="2"><title>Blue 30.8%</title></circle><text x="285.6" y="277.4" text-anchor="middle">B 30.8%</text><text x="285.6" y="295.4" text-anchor="middle" class="pair">Blue</text><text x="134.4" y="210.0" text-anchor="middle" class="pair">RG 34.3%</text><text x="210.0" y="138.6" text-anchor="middle" class="pair">RY 27.8%</text><text x="210.0" y="281.4" text-anchor="middle" class="pair">GB 21.1%</text><text x="210.0" y="210.0" text-anchor="middle" class="pair">YG 6.7%</text></svg><table class="legend"><thead><tr><th>Color</th><th>Contains</th></tr></thead><tbody><tr><td class="code">Red (R)</td><td class="num">65.48%</td></tr><tr><td class="code">Yellow (Y)</td><td class="num">41.06%</td></tr><tr><td class="code">Green (G)</td><td class="num">61.11%</td></tr><tr><td class="code">Blue (B)</td><td class="num">30.79%</td></tr></tbody></table><table class="legend"><thead><tr><th>Pair</th><th>Both colors</th><th>Per 1,000</th></tr></thead><tbody><tr><td class="code">Red + Yellow</td><td class="num">27.85%</td><td class="num">278.5</td></tr><tr><td class="code">Red + Green</td><td class="num">34.33%</td><td class="num">343.3</td></tr><tr><td class="code">Red + Blue</td><td class="num">4.22%</td><td class="num">42.2</td></tr><tr><td class="code">Yellow + Green</td><td class="num">6.73%</td><td class="num">67.3</td></tr><tr><td class="code">Yellow + Blue</td><td class="num">5.31%</td><td class="num">53.1</td></tr><tr><td class="code">Green + Blue</td><td class="num">21.11%</td><td class="num">211.1</td></tr></tbody></table><p class="venn-note">Four-set Venns cannot match every area. Circle sizes and the pair table are exact; drawn overlaps are not. Three-color decks sit in 3-way overlaps and skew the two-way look.</p>
+    <p class="venn-note">Circle size matches field share for that color. 100% means every player.</p><svg class="venn" viewBox="0 0 420 420" role="img" aria-label="four color circles, area by share of field"><circle cx="134.4" cy="138.6" r="109.2" fill="#D55E00" fill-opacity="0.45" stroke="#D55E00" stroke-width="2"><title>Red 65.5%</title></circle><text x="134.4" y="134.6" text-anchor="middle">R 65.5%</text><text x="134.4" y="152.6" text-anchor="middle" class="pair">Red</text><circle cx="285.6" cy="138.6" r="86.5" fill="#E69F00" fill-opacity="0.45" stroke="#E69F00" stroke-width="2"><title>Yellow 41.1%</title></circle><text x="285.6" y="134.6" text-anchor="middle">Y 41.1%</text><text x="285.6" y="152.6" text-anchor="middle" class="pair">Yellow</text><circle cx="134.4" cy="281.4" r="105.5" fill="#009E73" fill-opacity="0.45" stroke="#009E73" stroke-width="2"><title>Green 61.1%</title></circle><text x="134.4" y="277.4" text-anchor="middle">G 61.1%</text><text x="134.4" y="295.4" text-anchor="middle" class="pair">Green</text><circle cx="285.6" cy="281.4" r="74.9" fill="#5B8DEF" fill-opacity="0.45" stroke="#5B8DEF" stroke-width="2"><title>Blue 30.8%</title></circle><text x="285.6" y="277.4" text-anchor="middle">B 30.8%</text><text x="285.6" y="295.4" text-anchor="middle" class="pair">Blue</text><text x="134.4" y="210.0" text-anchor="middle" class="pair">RG 34.3%</text><text x="210.0" y="138.6" text-anchor="middle" class="pair">RY 27.8%</text><text x="210.0" y="281.4" text-anchor="middle" class="pair">GB 21.1%</text><text x="210.0" y="210.0" text-anchor="middle" class="pair">YG 6.7%</text></svg><table class="legend"><thead><tr><th>Color</th><th>Contains</th></tr></thead><tbody><tr><td class="code">Red (R)</td><td class="num">65.48%</td></tr><tr><td class="code">Yellow (Y)</td><td class="num">41.06%</td></tr><tr><td class="code">Green (G)</td><td class="num">61.11%</td></tr><tr><td class="code">Blue (B)</td><td class="num">30.79%</td></tr></tbody></table><table class="legend"><thead><tr><th>Pair</th><th>Both colors</th><th>Per 1,000</th></tr></thead><tbody><tr><td class="code">Red + Yellow</td><td class="num">27.85%</td><td class="num">278.5</td></tr><tr><td class="code">Red + Green</td><td class="num">34.33%</td><td class="num">343.3</td></tr><tr><td class="code">Red + Blue</td><td class="num">4.22%</td><td class="num">42.2</td></tr><tr><td class="code">Yellow + Green</td><td class="num">6.73%</td><td class="num">67.3</td></tr><tr><td class="code">Yellow + Blue</td><td class="num">5.31%</td><td class="num">53.1</td></tr><tr><td class="code">Green + Blue</td><td class="num">21.11%</td><td class="num">211.1</td></tr></tbody></table><p class="venn-note">A four-set Venn cannot match every area. Circle sizes and the pair table are exact; drawn overlaps are not. Three-color decks sit in 3-way overlaps, skewing the two-way look.</p>
     </div>
   </section>
 
