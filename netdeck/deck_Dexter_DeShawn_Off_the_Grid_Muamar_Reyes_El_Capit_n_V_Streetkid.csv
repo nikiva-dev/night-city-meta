@@ -1,20 +1,20 @@
-zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Mantis Blades,3,core,1.0,3.0,10
-main,Satori | Sword of Saburo,3,core,1.0,3.0,10
-main,Zetatech Faceplate,3,core,1.0,3.0,10
-main,Augmented Negotiators,3,core,1.0,2.9,10
-main,Bonnie and Clyde,3,core,1.0,2.9,10
-main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.9,10
-main,Industrial Assembly,3,core,1.0,2.8,10
-main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.8,10
-main,Over the Edge,3,core,0.9,2.67,9
-main,Carnage at the Colosseum,3,core,0.8,2.88,8
-main,6th Street Recruits,3,core,0.7,2.86,7
-main,Detonate,2,flex,0.6,2.17,6
-main,Johnny Silverhand | Never Stop Fighting,2,flex,0.5,2.4,5
-main,Animals Wrecker,2,flex,0.5,2.2,5
-main,All is Lost,1,flex,0.4,2.25,4
-side,Heywood Ripperdoc,2,side,0.6,2.33,6
-side,Royce | Don't Call Me Simon,2,side,0.5,2.0,5
-side,MaxTac Suppression Team,2,side,0.5,1.8,5
-side,Animals Wrecker,1,side,0.3,1.0,3
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,All is Lost,1,flex,0.452,2.25,4,Red,Program
+main,Detonate,2,flex,0.593,2.17,6,Red,Program
+main,Industrial Assembly,3,core,1.0,2.8,10,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,10,Red,Gear
+main,Satori | Sword of Saburo,3,core,1.0,3.0,10,Red,Gear
+main,Bonnie and Clyde,3,core,1.0,2.9,10,Red,Program
+main,Over the Edge,3,core,0.901,2.67,9,Red,Program
+main,6th Street Recruits,3,core,0.701,2.86,7,Red,Unit
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,2.9,10,Red,Unit
+main,Animals Wrecker,2,flex,0.483,2.2,5,Red,Unit
+main,Carnage at the Colosseum,3,core,0.784,2.88,8,Red,Program
+main,Johnny Silverhand | Never Stop Fighting,2,flex,0.517,2.4,5,Red,Unit
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,2.8,10,Red,Unit
+main,Zetatech Faceplate,3,core,1.0,3.0,10,Yellow,Gear
+main,Augmented Negotiators,3,core,1.0,2.9,10,Yellow,Unit
+side,Royce | Don't Call Me Simon,2,side,0.477,2.0,5,Red,Unit
+side,Animals Wrecker,1,side,0.316,1.0,3,Red,Unit
+side,MaxTac Suppression Team,2,side,0.526,1.8,5,Yellow,Unit
+side,Heywood Ripperdoc,2,side,0.618,2.33,6,Yellow,Unit

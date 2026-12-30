@@ -1,22 +1,22 @@
-zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,5
-main,Live with the Aftermath,3,core,1.0,3.0,5
-main,Meredith Stout | Stone Cold Corpo,3,core,1.0,3.0,5
-main,Satori | Sword of Saburo,3,core,1.0,3.0,5
-main,Zetatech Faceplate,3,core,1.0,3.0,5
-main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.6,5
-main,Mantis Blades,3,core,0.8,3.0,4
-main,Bootleg Black Sapphire Show,2,core,0.8,2.5,4
-main,Mandibular Upgrade,2,core,0.8,2.0,4
-main,Detonate,2,core,0.8,1.75,4
-main,Gorilla Arms,2,core,0.8,1.75,4
-main,Augmented Negotiators,3,flex,0.6,2.67,3
-main,Secondhand Bombus,2,flex,0.6,2.33,3
-main,Jackie Welles | Ride or Die Choom,2,flex,0.6,2.0,3
-main,Safety Override,2,flex,0.6,2.0,3
-main,6th Street Recruits,2,flex,0.4,2.5,2
-side,Royce | Don't Call Me Simon,2,side,0.8,2.5,4
-side,Safety Override,1,side,0.6,1.67,3
-side,MaxTac Suppression Team,1,side,0.6,1.0,3
-side,Detonate,1,side,0.4,2.0,2
-side,Heywood Ripperdoc,2,side,0.4,1.5,2
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Detonate,2,core,0.757,1.75,4,Red,Program
+main,Mantis Blades,3,core,0.757,3.0,4,Red,Gear
+main,Satori | Sword of Saburo,3,core,1.0,3.0,5,Red,Gear
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,3.0,5,Red,Unit
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,2.6,5,Red,Unit
+main,Mandibular Upgrade,2,core,0.757,2.0,4,Yellow,Gear
+main,Adrenaline Converter,3,core,1.0,3.0,5,Yellow,Gear
+main,Safety Override,2,flex,0.605,2.0,3,Yellow,Program
+main,Secondhand Bombus,2,flex,0.636,2.33,3,Yellow,Unit
+main,Zetatech Faceplate,3,core,1.0,3.0,5,Yellow,Gear
+main,Augmented Negotiators,3,flex,0.564,2.67,3,Yellow,Unit
+main,Live with the Aftermath,3,core,1.0,3.0,5,Yellow,Program
+main,Gorilla Arms,2,core,0.848,1.75,4,Yellow,Gear
+main,Bootleg Black Sapphire Show,2,core,0.807,2.5,4,Yellow,Program
+main,MaxTac Suppression Team,2,flex,0.443,2.0,2,Yellow,Unit
+main,Jackie Welles | Ride or Die Choom,2,flex,0.588,2.0,3,Yellow,Unit
+side,Detonate,1,side,0.406,2.0,2,Red,Program
+side,Royce | Don't Call Me Simon,2,side,0.8,2.5,4,Red,Unit
+side,Safety Override,1,side,0.594,1.67,3,Yellow,Program
+side,MaxTac Suppression Team,1,side,0.605,1.0,3,Yellow,Unit
+side,Heywood Ripperdoc,2,side,0.345,1.5,2,Yellow,Unit

@@ -1,22 +1,22 @@
-zone,card_name,copies,role,inclusion,mean_copies,n_decks
-main,Adrenaline Converter,3,core,1.0,3.0,17
-main,Bootleg Black Sapphire Show,3,core,1.0,3.0,17
-main,Live with the Aftermath,3,core,1.0,3.0,17
-main,Zetatech Faceplate,3,core,1.0,3.0,17
-main,Nocturne OP55 N1,3,core,1.0,2.94,17
-main,Psycho Squad,3,core,1.0,2.71,17
-main,Floor It,3,core,0.941,2.88,16
-main,Safety Override,3,core,0.941,2.88,16
-main,Placide | Voodoo Sentinel,3,core,0.941,2.81,16
-main,Chrome Reverie,3,core,0.941,2.69,16
-main,MaxTac Suppression Team,1,core,0.941,1.44,16
-main,Dexter DeShawn | One Last Chance,2,core,0.882,2.0,15
-main,Lizzy Wizzy | Delicate Weapon,2,core,0.882,1.73,15
-main,Mox Inciters,2,core,0.824,2.5,14
-main,Afterparty at Lizzie's,2,flex,0.647,2.27,11
-main,NetWatch Netdriver,1,flex,0.471,1.12,8
-side,Modded Kusanagi,1,side,0.824,1.29,14
-side,Caliber | Totentanz's Top Dog,2,side,0.706,2.5,12
-side,MaxTac Suppression Team,1,side,0.706,1.25,12
-side,Heywood Ripperdoc,2,side,0.588,1.8,10
-side,Dexter DeShawn | One Last Chance,1,side,0.294,1.4,5
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Afterparty at Lizzie's,2,flex,0.659,2.27,11,Yellow,Program
+main,Adrenaline Converter,3,core,1.0,3.0,17,Yellow,Gear
+main,Safety Override,3,core,0.941,2.88,16,Yellow,Program
+main,Zetatech Faceplate,3,core,1.0,3.0,17,Yellow,Gear
+main,Dexter DeShawn | One Last Chance,2,core,0.888,2.0,15,Yellow,Unit
+main,Live with the Aftermath,3,core,1.0,3.0,17,Yellow,Program
+main,Bootleg Black Sapphire Show,3,core,1.0,3.0,17,Yellow,Program
+main,MaxTac Suppression Team,1,core,0.948,1.44,16,Yellow,Unit
+main,Floor It,3,core,0.936,2.88,16,Blue,Program
+main,Chrome Reverie,3,core,0.934,2.69,16,Blue,Program
+main,Mox Inciters,2,core,0.849,2.5,14,Blue,Unit
+main,NetWatch Netdriver,1,flex,0.443,1.12,8,Blue,Gear
+main,Nocturne OP55 N1,3,core,1.0,2.94,17,Blue,Program
+main,Psycho Squad,3,core,1.0,2.71,17,Blue,Unit
+main,Lizzy Wizzy | Delicate Weapon,2,core,0.883,1.73,15,Blue,Unit
+main,Placide | Voodoo Sentinel,3,core,0.936,2.81,16,Blue,Unit
+side,Dexter DeShawn | One Last Chance,1,side,0.285,1.4,5,Yellow,Unit
+side,Caliber | Totentanz's Top Dog,2,side,0.713,2.5,12,Yellow,Unit
+side,MaxTac Suppression Team,1,side,0.709,1.25,12,Yellow,Unit
+side,Heywood Ripperdoc,2,side,0.583,1.8,10,Yellow,Unit
+side,Modded Kusanagi,1,side,0.823,1.29,14,Blue,Unit
