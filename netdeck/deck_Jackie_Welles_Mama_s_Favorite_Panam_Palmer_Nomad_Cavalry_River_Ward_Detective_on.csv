@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Zetatech Faceplate,3,core,1.0,3.0,5,Yellow,Gear
+main,Augmented Negotiators,1,flex,0.41,2.0,2,Yellow,Unit
+main,MaxTac Suppression Team,2,flex,0.574,2.0,3,Yellow,Unit
+main,Jackie Welles | Ride or Die Choom,2,core,0.802,1.75,4,Yellow,Unit
+main,Peace Offering,3,flex,0.653,2.67,3,Green,Program
+main,Synapse Burnout,2,core,0.772,2.25,4,Green,Program
+main,Riot Shield,3,core,1.0,3.0,5,Green,Gear
+main,MaxTac Squadron,3,core,0.836,2.75,4,Green,Unit
+main,Sandevistan,3,core,1.0,2.8,5,Green,Gear
+main,Memory Relapse,3,core,1.0,2.8,5,Green,Program
+main,Overwatch | Panam's Gift,3,core,1.0,2.8,5,Green,Gear
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,5,Green,Unit
+main,MaxTac AV,2,core,0.817,2.0,4,Green,Unit
+main,Wild in the Streets,2,flex,0.653,2.33,3,Green,Program
+main,Panam Palmer | Strength Through Family,2,core,0.772,2.5,4,Green,Unit
+main,(Don't Fear) The Reaper,3,core,1.0,3.0,5,Green,Program
+side,Caliber | Totentanz's Top Dog,2,side,0.802,2.0,4,Yellow,Unit
+side,Heywood Ripperdoc,1,side,0.59,1.33,3,Yellow,Unit
+side,Riding Nomad,2,side,0.836,2.5,4,Green,Unit
+side,Wild in the Streets,1,side,0.381,1.0,2,Green,Program
+side,Saul Bright | Stormrider,1,side,0.362,1.0,2,Green,Unit

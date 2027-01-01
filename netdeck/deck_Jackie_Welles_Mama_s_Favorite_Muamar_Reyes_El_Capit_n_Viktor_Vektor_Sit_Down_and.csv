@@ -1,0 +1,24 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Kiroshi Optics,1,core,1.0,1.0,1,Yellow,Gear
+main,Mandibular Upgrade,3,core,1.0,3.0,1,Yellow,Gear
+main,Adrenaline Converter,3,core,1.0,3.0,1,Yellow,Gear
+main,Safety Override,3,core,1.0,3.0,1,Yellow,Program
+main,Zetatech Faceplate,3,core,1.0,3.0,1,Yellow,Gear
+main,Dexter DeShawn | One Last Chance,3,core,1.0,3.0,1,Yellow,Unit
+main,Live with the Aftermath,3,core,1.0,3.0,1,Yellow,Program
+main,Gorilla Arms,2,core,1.0,2.0,1,Yellow,Gear
+main,MaxTac Suppression Team,2,core,1.0,2.0,1,Yellow,Unit
+main,Corpo Security,2,core,1.0,2.0,1,Green,Unit
+main,Take Control,2,core,1.0,2.0,1,Green,Program
+main,Valentino Street Racer,2,core,1.0,2.0,1,Green,Unit
+main,Memory Relapse,3,core,1.0,3.0,1,Green,Program
+main,Pacifica Netrunner,2,core,1.0,2.0,1,Green,Unit
+main,Pepe Najarro | Working Doubles,2,core,1.0,2.0,1,Green,Unit
+main,MaxTac AV,2,core,1.0,2.0,1,Green,Unit
+main,We Gotta Live Together,2,core,1.0,2.0,1,Green,Program
+side,Caliber | Totentanz's Top Dog,1,side,1.0,1.0,1,Yellow,Unit
+side,Heywood Ripperdoc,2,side,1.0,2.0,1,Yellow,Unit
+side,Corpo Security,1,side,1.0,1.0,1,Green,Unit
+side,Corporate Surveillance,1,side,1.0,1.0,1,Green,Program
+side,Sandayu Oda | Hanako's Guardian,1,side,1.0,1.0,1,Green,Unit
+side,Saul Bright | Stormrider,1,side,1.0,1.0,1,Green,Unit

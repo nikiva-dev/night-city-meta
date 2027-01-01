@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Detonate,2,core,1.0,2.0,2,Red,Program
+main,Industrial Assembly,3,flex,0.545,3.0,1,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,2,Red,Gear
+main,Satori | Sword of Saburo,3,core,1.0,3.0,2,Red,Gear
+main,Meredith Stout | Stone Cold Corpo,3,flex,0.545,3.0,1,Red,Unit
+main,Royce | Don't Call Me Simon,2,flex,0.545,2.0,1,Red,Unit
+main,Johnny Silverhand | Never Stop Fighting,2,core,1.0,2.0,2,Red,Unit
+main,Synapse Burnout,2,flex,0.545,2.0,1,Green,Program
+main,Corpo Security,1,flex,0.455,3.0,1,Green,Unit
+main,Fool on the Hill,2,core,1.0,2.5,2,Green,Program
+main,Sandevistan,3,core,1.0,3.0,2,Green,Gear
+main,Overwatch | Panam's Gift,2,core,1.0,2.5,2,Green,Gear
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,2,Green,Unit
+main,MaxTac AV,2,core,1.0,2.5,2,Green,Unit
+main,Panam Palmer | Strength Through Family,2,core,1.0,2.5,2,Green,Unit
+main,(Don't Fear) The Reaper,3,core,1.0,3.0,2,Green,Program
+main,Sandayu Oda | Hanako's Guardian,2,flex,0.545,2.0,1,Green,Unit
+side,Detonate,1,side,0.545,1.0,1,Red,Program
+side,6th Street Recruits,3,side,0.545,3.0,1,Red,Unit
+side,Royce | Don't Call Me Simon,1,side,1.0,2.0,2,Red,Unit
+side,V | Roamer of the Badlands,2,side,0.545,2.0,1,Red,Unit

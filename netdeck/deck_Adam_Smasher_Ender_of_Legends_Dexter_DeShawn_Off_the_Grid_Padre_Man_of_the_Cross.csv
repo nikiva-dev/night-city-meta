@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Detonate,3,core,1.0,2.75,4,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,4,Red,Gear
+main,Satori | Sword of Saburo,2,core,0.715,2.33,3,Red,Gear
+main,Bonnie and Clyde,3,core,1.0,3.0,4,Red,Program
+main,La Llorona | Ghost of the Past,1,flex,0.507,3.0,2,Red,Unit
+main,6th Street Recruits,3,core,0.792,2.67,3,Red,Unit
+main,Gunpoint Diplomacy,2,core,0.722,2.33,3,Red,Program
+main,Animals Wrecker,2,core,0.715,2.0,3,Red,Unit
+main,Carnage at the Colosseum,3,core,1.0,3.0,4,Red,Program
+main,Yorinobu Arasaka | Steel Dragon,3,core,0.715,3.0,3,Red,Unit
+main,Synapse Burnout,3,core,1.0,3.0,4,Green,Program
+main,Riot Shield,2,core,1.0,1.5,4,Green,Gear
+main,Maelstrom Zealots,1,core,0.771,1.33,3,Green,Unit
+main,Memory Relapse,3,core,1.0,3.0,4,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,0.715,3.0,3,Green,Unit
+main,MaxTac AV,2,flex,0.515,2.5,2,Green,Unit
+main,Saul Bright | Stormrider,1,core,0.715,1.33,3,Green,Unit
+side,Royce | Don't Call Me Simon,2,side,0.715,2.33,3,Red,Unit
+side,Riot Shield,1,side,0.722,1.33,3,Green,Gear
+side,Valentino Street Racer,2,side,0.563,1.5,2,Green,Unit
+side,Nadia / Fighting Through Grief,2,side,0.285,2.0,1,Green,Unit

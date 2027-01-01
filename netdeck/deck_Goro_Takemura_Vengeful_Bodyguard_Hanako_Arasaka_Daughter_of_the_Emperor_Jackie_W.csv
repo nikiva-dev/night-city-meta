@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Synapse Burnout,3,core,1.0,3.0,2,Green,Program
+main,Take Control,2,core,1.0,2.5,2,Green,Program
+main,MaxTac Squadron,3,core,1.0,3.0,2,Green,Unit
+main,Sandevistan,3,core,1.0,3.0,2,Green,Gear
+main,Maelstrom Zealots,2,core,1.0,2.0,2,Green,Unit
+main,Memory Relapse,2,core,1.0,2.5,2,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,2,Green,Unit
+main,(Don't Fear) The Reaper,2,core,1.0,2.0,2,Green,Program
+main,Tetratronic Rippler,2,core,1.0,2.0,2,Blue,Gear
+main,Dying Night | V's Pistol,3,core,1.0,3.0,2,Blue,Gear
+main,Reboot Optics,3,core,1.0,3.0,2,Blue,Program
+main,Chrome Reverie,2,core,1.0,2.0,2,Blue,Program
+main,Mox Inciters,2,flex,0.51,2.0,1,Blue,Unit
+main,Psycho Squad,3,core,1.0,3.0,2,Blue,Unit
+main,Rogue Amendiares | Queen of the Afterlife,3,core,1.0,3.0,2,Blue,Unit
+main,Placide | Voodoo Sentinel,2,core,1.0,2.0,2,Blue,Unit
+side,Riot Shield,2,side,1.0,2.5,2,Green,Gear
+side,Valentino Street Racer,2,side,1.0,2.5,2,Green,Unit
+side,Maelstrom Zealots,1,side,0.49,1.0,1,Green,Unit
+side,Riding Nomad,2,side,0.51,2.0,1,Green,Unit

@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,All is Lost,2,core,0.788,2.5,4,Red,Program
+main,Detonate,2,flex,0.638,2.0,3,Red,Program
+main,Industrial Assembly,2,core,1.0,2.4,5,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,5,Red,Gear
+main,Satori | Sword of Saburo,3,core,1.0,3.0,5,Red,Gear
+main,Bonnie and Clyde,3,core,1.0,3.0,5,Red,Program
+main,Over the Edge,2,flex,0.612,2.67,3,Red,Program
+main,6th Street Recruits,3,core,1.0,3.0,5,Red,Unit
+main,Meredith Stout | Stone Cold Corpo,3,flex,0.638,2.67,3,Red,Unit
+main,Animals Wrecker,3,flex,0.612,3.0,3,Red,Unit
+main,Carnage at the Colosseum,3,core,1.0,3.0,5,Red,Program
+main,Yorinobu Arasaka | Steel Dragon,2,core,0.824,2.5,4,Red,Unit
+main,Zetatech Faceplate,3,core,1.0,3.0,5,Yellow,Gear
+main,Augmented Negotiators,3,core,0.75,3.0,4,Yellow,Unit
+main,Rockn' Rockerboy,3,flex,0.612,3.0,3,Yellow,Unit
+side,Detonate,1,side,0.432,2.0,2,Red,Program
+side,Royce | Don't Call Me Simon,3,side,0.427,3.0,2,Red,Unit
+side,Yorinobu Arasaka | Steel Dragon,1,side,0.25,1.0,1,Red,Unit
+side,Heywood Ripperdoc,2,side,0.427,2.0,2,Yellow,Unit

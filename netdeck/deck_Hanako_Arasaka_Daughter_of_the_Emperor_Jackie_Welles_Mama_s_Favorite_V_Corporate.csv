@@ -1,0 +1,20 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Corpo Security,2,core,1.0,2.33,9,Green,Unit
+main,Riot Shield,3,core,1.0,3.0,9,Green,Gear
+main,MaxTac Squadron,3,core,1.0,3.0,9,Green,Unit
+main,Sandevistan,3,core,1.0,3.0,9,Green,Gear
+main,Memory Relapse,3,core,1.0,2.89,9,Green,Program
+main,Overwatch | Panam's Gift,3,core,1.0,2.78,9,Green,Gear
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,9,Green,Unit
+main,MaxTac AV,3,core,1.0,3.0,9,Green,Unit
+main,Wild in the Streets,3,core,1.0,2.67,9,Green,Program
+main,Panam Palmer | Strength Through Family,2,core,0.751,1.86,7,Green,Unit
+main,(Don't Fear) The Reaper,3,core,1.0,2.56,9,Green,Program
+main,Dying Night | V's Pistol,2,core,1.0,2.44,9,Blue,Gear
+main,NetWatch Netdriver,2,flex,0.43,2.0,4,Blue,Gear
+main,Nocturne OP55 N1,3,core,0.778,2.86,7,Blue,Program
+main,Rogue Amendiares | Queen of the Afterlife,2,core,0.763,2.0,7,Blue,Unit
+side,Corpo Security,1,side,0.554,1.0,5,Green,Unit
+side,Take Control,2,side,0.786,1.71,7,Green,Program
+side,Riding Nomad,3,side,0.885,3.0,8,Green,Unit
+side,Modded Kusanagi,1,side,0.333,1.0,3,Blue,Unit

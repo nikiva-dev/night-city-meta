@@ -1,0 +1,26 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Detonate,1,core,1.0,1.0,1,Red,Program
+main,Industrial Assembly,3,core,1.0,3.0,1,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,1,Red,Gear
+main,Satori | Sword of Saburo,1,core,1.0,1.0,1,Red,Gear
+main,Bonnie and Clyde,3,core,1.0,3.0,1,Red,Program
+main,Deadman Transmitter,1,core,1.0,1.0,1,Red,Gear
+main,Gunpoint Diplomacy,1,core,1.0,1.0,1,Red,Program
+main,Meredith Stout | Stone Cold Corpo,1,core,1.0,1.0,1,Red,Unit
+main,Animals Wrecker,2,core,1.0,2.0,1,Red,Unit
+main,Carnage at the Colosseum,3,core,1.0,3.0,1,Red,Program
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,3.0,1,Red,Unit
+main,Peace Offering,3,core,1.0,3.0,1,Green,Program
+main,Synapse Burnout,2,core,1.0,2.0,1,Green,Program
+main,Corpo Security,2,core,1.0,2.0,1,Green,Unit
+main,Riot Shield,1,core,1.0,1.0,1,Green,Gear
+main,Maelstrom Zealots,3,core,1.0,3.0,1,Green,Unit
+main,Memory Relapse,3,core,1.0,3.0,1,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,1,Green,Unit
+main,Saul Bright | Stormrider,1,core,1.0,1.0,1,Green,Unit
+side,Deadman Transmitter,1,side,1.0,1.0,1,Red,Gear
+side,Meredith Stout | Stone Cold Corpo,1,side,1.0,1.0,1,Red,Unit
+side,Royce | Don't Call Me Simon,2,side,1.0,2.0,1,Red,Unit
+side,Corpo Security,1,side,1.0,1.0,1,Green,Unit
+side,Riot Shield,1,side,1.0,1.0,1,Green,Gear
+side,Saul Bright | Stormrider,1,side,1.0,1.0,1,Green,Unit

@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Peace Offering,1,flex,0.54,3.0,5,Green,Program
+main,Synapse Burnout,2,core,0.892,2.38,8,Green,Program
+main,Corpo Security,3,core,1.0,3.0,9,Green,Unit
+main,Take Control,2,core,0.888,2.0,8,Green,Program
+main,Memory Relapse,2,core,0.764,2.29,7,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,9,Green,Unit
+main,MaxTac AV,3,core,1.0,2.78,9,Green,Unit
+main,Floor It,3,flex,0.568,2.8,5,Blue,Program
+main,Dying Night | V's Pistol,3,core,0.888,2.88,8,Blue,Gear
+main,Chrome Reverie,2,core,0.765,2.43,7,Blue,Program
+main,NetWatch Netdriver,3,core,0.876,2.88,8,Blue,Gear
+main,Nocturne OP55 N1,3,core,1.0,3.0,9,Blue,Program
+main,Les Élémens,3,core,1.0,3.0,9,Blue,Program
+main,Maman Brigitte | Spirit of Death,3,core,0.765,2.71,7,Blue,Unit
+main,MT0D12 Flathead,2,core,0.779,2.43,7,Blue,Unit
+main,Towerfall,2,core,1.0,2.33,9,Blue,Program
+side,Riot Shield,2,side,0.766,2.29,7,Green,Gear
+side,Valentino Street Racer,3,side,0.775,2.71,7,Green,Unit
+side,Modded Kusanagi,1,side,0.42,1.0,4,Blue,Unit
+side,Placide | Voodoo Sentinel,1,side,0.36,1.67,3,Blue,Unit

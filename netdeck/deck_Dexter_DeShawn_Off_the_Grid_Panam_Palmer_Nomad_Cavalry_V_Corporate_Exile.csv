@@ -1,0 +1,18 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Detonate,3,core,1.0,3.0,1,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,1,Red,Gear
+main,Satori | Sword of Saburo,3,core,1.0,3.0,1,Red,Gear
+main,Meredith Stout | Stone Cold Corpo,3,core,1.0,3.0,1,Red,Unit
+main,Johnny Silverhand | Never Stop Fighting,3,core,1.0,3.0,1,Red,Unit
+main,Synapse Burnout,3,core,1.0,3.0,1,Green,Program
+main,Corpo Security,3,core,1.0,3.0,1,Green,Unit
+main,Memory Relapse,3,core,1.0,3.0,1,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,1,Green,Unit
+main,MaxTac AV,3,core,1.0,3.0,1,Green,Unit
+main,Floor It,3,core,1.0,3.0,1,Blue,Program
+main,Dying Night | V's Pistol,3,core,1.0,3.0,1,Blue,Gear
+main,NetWatch Netdriver,3,core,1.0,3.0,1,Blue,Gear
+main,Modded Kusanagi,1,core,1.0,1.0,1,Blue,Unit
+side,Royce | Don't Call Me Simon,1,side,1.0,1.0,1,Red,Unit
+side,Riot Shield,3,side,1.0,3.0,1,Green,Gear
+side,Nadia | Fighting Through Grief,3,side,1.0,3.0,1,Green,Unit

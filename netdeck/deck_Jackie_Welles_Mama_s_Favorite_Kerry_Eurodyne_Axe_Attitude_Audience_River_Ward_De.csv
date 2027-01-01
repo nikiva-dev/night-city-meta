@@ -1,0 +1,22 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Adrenaline Converter,3,core,1.0,3.0,1,Yellow,Gear
+main,Safety Override,2,core,1.0,2.0,1,Yellow,Program
+main,The Heist,3,core,1.0,3.0,1,Yellow,Program
+main,Zetatech Faceplate,3,core,1.0,3.0,1,Yellow,Gear
+main,Dexter DeShawn | One Last Chance,1,core,1.0,1.0,1,Yellow,Unit
+main,Live with the Aftermath,3,core,1.0,3.0,1,Yellow,Program
+main,Bootleg Black Sapphire Show,2,core,1.0,2.0,1,Yellow,Program
+main,The Relic | Experimental Biochip,3,core,1.0,3.0,1,Yellow,Gear
+main,Jackie Welles | Ride or Die Choom,2,core,1.0,2.0,1,Yellow,Unit
+main,Corpo Security,3,core,1.0,3.0,1,Green,Unit
+main,Riot Shield,2,core,1.0,2.0,1,Green,Gear
+main,Valentino Street Racer,3,core,1.0,3.0,1,Green,Unit
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,1,Green,Unit
+main,MaxTac AV,2,core,1.0,2.0,1,Green,Unit
+main,We Gotta Live Together,2,core,1.0,2.0,1,Green,Program
+main,Sandayu Oda | Hanako's Guardian,2,core,1.0,2.0,1,Green,Unit
+main,Saul Bright | Stormrider,1,core,1.0,1.0,1,Green,Unit
+side,Dexter DeShawn | One Last Chance,1,side,1.0,1.0,1,Yellow,Unit
+side,Caliber | Totentanz's Top Dog,2,side,1.0,2.0,1,Yellow,Unit
+side,MaxTac Suppression Team,2,side,1.0,2.0,1,Yellow,Unit
+side,Heywood Ripperdoc,2,side,1.0,2.0,1,Yellow,Unit

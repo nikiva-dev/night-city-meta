@@ -1,0 +1,23 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Take Control,2,core,1.0,2.0,2,Green,Program
+main,Field Operator,2,core,1.0,2.0,2,Green,Unit
+main,Sandevistan,2,core,1.0,2.5,2,Green,Gear
+main,Valentino Street Racer,2,core,1.0,2.0,2,Green,Unit
+main,Memory Relapse,3,core,1.0,3.0,2,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,2,Green,Unit
+main,MaxTac AV,2,core,1.0,2.0,2,Green,Unit
+main,Riding Nomad,3,core,1.0,3.0,2,Green,Unit
+main,Panam Palmer | Strength Through Family,2,core,1.0,2.0,2,Green,Unit
+main,(Don't Fear) The Reaper,2,core,1.0,2.0,2,Green,Program
+main,Floor It,3,core,1.0,3.0,2,Blue,Program
+main,Dying Night | V's Pistol,3,core,1.0,3.0,2,Blue,Gear
+main,Chrome Reverie,2,core,1.0,2.0,2,Blue,Program
+main,Mox Inciters,2,core,1.0,2.0,2,Blue,Unit
+main,NetWatch Netdriver,2,core,1.0,2.5,2,Blue,Gear
+main,Nocturne OP55 N1,3,core,1.0,3.0,2,Blue,Program
+main,Lizzy Wizzy | Delicate Weapon,1,core,1.0,1.0,2,Blue,Unit
+side,Corporate Surveillance,2,side,1.0,2.0,2,Green,Program
+side,Riot Shield,2,side,1.0,2.0,2,Green,Gear
+side,(Don't Fear) The Reaper,1,side,1.0,1.0,2,Green,Program
+side,NetWatch Netdriver,1,side,0.579,1.0,1,Blue,Gear
+side,Lizzy Wizzy | Delicate Weapon,1,side,0.579,1.0,1,Blue,Unit

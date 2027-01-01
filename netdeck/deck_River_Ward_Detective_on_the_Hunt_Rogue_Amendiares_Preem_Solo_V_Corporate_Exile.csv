@@ -1,0 +1,23 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Adrenaline Converter,3,core,1.0,3.0,27,Yellow,Gear
+main,Safety Override,3,core,0.941,2.8,25,Yellow,Program
+main,Secondhand Bombus,2,flex,0.521,2.07,14,Yellow,Unit
+main,Zetatech Faceplate,3,core,1.0,3.0,27,Yellow,Gear
+main,Augmented Negotiators,2,flex,0.546,2.47,15,Yellow,Unit
+main,Dexter DeShawn | One Last Chance,2,core,0.787,2.19,21,Yellow,Unit
+main,Live with the Aftermath,3,core,1.0,3.0,27,Yellow,Program
+main,Gorilla Arms,2,flex,0.656,1.94,17,Yellow,Gear
+main,Bootleg Black Sapphire Show,3,core,0.929,3.0,25,Yellow,Program
+main,MaxTac Suppression Team,2,flex,0.66,2.29,17,Yellow,Unit
+main,Floor It,3,flex,0.608,2.94,16,Blue,Program
+main,Dying Night | V's Pistol,2,core,0.737,2.25,20,Blue,Gear
+main,Chrome Reverie,1,flex,0.504,2.5,14,Blue,Program
+main,NetWatch Netdriver,2,flex,0.553,1.93,15,Blue,Gear
+main,Nocturne OP55 N1,3,core,0.826,2.95,22,Blue,Program
+main,Psycho Squad,2,core,0.817,2.41,22,Blue,Unit
+main,Placide | Voodoo Sentinel,2,core,0.929,2.08,25,Blue,Unit
+side,Offduty Malfini,1,side,0.237,1.33,6,Yellow,Unit
+side,Caliber | Totentanz's Top Dog,2,side,0.706,2.37,19,Yellow,Unit
+side,MaxTac Suppression Team,1,side,0.429,1.58,12,Yellow,Unit
+side,Heywood Ripperdoc,2,side,0.853,1.96,23,Yellow,Unit
+side,Modded Kusanagi,1,side,0.377,1.4,10,Blue,Unit

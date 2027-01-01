@@ -1,0 +1,21 @@
+zone,card_name,copies,role,inclusion,mean_copies,n_decks,color,card_type
+main,Detonate,3,core,1.0,3.0,1,Red,Program
+main,Mantis Blades,3,core,1.0,3.0,1,Red,Gear
+main,Arasaka Emergency Radioport,3,core,1.0,3.0,1,Red,Gear
+main,Satori | Sword of Saburo,3,core,1.0,3.0,1,Red,Gear
+main,Bonnie and Clyde,3,core,1.0,3.0,1,Red,Program
+main,6th Street Recruits,2,core,1.0,2.0,1,Red,Unit
+main,Animals Wrecker,2,core,1.0,2.0,1,Red,Unit
+main,Carnage at the Colosseum,3,core,1.0,3.0,1,Red,Program
+main,Yorinobu Arasaka | Steel Dragon,3,core,1.0,3.0,1,Red,Unit
+main,Synapse Burnout,2,core,1.0,2.0,1,Green,Program
+main,Corporate Surveillance,2,core,1.0,2.0,1,Green,Program
+main,Riot Shield,3,core,1.0,3.0,1,Green,Gear
+main,Memory Relapse,2,core,1.0,2.0,1,Green,Program
+main,Pepe Najarro | Working Doubles,3,core,1.0,3.0,1,Green,Unit
+main,MaxTac AV,3,core,1.0,3.0,1,Green,Unit
+side,6th Street Recruits,1,side,1.0,1.0,1,Red,Unit
+side,Synapse Burnout,1,side,1.0,1.0,1,Green,Program
+side,Take Control,2,side,1.0,2.0,1,Green,Program
+side,Memory Relapse,1,side,1.0,1.0,1,Green,Program
+side,Nadia | Fighting Through Grief,2,side,1.0,2.0,1,Green,Unit
